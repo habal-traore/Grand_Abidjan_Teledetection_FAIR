@@ -1,0 +1,72 @@
+GRAND ABIDJAN — DOSSIER DE REPRODUCTIBILITE DU 27 NOVEMBRE 2026
+
+Dossier local prepare pour revision dans le depot existant. Aucun envoi GitHub.
+Les rapports historiques sont conserves: leurs chemins absolus identifient
+la machine de validation, pas une condition a reproduire telle quelle.
+Les JSON et CSV sont en UTF-8. Les classes suivent les codes 1..6:
+eau, zones humides, urbain, sol nu, vegetation arboree, cultures.
+
+STATUT SCIENTIFIQUE
+- V3: trois horizons reproduits avec zero difference de pixels.
+- Harmonisation: 2000, 2020, V5 2026 et variante historique 2026 reproduites.
+- GEE V5: reexecution et export realises, mais non-identite historique.
+  117061 changements de classe sur 4291554 pixels bruts classes (2.73 %).
+  Meme grille, meme domaine classe. Sur domaine article: +8.5401 km2 urbains.
+- Les autres scripts GEE sont archives, leur reproduction raster non demontree.
+- V3 est exploratoire multicritere, croissance imposee 2 %/an; pas un
+  modele CA-Markov calibre. Aucun resultat GEE V5 nouveau ne remplace la
+  reference utilisee pour la validation de V3.
+
+POINT D ENTREE GEE
+Ouvrir GEE_V5_reexecution_sans_export.js dans un script GEE distinct.
+La liste impose les 53 produits observes le 27 novembre, sans garantir que
+leurs octets futurs ou ceux des assets restent immuables.
+FAIR_PREPARE_EXPORT=false par defaut. Les fichiers *_original.js sont des
+archives; les autres copies historiques peuvent creer des taches export.
+Le fichier sans_export est derive; sa SHA propre figure dans le manifeste.
+Assets personnels necessaires: users/traore74/Limite_Grand_Abidjan.
+Les autres variantes peuvent necessiter des assets supplementaires; consulter
+GEE_manifest.json et les sources. Aucun droit d acces nouveau n est fourni.
+Les donnees Landsat utilisees sont TOA, pas Collection 2 Level-2.
+
+EXECUTION LOCALE
+Utiliser Python de ArcGIS Pro 3.7.3 sous licence avec Spatial Analyst.
+Environnement observe: Python 3.13.13, NumPy 2.3.5, SciPy 1.16.3.
+Aucune installation autonome par pip de ArcPy n est proposee.
+Pour V3, copier v3_reproductible/config.example.json vers une configuration
+locale hors versionnement et renseigner source_root. Conserver les chemins
+relatifs des entrees et references, verifier les SHA attendues.
+Depuis ce dossier, exemples avec Python ArcGIS Pro:
+python v3_reproductible/run_v3.py --config CHEMIN_CONFIG_LOCAL.json --output CHEMIN_NOUVEAU_DOSSIER
+python verifier_harmonisation.py --root CHEMIN_Raster_diachronie_GEE --output CHEMIN_NOUVEAU_DOSSIER
+python verifier_harmonisation.py --root CHEMIN_Raster_diachronie_GEE --version 2026_historique --output CHEMIN_AUTRE_NOUVEAU_DOSSIER
+python comparer_v5_export.py --reference CHEMIN_TIFF_BRUT_HISTORIQUE --candidate CHEMIN_NOUVEL_EXPORT --report CHEMIN_NOUVEAU_RAPPORT.json
+python comparer_v5_article.py --root CHEMIN_Raster_diachronie_GEE --candidate CHEMIN_NOUVEL_EXPORT --output CHEMIN_NOUVEAU_DOSSIER
+Aucune source ne doit servir de destination. Les dossiers de sortie doivent
+etre nouveaux et separes des donnees. Pas besoin du projet ArcGIS CURRENT.
+
+DONNEES NON INCLUSES
+Rasters, GDB, APRX et caches sont exclus de ce dossier. Les fichiers requis
+et empreintes figurent dans config.example.json et les rapports. L acces
+aux TIFF historiques, au potentiel d urbanisation et aux couches OSM locales
+reste necessaire. La preparation initiale du potentiel n est pas regeneree.
+Les signatures geometriques canoniques des vecteurs restent a completer.
+Les geometres d apprentissage sont presents dans les sources GEE archivees;
+leurs droits de redistribution restent a confirmer avant publication.
+Aucune licence ou DOI n est invente. Ce dossier ne declare pas une chaine
+FAIR complete ni une reproductibilite integrale acquise.
+
+RAPPORTS A LIRE
+BILAN_reproduction_V5_2026-11-27.txt
+comparaison_v5_export_01.json et comparaison_v5_article_01/rapport.json
+v3_execution_02/run_report.json
+harmonisation_verification_01/rapport_harmonisation.json
+harmonisation_legacy_01/rapport_harmonisation.json
+GEE_V5_diagnostic_01.json et GEE_V5_scenes_01.csv
+MANIFEST_SHA256.json: empreintes des fichiers du present dossier, hors manifeste.
+
+AVANT INTEGRATION
+Revoir les droits du code et des echantillons, les assets prives et l acces
+aux donnees; examiner le README propose et les limites. La comparaison GEE
+ne doit pas etre marquee comme reussie a l identique. L evolution historique
+des scenes est une piste, pas une cause demontree des differences.

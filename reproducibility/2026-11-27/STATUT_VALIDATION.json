@@ -1,0 +1,20 @@
+{
+  "date": "2026-11-27",
+  "repository": "https://github.com/habal-traore/Grand_Abidjan_Teledetection_FAIR",
+  "repository_observed_visibility": "private",
+  "remote_readme_blob_sha": "8f55d8f6198c8a27665b198b0cd10dfad109ff22",
+  "remote_changed": false,
+  "v3_pixel_reproduction": "passed",
+  "harmonisation_2000_2020_2026v5_2026historique": "passed",
+  "gee_v5_current_execution": "completed",
+  "gee_v5_historical_raster_identity": "failed",
+  "raw_different_classes": 117061,
+  "article_urban_net_difference_km2": 8.5401,
+  "other_gee_raster_reproductions": "not_tested",
+  "original_sources_modified": false,
+  "data_redistribution_rights": "not_resolved",
+  "code_license": "not_selected",
+  "private_asset_access": "not_provided",
+  "vector_canonical_hashes": "not_complete",
+  "full_workflow_reproduction": "not_established"
+}

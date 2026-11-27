@@ -1,0 +1,32 @@
+VALIDATION LOCALE — 27 novembre 2026
+
+Commande exécutée avec Python ArcGIS Pro :
+python v3_reproductible/run_v3.py --config v3_reproductible/config.json --output v3_execution_02
+
+Résultat : code de sortie 0 ; run_report.json : status=passed.
+ArcGIS Pro 3.7.3, Python 3.13.13, NumPy 2.3.5, SciPy 1.16.3.
+
+Horizon  Pixels urbains  Surface km2  Pixels différents de la référence
+2030     383422          345.0798     0
+2040     467389          420.6501     0
+2050     569745          512.7705     0
+
+Grilles et masques NoData concordants aux trois horizons.
+Entrées TIFF conformes aux deux SHA-256 configurés.
+Routes sources : 60423 ; routes retenues : 44340 ; protections : 2.
+Etat initial : 354223 pixels urbains.
+
+PREMIER ESSAI
+v3_execution_01 conserve un rapport failed : noDataValue renvoyait None.
+Le lecteur final utilise le masque IsNull, confirmé sur la copie de travail.
+Les deux dossiers d’essai sont conservés ; aucune suppression effectuée.
+
+PORTEE DE LA PREUVE
+Reproduction locale des trois simulations V3 depuis les données préparées,
+y compris recalcul de la distance routière et rasterisation des protections.
+Ni indépendance d’ArcGIS, ni reproductibilité entre versions logicielles,
+ni régénération initiale GEE ne sont démontrées par cette exécution.
+Les égalités d’aptitude restent départagées par l’algorithme NumPy historique.
+
+Rapport détaillé : ../v3_execution_02/run_report.json
+GeoTIFF régénérés et GDB de travail : ../v3_execution_02/

@@ -1,0 +1,109 @@
+{
+  "status": "passed",
+  "scope": "Reconstruction sur les grilles observées",
+  "source_root": "D:\\03_These_Recherche_et_Projets\\Articles\\Grand_Abidjan\\Dossier_Article\\Raster_diachronie_GEE",
+  "reprojections": [
+    {
+      "version": "2026_historique",
+      "source": "D:\\03_These_Recherche_et_Projets\\Articles\\Grand_Abidjan\\Dossier_Article\\Raster_diachronie_GEE\\Rasters\\OCS_Grand_Abidjan_2026_corrigee_v3.tif",
+      "reference": "D:\\03_These_Recherche_et_Projets\\Articles\\Grand_Abidjan\\Dossier_Article\\Raster_diachronie_GEE\\Rasters\\OCS_GA_2026_30m_UTM.tif",
+      "source_sha256": "08c7b2bd4d759c083fd5d71335bc1a3ca636e3715871d38e46ddc8e74ab14577",
+      "reference_sha256": "b1eed94eb2328599083d44bd5267593524a9d7e349faafd679c9908cd72eba31",
+      "metadata_sha256": "137d09ae26e999ba852754e884418fa8471d9757adc728abaea38c3f5c4d1610",
+      "recorded_processes": [
+        {
+          "attributes": {
+            "ToolSource": "c:\\users\\traore5\\appdata\\local\\programs\\arcgis\\pro\\Resources\\ArcToolbox\\toolboxes\\Data Management Tools.tbx\\ProjectRaster",
+            "Date": "20261104",
+            "Time": "103101"
+          },
+          "text": "ProjectRaster OCS_Grand_Abidjan_2026_corrigee_v3.tif D:\\03_These_Recherche_et_Projets\\Articles\\Grand_Abidjan\\Dossier_Article\\Raster_diachronie_GEE\\Rasters\\OCS_GA_2026_30m_UTM.tif PROJCRS[\"WGS_1984_UTM_Zone_30N\",BASEGEOGCRS[\"GCS_WGS_1984\",DYNAMIC[FRAMEEPOCH[1990.5],MODEL[\"AM0-2\"]],DATUM[\"D_WGS_1984\",ELLIPSOID[\"WGS_1984\",6378137.0,298.257223563]],PRIMEM[\"Greenwich\",0.0],CS[ellipsoidal,2],AXIS[\"Latitude (lat)\",north,ORDER[1]],AXIS[\"Longitude (lon)\",east,ORDER[2]],ANGLEUNIT[\"Degree\",0.0174532925199433]],CONVERSION[\"Transverse_Mercator\",METHOD[\"Transverse_Mercator\"],PARAMETER[\"False_Easting\",500000.0],PARAMETER[\"False_Northing\",0.0],PARAMETER[\"Central_Meridian\",-3.0],PARAMETER[\"Scale_Factor\",0.9996],PARAMETER[\"Latitude_Of_Origin\",0.0]],CS[Cartesian,2],AXIS[\"Easting (X)\",east,ORDER[1]],AXIS[\"Northing (Y)\",north,ORDER[2]],LENGTHUNIT[\"Meter\",1.0],ID[\"EPSG\",\"32630\"]] NEAREST \"30 30\" # # GEOGCRS[\"GCS_WGS_1984\",DYNAMIC[FRAMEEPOCH[1990.5],MODEL[\"AM0-2\"]],DATUM[\"D_WGS_1984\",ELLIPSOID[\"WGS_1984\",6378137.0,298.257223563]],PRIMEM[\"Greenwich\",0.0],CS[ellipsoidal,2],AXIS[\"Latitude (lat)\",north,ORDER[1]],AXIS[\"Longitude (lon)\",east,ORDER[2]],ANGLEUNIT[\"Degree\",0.0174532925199433],ID[\"EPSG\",\"4326\"]] NO_VERTICAL"
+        }
+      ],
+      "source_grid": {
+        "width": 7444,
+        "height": 3901,
+        "epsg": 4326,
+        "cell_width": 0.00013474729261792824,
+        "cell_height": 0.00013474729261792813,
+        "xmin": -4.479134753912552,
+        "ymin": 5.165537462508279,
+        "xmax": -3.4760759076646943,
+        "ymax": 5.691186651010817
+      },
+      "reference_grid": {
+        "width": 3708,
+        "height": 1944,
+        "epsg": 32630,
+        "cell_width": 30.0,
+        "cell_height": 30.0,
+        "xmin": 336055.29714596097,
+        "ymin": 570957.5652370125,
+        "xmax": 447295.29714596097,
+        "ymax": 629277.5652370125
+      },
+      "output": "C:\\Users\\traore5\\Documents\\ChatGPT\\Article Télédétection\\harmonisation_legacy_01\\OCS_GA_2026_30m_UTM.tif",
+      "output_sha256": "b1eed94eb2328599083d44bd5267593524a9d7e349faafd679c9908cd72eba31",
+      "output_grid": {
+        "width": 3708,
+        "height": 1944,
+        "epsg": 32630,
+        "cell_width": 30.0,
+        "cell_height": 30.0,
+        "xmin": 336055.29714596097,
+        "ymin": 570957.5652370125,
+        "xmax": 447295.29714596097,
+        "ymax": 629277.5652370125
+      },
+      "same_grid": true,
+      "same_shape": true,
+      "nodata_equal": true,
+      "different_valid_pixels": 0,
+      "compared_valid_pixels": 7177931,
+      "urban_reference_pixels": 588990,
+      "passed": true
+    }
+  ],
+  "historical_messages": [
+    {
+      "path": "D:\\03_These_Recherche_et_Projets\\Articles\\Grand_Abidjan\\Dossier_Article\\Raster_diachronie_GEE\\Projet_restructure_2026-11-23\\90_archives\\historique_ArcGIS\\GpMessages\\952330382326700",
+      "sha256": "a560785cc48e02f0a80e6198a70a7d3a5880adb9f49560cd683182d16e5f435e",
+      "content": "﻿<?xml version=\"1.0\" encoding=\"utf-8\"?><messages><msg code=\"0\" type=\"2\">Heure de début : vendredi 6 novembre 2026 10:14:51</msg><msg code=\"0\" type=\"0\">Con(    (Raster(\"Masque_commun_GA_2000_2020_2026_30m.tif\") == 1) &amp;    (Raster(\"OCS_GA_2026_V5_alignee_30m.tif\") &gt;= 1) &amp;    (Raster(\"OCS_GA_2026_V5_alignee_30m.tif\") &lt;= 6),    1)</msg><msg code=\"0\" type=\"3\">réussie à vendredi 6 novembre 2026 10:14:54 (temps écoulé : 2,54 secondes)</msg></messages>"
+    },
+    {
+      "path": "D:\\03_These_Recherche_et_Projets\\Articles\\Grand_Abidjan\\Dossier_Article\\Raster_diachronie_GEE\\Projet_restructure_2026-11-23\\90_archives\\historique_ArcGIS\\GpMessages\\952877738524900",
+      "sha256": "6ec36502c447d905dc2e72d739ca5f614c3f3e0cc35b42fa853a32e9a3f39fa6",
+      "content": "﻿<?xml version=\"1.0\" encoding=\"utf-8\"?><messages><msg code=\"0\" type=\"2\">Heure de début : vendredi 6 novembre 2026 10:23:59</msg><msg code=\"0\" type=\"0\">Con(    Raster(\"Masque_commun_GA_V5_30m.tif\") == 1,    Con(        Raster(\"OCS_GA_2026_V5_alignee_30m.tif\") == 3,        1,        0    ))</msg><msg code=\"0\" type=\"3\">réussie à vendredi 6 novembre 2026 10:24:01 (temps écoulé : 2,24 secondes)</msg></messages>"
+    },
+    {
+      "path": "D:\\03_These_Recherche_et_Projets\\Articles\\Grand_Abidjan\\Dossier_Article\\Raster_diachronie_GEE\\Projet_restructure_2026-11-23\\90_archives\\historique_ArcGIS\\GpMessages\\965580038188200",
+      "sha256": "bf73081e3b45afd3829316310d496738770303a5633bbed74a28e7c8a63b5064",
+      "content": "﻿<?xml version=\"1.0\" encoding=\"utf-8\"?><messages><msg code=\"0\" type=\"2\">Heure de début : vendredi 6 novembre 2026 13:55:41</msg><msg code=\"0\" type=\"0\">Con(    (Raster(\"Masque_commun_GA_V5_30m.tif\") == 1) &amp;    (Raster(\"OCS_GA_2026_V5_alignee_30m.tif\") &gt;= 4) &amp;    (Raster(\"OCS_GA_2026_V5_alignee_30m.tif\") &lt;= 6),    1,    0)</msg><msg code=\"0\" type=\"3\">réussie à vendredi 6 novembre 2026 13:55:44 (temps écoulé : 2,92 secondes)</msg></messages>"
+    },
+    {
+      "path": "D:\\03_These_Recherche_et_Projets\\Articles\\Grand_Abidjan\\Dossier_Article\\Raster_diachronie_GEE\\Projet_restructure_2026-11-23\\90_archives\\historique_ArcGIS\\GpMessages\\965728368240300",
+      "sha256": "6edab5984a747870c9dc94a1e07b6d948efa09627f1b82fbf654cd80ae1accf6",
+      "content": "﻿<?xml version=\"1.0\" encoding=\"utf-8\"?><messages><msg code=\"0\" type=\"2\">Heure de début : vendredi 6 novembre 2026 13:58:09</msg><msg code=\"0\" type=\"0\">Con(    (Raster(\"Masque_commun_GA_V5_30m.tif\") == 1) &amp;    (Raster(\"OCS_GA_2026_V5_alignee_30m.tif\") &gt;= 4) &amp;    (Raster(\"OCS_GA_2026_V5_alignee_30m.tif\") &lt;= 6),    1,    0)</msg><msg code=\"0\" type=\"3\">réussie à vendredi 6 novembre 2026 13:58:14 (temps écoulé : 4,77 secondes)</msg></messages>"
+    },
+    {
+      "path": "D:\\03_These_Recherche_et_Projets\\Articles\\Grand_Abidjan\\Dossier_Article\\Raster_diachronie_GEE\\Projet_restructure_2026-11-23\\90_archives\\historique_ArcGIS\\GpMessages\\965788923899200",
+      "sha256": "ad0b407db6773a2a951176f0eef8bf2e05b890150df37123e3a987e69cdcc8bc",
+      "content": "﻿<?xml version=\"1.0\" encoding=\"utf-8\"?><messages><msg code=\"0\" type=\"2\">Heure de début : vendredi 6 novembre 2026 13:59:10</msg><msg code=\"0\" type=\"0\">Con(    (Raster(\"Masque_commun_GA_V5_30m.tif\") == 1) &amp;    (Raster(\"OCS_GA_2026_V5_alignee_30m.tif\") &gt;= 4) &amp;    (Raster(\"OCS_GA_2026_V5_alignee_30m.tif\") &lt;= 6),    1,    0)</msg><msg code=\"0\" type=\"3\">réussie à vendredi 6 novembre 2026 13:59:15 (temps écoulé : 4,58 secondes)</msg></messages>"
+    }
+  ],
+  "arcgis": {
+    "LicenseLevel": "Advanced",
+    "InstallDir": "c:\\users\\traore5\\appdata\\local\\programs\\arcgis\\pro\\",
+    "Installer": "N/A",
+    "ProductName": "ArcGISPro",
+    "Version": "3.7.3",
+    "SourceDir": "N/A",
+    "InstallType": "N/A",
+    "BuildNumber": "1901",
+    "InstallDate": "29/10/2026",
+    "InstallTime": "16:39:05",
+    "SPNumber": "N/A",
+    "SPBuild": "N/A",
+    "LicenseType": "Named User"
+  }
+}

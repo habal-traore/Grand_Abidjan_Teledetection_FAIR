@@ -1,0 +1,252 @@
+[
+  {
+    "path": "assembler_v5_candidat.py",
+    "bytes": 3640,
+    "sha256": "a461393e27f7859e49b1db56848e36fed291d633a13be6ca4185777c0c58ba33"
+  },
+  {
+    "path": "audit_gee_local.py",
+    "bytes": 8824,
+    "sha256": "56a2d683870111c207e4cd03097f730391226b3238adf8e5515c1eba600ee991"
+  },
+  {
+    "path": "BILAN_reproduction_V5_2026-11-27.txt",
+    "bytes": 3251,
+    "sha256": "faeae60903851b66534dfb80b85e586ca10e15df85dc7968b214a16db3bd34f5"
+  },
+  {
+    "path": "comparaison_v5_article_01/rapport.json",
+    "bytes": 805,
+    "sha256": "bbe35423900555193ca3e03ae6447b8507ed126fe57492b54599310f987ea967"
+  },
+  {
+    "path": "comparaison_v5_export_01.json",
+    "bytes": 3388,
+    "sha256": "8bd3a00d3ecbc24cd397691de67354d66aa0916280ddf08a62b15449b5e9d803"
+  },
+  {
+    "path": "comparaison_versions_2026.json",
+    "bytes": 1643,
+    "sha256": "14179179c8c217b894e51bc4b7241a374e2159cd9cc91e9897f53905b25572b1"
+  },
+  {
+    "path": "comparer_v5_article.py",
+    "bytes": 4416,
+    "sha256": "7a6a49f01ad8c05fa5acfd7e58c08334d218dd93c2e8567e91e7ab995b78d1d4"
+  },
+  {
+    "path": "comparer_v5_export.py",
+    "bytes": 4700,
+    "sha256": "603e41cd403bf26d4a1a48fc7eedac4f47ab2ee85cdb8fc9981cbb0b29e19d4a"
+  },
+  {
+    "path": "GEE_2000_corps_original.js",
+    "bytes": 22772,
+    "sha256": "efc84df6063d0a2a6c636d90d78e73c610672a6b6c17af3e2d5948c0239800c5"
+  },
+  {
+    "path": "GEE_2000_imports_original.js",
+    "bytes": 60518,
+    "sha256": "cc8516718138cbf4500eee70b077bc1bce811f5bc9b12bbd8c32d7a15c8120fb"
+  },
+  {
+    "path": "GEE_2020_corps_original.js",
+    "bytes": 12147,
+    "sha256": "8d84ed1926831cdfcd494f6a91493131b77c96890fc71d6a9f3cf2976f82f625"
+  },
+  {
+    "path": "GEE_2020_imports_original.js",
+    "bytes": 50652,
+    "sha256": "8413abc1a61d061b13c75081a1c4719e3fd3bd9d53f78c2b19b946649df0594f"
+  },
+  {
+    "path": "GEE_2026_historique_corps_original.js",
+    "bytes": 12387,
+    "sha256": "4fdcdfef05d949ac70c68738ad91c77993eb27626bc88dcfcb0af603c32da8b7"
+  },
+  {
+    "path": "GEE_2026_historique_imports_original.js",
+    "bytes": 55506,
+    "sha256": "89df202c7b48bfc95b29e9743d63158ab3c48b21cdfdfa7f57165efaee34b39c"
+  },
+  {
+    "path": "GEE_correspondances.csv",
+    "bytes": 1194,
+    "sha256": "552ab9c0a4d5293bd528cc7feb3ba48db1b715bfe8de9726c536d29c4ab8c9c0"
+  },
+  {
+    "path": "GEE_manifest.json",
+    "bytes": 46958,
+    "sha256": "2db273058df6ccd359debfc7af9f81b922ea3f9918741f982c67fd0abcfa3128"
+  },
+  {
+    "path": "GEE_V5_complet_candidat.js",
+    "bytes": 73309,
+    "sha256": "563870f2062c8bfc9800e8f1d0d5799e77a97ad7fc7d8293909a136680f530ce"
+  },
+  {
+    "path": "GEE_V5_diagnostic_01.json",
+    "bytes": 5605,
+    "sha256": "f433077833195c611f0a5064bda1127981acaa3936ffe352b458dc9b1dbca9c3"
+  },
+  {
+    "path": "GEE_V5_diagnostic_01_console.json",
+    "bytes": 4469,
+    "sha256": "2d4004737496817a9ba4e2f9033fdeccc4199b10eeb4c3be90252029b11e10c4"
+  },
+  {
+    "path": "GEE_V5_essai_diagnostic_01.js",
+    "bytes": 76646,
+    "sha256": "d376996b5ba4d18fbd9063f63df86f23a7ac0b25091cb6d319282ab77c99a4e7"
+  },
+  {
+    "path": "GEE_V5_execution_01.json",
+    "bytes": 1342,
+    "sha256": "047ffb5129f6b31847ec6d81a14253640e6c8382c7c8886a3d4edc2b183b6f58"
+  },
+  {
+    "path": "GEE_V5_export_01_preparation.json",
+    "bytes": 889,
+    "sha256": "0ab55f47ce98373f402a5fcdd1232fe068ff332da2eb57076726e4fa853674f8"
+  },
+  {
+    "path": "GEE_V5_New_corps_original.js",
+    "bytes": 20016,
+    "sha256": "c11931a1d6333738c6020c1253265bc3d2a0d9d989df4e44a8d290afe8ea2dc9"
+  },
+  {
+    "path": "GEE_V5_New_imports_original.js",
+    "bytes": 55506,
+    "sha256": "89df202c7b48bfc95b29e9743d63158ab3c48b21cdfdfa7f57165efaee34b39c"
+  },
+  {
+    "path": "GEE_V5_original.js",
+    "bytes": 20019,
+    "sha256": "bf9c72ecc146b0c5f9232817a8bdd9c049f2e3bcce0c211eefac4867ce1ebf91"
+  },
+  {
+    "path": "GEE_V5_polygones_surfaces_01.json",
+    "bytes": 8054,
+    "sha256": "47c0225c3a969ce69620e2e95270348a44b9bd9508206e47ac05abd1ada58180"
+  },
+  {
+    "path": "GEE_V5_polygones_surfaces_01_bilan.txt",
+    "bytes": 1032,
+    "sha256": "19c5b86f4959c525d272170d621f2d1b221a01fd77f0acdd80f39e8ea654c836"
+  },
+  {
+    "path": "GEE_V5_provenance.json",
+    "bytes": 3248,
+    "sha256": "f7da68159b6b9d1a1fe4c916bbf1f8e4a514b7ee52ee8a29e0fb88e38097e60b"
+  },
+  {
+    "path": "GEE_V5_raster_brut_reference_01.json",
+    "bytes": 3054,
+    "sha256": "e49a40906f260931061100c5711d638fd8d863243b3bc0863b315a38eb327a5f"
+  },
+  {
+    "path": "GEE_V5_reexecution_sans_export.js",
+    "bytes": 79739,
+    "sha256": "5289fe41907f78976d443f0fc6a0bac99d536910095a13c33bdb9640e68d5890"
+  },
+  {
+    "path": "GEE_V5_scenes_01.csv",
+    "bytes": 4255,
+    "sha256": "e00fc88484386bebffab2ea636da993b49d0a3008a6111dd7f8986d748952b3a"
+  },
+  {
+    "path": "GEE_V5_scenes_figees_export_01.js",
+    "bytes": 79424,
+    "sha256": "d186b61fb6ee3fa7fae9c339ad28d6ebe822495ef3ab624e60e58321e643df0c"
+  },
+  {
+    "path": "GEE_V5_validation_01.csv",
+    "bytes": 329,
+    "sha256": "9bec97dbf38ce4eacd68ae6f70ac10197d0006729b73d790b0cdfcd2138f1aa1"
+  },
+  {
+    "path": "GEE_V6_corps_original.js",
+    "bytes": 36766,
+    "sha256": "0a89ba2a06ff770a82d8377d32c0712acd000e865c942d91310b8b714c5aa5a7"
+  },
+  {
+    "path": "GEE_V6_imports_original.js",
+    "bytes": 55506,
+    "sha256": "89df202c7b48bfc95b29e9743d63158ab3c48b21cdfdfa7f57165efaee34b39c"
+  },
+  {
+    "path": "GEE_visualisation_finale_original.js",
+    "bytes": 19759,
+    "sha256": "01633b96d3292522ace85ac3f71b41e3b579001c7c263903f74df6cf60dc776e"
+  },
+  {
+    "path": "harmonisation_legacy_01/rapport_harmonisation.json",
+    "bytes": 8462,
+    "sha256": "e47b080b0ccab3efed3f778e34b994b14a0df941e8b3e23b38ddc5c30f6bf21e"
+  },
+  {
+    "path": "harmonisation_verification_01/rapport_harmonisation.json",
+    "bytes": 16209,
+    "sha256": "26bb209512d5b536ae8b25071b6abc785c0f15ce196a3ad6885653a47cf593cf"
+  },
+  {
+    "path": "mesurer_polygones_v5.py",
+    "bytes": 1436,
+    "sha256": "e3d718d4dc5eb0083ecc71455542ca716b52111adadfa7b9ba1d61687bf4566b"
+  },
+  {
+    "path": "README.txt",
+    "bytes": 4513,
+    "sha256": "276a6b84205751bbd6f86becd5ec0e545e013ba0b12e78c15f6fb7dbd3aec805"
+  },
+  {
+    "path": "STATUT_VALIDATION.json",
+    "bytes": 856,
+    "sha256": "f7f9189140ed5d9bac60a04789a9d5cdc8cf393d0fb78268b1b9afb122efc87e"
+  },
+  {
+    "path": "v3_execution_02/run_report.json",
+    "bytes": 4326,
+    "sha256": "27b4f57f8f4bc5e3ac2a095c725fcba8e85b2cec1f2934d524627f0531e1c12b"
+  },
+  {
+    "path": "v3_reproductible/config.example.json",
+    "bytes": 1300,
+    "sha256": "1e64c3309e99adb5d9693c664008d92615262c434c17143586a50002a25bf3e0"
+  },
+  {
+    "path": "v3_reproductible/README.txt",
+    "bytes": 2974,
+    "sha256": "c8f74d4fe4d2f0749d0b56690d3f61c5153af54df04d5cf4ffba94e0341b56fb"
+  },
+  {
+    "path": "v3_reproductible/run_v3.py",
+    "bytes": 9840,
+    "sha256": "9262b2df7eacffa3159204f3314bbaaf83f1d141216ebe30d19d8ea25f7afb66"
+  },
+  {
+    "path": "v3_reproductible/VALIDATION.txt",
+    "bytes": 1502,
+    "sha256": "b2dfd502d0e656b80c615540c734590aec5d54d1d7f7957991735364a232b66b"
+  },
+  {
+    "path": "V5_comparaison_surfaces_01.csv",
+    "bytes": 197,
+    "sha256": "5fbc650ecc19b800e72244c7c337ad3403d0a4f0254abe68f6c6c9b066e83a2d"
+  },
+  {
+    "path": "VALIDATION_harmonisation_et_versions.txt",
+    "bytes": 3385,
+    "sha256": "443766d08188a276aa5feac3b85c3cfb251ae3821750ba31cb9aebc199a558df"
+  },
+  {
+    "path": "verifier_harmonisation.py",
+    "bytes": 6417,
+    "sha256": "58b10bf66d28a01367d55c6850e56298596bfb5fd0ed3a925eb33c1e33bfcad8"
+  },
+  {
+    "path": "verifier_versions_2026.py",
+    "bytes": 4114,
+    "sha256": "328acb73ac0f7634e0c2a90cf08555f9029d752f95d49f6fd947ba33ee277188"
+  }
+]

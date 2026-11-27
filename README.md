@@ -4,11 +4,11 @@
 
 **Responsable scientifique :** Habal Kassoum Traoré.
 
-> **État du dépôt : amorçage méthodologique.** La chaîne complète n'est pas encore reproductible de bout en bout. Les scripts GEE originaux, les échantillons de classification, les masques et les codes ayant produit toutes les simulations doivent encore être recensés et vérifiés. Les nombres ci-dessous proviennent du manuscrit, et non d'une nouvelle exécution des calculs.
+> **État au 27 novembre 2026 : reproduction partielle vérifiée.** La simulation exploratoire V3 et quatre harmonisations ont été reproduites sur les données locales avec zéro différence de pixels. La réexécution actuelle de GEE V5 est tracée, mais diffère du raster historique : 117 061 pixels de classes différentes sur le domaine brut commun (2,73 %). La chaîne complète n'est pas encore reproductible de bout en bout. Les repères du manuscrit ci-dessous ne sont pas des cibles à imposer.
 
 ## Chaîne scientifique cible
 
-1. **GEE** : Landsat Collection 2 Level-2 (2000, 2020 et 2026), masques de nuages, correction des facteurs d'échelle, composites, indices spectraux, apprentissage et classification Random Forest.
+1. **GEE** : les scripts retrouvés utilisent Landsat Collection 2 Tier 1 TOA (Landsat 7 en 2000, Landsat 8 en 2020 et dans la variante historique 2026, Landsat 8 + 9 dans V5). Les fenêtres temporelles, variables et résolutions dépendent de la version. V5 utilise 16 prédicteurs à 30 m et une séparation des polygones avant échantillonnage.
 2. **Harmonisation géographique** : grille commune en **EPSG:32630**, résolution **30 m**, nomenclature à six classes et extraction de la classe urbaine.
 3. **Analyse des changements** : surfaces, gains, pertes apparentes, transitions, fragments et statistiques par territoire.
 4. **Validation indépendante** : interprétation Sentinel-2, matrice de confusion, estimation des surfaces ajustées et incertitudes.
@@ -30,6 +30,12 @@ Les étapes, hypothèses et outils ne doivent être qualifiés de **validés** q
 | Solde net cartographique 2020–2026 | +31,47 km² |
 
 Ces valeurs sont des **repères de contrôle**, pas des valeurs à imposer aux traitements. Les erreurs de classification limitent l'interprétation de la variation 2020–2026.
+
+## Vérifications du 27 novembre 2026
+
+Le dossier `reproducibility/2026-11-27/` rassemble les sources archivées, les scripts de contrôle, les scènes GEE imposées et les rapports. Consulter son `README.txt` avant exécution. Les rasters et géodatabases ne sont pas inclus. ArcGIS Pro 3.7.3 avec Spatial Analyst est requis pour les traitements ArcPy ; l'environnement Python 3.11 général ci-dessous ne le remplace pas.
+
+Sur le masque de l'article, l'essai V5 donne 327,3408 km² urbains contre 318,8007 km² dans la référence. La différence n'est pas attribuée à une cause établie. Deux produits actuels ont une date de traitement postérieure au raster historique ; la composition des collections à l'époque reste à retrouver. V3 est un scénario multicritère à croissance imposée de 2 %/an, sans calibration CA-Markov.
 
 ## Organisation du dépôt
 
@@ -58,3 +64,4 @@ Les principes FAIR visent la possibilité de retrouver, accéder, faire interop�
 - Fixer les versions logicielles et les graines aléatoires.
 - Exécuter les scripts sur le jeu source et comparer toutes les sorties au manuscrit.
 - Ajouter un protocole de redistribution, une licence du code et une archive citable après validation.
+

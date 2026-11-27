@@ -1,0 +1,20 @@
+{
+  "file": "GEE_V5_scenes_figees_export_01.js",
+  "sha256": "d186b61fb6ee3fa7fae9c339ad28d6ebe822495ef3ab624e60e58321e643df0c",
+  "products": 53,
+  "original_export_results": false,
+  "additional_export": "FAIR_V5_20261127_01_OCS",
+  "drive_folder": "FAIR_V5_verification_20261127_01",
+  "export_submitted": true,
+  "historical_scene_identity_proven": false,
+  "task_id": "5MXXHWWXRSFHGKYLI6UM2WW4",
+  "observed_phase": "Completed",
+  "started_display": "2026-11-27 17:16:43 +0100",
+  "destination_visibility": "aucun partage demande; etat des permissions du dossier non inspecte",
+  "runtime_display": "9m",
+  "eecu_seconds": 1295.1589,
+  "downloaded_file": "FAIR_V5_20261127_01_OCS.tif",
+  "downloaded_sha256": "3d7e46c0f39c9ff9146dfe550ab00e7893c4d5c46bc0e3253eb42a24c5cd8489",
+  "downloaded_bytes": 637350,
+  "comparison_report": "comparaison_v5_export_01.json"
+}
