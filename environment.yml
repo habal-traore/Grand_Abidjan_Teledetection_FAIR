@@ -1,0 +1,15 @@
+name: grand-abidjan-fair
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - numpy
+  - rasterio
+  - pyproj
+  - pyyaml
+  - pandas
+  - matplotlib
+  - jupyterlab
+  - pytest
+# ArcPy est fourni séparément avec ArcGIS Pro (environnement Esri).
+# Les versions exactes des environnements historiques restent à identifier.

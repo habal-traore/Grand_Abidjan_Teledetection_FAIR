@@ -1,0 +1,27 @@
+# Paramètres extraits du manuscrit ; contrôler avec le code créateur original.
+trend:
+  start_year: 2026
+  urban_area_start_km2_reference: 318.80
+  annual_area_growth_rate: 0.02
+  target_years: [2030, 2040, 2050]
+  persistence_future_only: true
+  allocation_documentee:
+    urban_proximity_weight: 0.60
+    urban_distance_decay_m: 1500
+    road_access_weight: 0.40
+    road_distance_decay_m: 1000
+  V1_specific_settings: INCONNUS
+  V2_specific_settings: INCONNUS
+  V3_specific_settings: INCONNUS
+markov_ca_b:
+  neighbor_window_cells: [5, 5]
+  urban_distance_weight: 0.65
+  urban_distance_decay_m: 1500
+  neighbor_urban_fraction_weight: 0.35
+  historical_transition_period: [2000, 2020]
+  transition_matrix_full_precision: A_EXTRAIRE
+  protected_areas_mask_source: A_IDENTIFIER
+  admissible_conversion_mask_source: A_IDENTIFIER
+  random_seed: A_RENSEIGNER
+  persistence_future_only: true
+  source_simulation_code: A_RECUPERER

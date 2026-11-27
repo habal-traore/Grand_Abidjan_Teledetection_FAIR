@@ -1,0 +1,45 @@
+# Données sources, dérivées et fichiers de travail non publiables
+_audit_prive/
+data/raw/
+data/interim/
+data/processed/
+data/private/
+results/
+outputs/
+*.tif
+*.tiff
+*.img
+*.vrt
+*.gdb/
+*.aprx
+*.tbx
+*.atbx
+*.lock
+*.aux.xml
+*.ovr
+*.jp2
+*.gpkg
+*.parquet
+*.shp
+*.shx
+*.dbf
+*.prj
+*.sbn
+*.sbx
+# Identifiants et secrets
+.env
+.env.*
+*credentials*.json
+*service-account*.json
+*secret*.json
+*.p12
+*.key
+# Cache et journal local
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.pytest_cache/
+.venv/
+.DS_Store
+*.log
+inventory_local.csv
