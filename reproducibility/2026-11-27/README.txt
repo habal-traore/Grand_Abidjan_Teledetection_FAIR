@@ -127,8 +127,27 @@ Geometries/attributs identiques aux couches historiques: voir OSM_PROVENANCE.jso
 Les OID et l ordre des lignes sont exclus; les doublons sont conserves.
 Un changement de representation WKB, orientation ou ordre des sommets peut
 modifier les empreintes meme si une geometrie est topologiquement equivalente.
-La date de snapshot OSM, le fournisseur et l URL de cet extrait restent inconnus.
+La notice originale retrouvee confirme Geofabrik et des donnees OSM arretees au 2026-11-05T21:23:02Z; voir OSM_source_provenance_confirmee.json.
 Ne pas confondre date de decoupage ou modification GPKG avec capture OSM.
 Attribution OSM a documenter: OpenStreetMap contributors; la source officielle
 indique la licence ODbL: https://www.openstreetmap.org/copyright
 La provenance et les droits de la limite Grand Abidjan restent a documenter.
+
+PRECISIONS DE PROVENANCE DU 27 NOVEMBRE
+Notice jointe au GeoPackage original: OSM_README_Geofabrik_original.txt.
+Son empreinte et celle du GeoPackage original relient cette notice a la copie
+utilisee pour reproduire les decoupages. L URL latest de la notice est mutable
+et ne suffit pas a retelecharger la meme edition a l avenir. Conserver les
+SHA et le millesime; aucune URL historique exacte verifiee n est inventee.
+
+Les deux limites locales ne sont pas interchangeables: le shapefile WGS84
+et la limite du GeoPackage Web Mercator ont une difference symetrique
+geodesique d environ 0.403609 km2 apres projection commune EPSG32630.
+Le decoupage OSM verifie utilise le GeoPackage. La geometrie de l asset GEE
+users/traore74/Limite_Grand_Abidjan n a pas ete comparee a ces deux fichiers.
+Les 6 membres extraits du ZIP de limite sont identiques a ceux de l archive.
+Ces dates ZIP ne prouvent pas la creation ou publication de la limite.
+Auteur, source institutionnelle et licence de la limite restent non etablis.
+L attribut surf_ha est conserve, mais son unite/calcul ne sont pas verifies.
+Voir PROVENANCE_LIMITES.json et limite_provenance_audit_01.json.
+python auditer_provenance_limite.py --root CHEMIN_Raster_diachronie_GEE --output CHEMIN_NOUVEAU_RAPPORT.json

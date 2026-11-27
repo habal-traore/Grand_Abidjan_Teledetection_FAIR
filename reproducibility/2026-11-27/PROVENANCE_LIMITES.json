@@ -1,0 +1,21 @@
+{
+  "status": "local_geometry_and_archive_identity_audited_institutional_source_unresolved",
+  "comparison_report": "limite_provenance_audit_01.json",
+  "osm_clip_boundary": "Grand_Abidjan.gpkg/main.Grand_Abidjan, EPSG3857",
+  "local_shapefile": "Limite_Grand_Abidjan.shp, EPSG4326",
+  "shapefile_archive_members_identical": true,
+  "topological_equals_after_projection": false,
+  "symmetric_difference_geodesic_km2": 0.40360918842162574,
+  "aoi_areas_geodesic_km2": {
+    "shapefile": 3858.495723493973,
+    "geopackage": 3858.3060505407357
+  },
+  "gee_asset": "users/traore74/Limite_Grand_Abidjan",
+  "gee_asset_geometry_identity_to_local_limits": "not_tested",
+  "institutional_source": null,
+  "license": null,
+  "archive_dates_are_not_creation_or_publication_evidence": true,
+  "stored_surf_ha_attribute": "Conserve comme attribut; unite et calcul non verifies, pas utilise pour mesurer les surfaces",
+  "user_provenance_question_pending": true,
+  "no_boundary_substitution_performed": true
+}

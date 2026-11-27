@@ -37,7 +37,7 @@ Le dossier `reproducibility/2026-11-27/` rassemble les sources archivées, les s
 
 Le potentiel d’urbanisation utilisé par V3 a aussi été reproduit à l’identique à partir de la classification V5 alignée et du masque existants : classes 4 à 6 autorisées, 3 309 667 pixels, zéro différence. Le masque commun, le masque V5, le binaire urbain et le potentiel ont ensuite été reconstruits en chaîne à partir des classifications alignées historiques : les quatre sorties retrouvent les grilles, NoData et pixels de leurs références.
 
-V3 a également été relancé depuis le binaire urbain et le potentiel reconstruits : les simulations 2030, 2040 et 2050 retrouvent les pixels et NoData des références, avec respectivement 345,0798, 420,6501 et 512,7705 km² urbains. Les routes et protections ont ensuite été reproduites par découpage des deux GeoPackages locaux : géométries et attributs identiques aux références, avec 60 423 routes, 2 entités de protection et 44 340 routes après filtre. La date de capture OSM et la provenance exacte de cet extrait restent à établir.
+V3 a également été relancé depuis le binaire urbain et le potentiel reconstruits : les simulations 2030, 2040 et 2050 retrouvent les pixels et NoData des références, avec respectivement 345,0798, 420,6501 et 512,7705 km² urbains. Les routes et protections ont ensuite été reproduites par découpage des deux GeoPackages locaux : géométries et attributs identiques aux références, avec 60 423 routes, 2 entités de protection et 44 340 routes après filtre. La notice originale confirme un extrait Geofabrik arrêté au 5 novembre 2026 à 21:23:02 UTC. Les empreintes relient cette notice au GeoPackage utilisé.
 
 Sur le masque de l'article, l'essai V5 donne 327,3408 km² urbains contre 318,8007 km² dans la référence. La différence n'est pas attribuée à une cause établie. Deux produits actuels ont une date de traitement postérieure au raster historique ; la composition des collections à l'époque reste à retrouver. V3 est un scénario multicritère à croissance imposée de 2 %/an, sans calibration CA-Markov.
 
@@ -69,3 +69,7 @@ Les principes FAIR visent la possibilité de retrouver, accéder, faire interop�
 - Exécuter les scripts sur le jeu source et comparer toutes les sorties au manuscrit.
 - Ajouter un protocole de redistribution, une licence du code et une archive citable après validation.
 
+
+## Limites territoriales et provenance
+
+Le découpage OSM vérifié utilise `Grand_Abidjan.gpkg`. Cette géométrie diffère du shapefile local `Limite_Grand_Abidjan.shp` : différence symétrique géodésique d’environ 0,404 km² après projection commune. Aucun remplacement n’a été effectué. La correspondance géométrique de l’asset GEE avec ces deux limites n’est pas encore vérifiée. Auteur institutionnel et licence de la limite restent à documenter.

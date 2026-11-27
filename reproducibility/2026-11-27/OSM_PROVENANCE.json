@@ -14,9 +14,9 @@
       "source_unchanged": true
     }
   ],
-  "osm_snapshot_date": null,
-  "osm_download_url": null,
-  "osm_extract_publisher": null,
+  "osm_snapshot_date": "2026-11-05T21:23:02Z",
+  "osm_download_url": "https://download.geofabrik.de/africa/ivory-coast-latest-free.gpkg.zip",
+  "osm_extract_publisher": "Geofabrik",
   "clip_date_observed_in_metadata": "2026-11-06",
   "source_modification_dates_not_snapshot_dates": true,
   "clipping_method": "PairwiseClip, limite Grand_Abidjan, sortie EPSG32630",
@@ -33,11 +33,14 @@
     "attribution": "OpenStreetMap contributors"
   },
   "limits": [
-    "Date de capture OSM, URL de telechargement et fournisseur de cet extrait non etablis",
-    "Date interne gpkg_contents.last_change non assimilee a date extraction",
+    "URL latest documentee par la notice, mutable; archive historique telechargeable exacte non verifiee",
+    "Date as-of issue de la notice originale, distincte de la date de telechargement ou modification GPKG",
     "Empreintes exactes WKB et attributs, pas equivalence topologique generale",
     "Deux entites OSM ne demontrent pas une couverture exhaustive des espaces proteges",
-    "Droits et provenance de la limite Grand Abidjan restent a documenter",
+    "Droits et provenance institutionnelle de la limite Grand Abidjan restent a documenter",
     "Aucune redistribution des GeoPackages dans cette contribution"
-  ]
+  ],
+  "source_evidence": "OSM_source_provenance_confirmee.json",
+  "source_readme": "OSM_README_Geofabrik_original.txt",
+  "historical_dated_download_url_verified": false
 }

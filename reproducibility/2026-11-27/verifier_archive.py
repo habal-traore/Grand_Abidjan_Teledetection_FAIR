@@ -20,6 +20,13 @@ def verify(root):
         return json.loads((root/path).read_text(encoding='utf-8'))
     if read('v3_execution_02/run_report.json')['status'] != 'passed':
         failures.append('V3 non validee')
+    osm_source = read('OSM_source_provenance_confirmee.json')
+    notice = root/'OSM_README_Geofabrik_original.txt'
+    if hashlib.sha256(notice.read_bytes()).hexdigest() != osm_source['readme_sha256'] or not osm_source['source_matches_copied_gpkg']:
+        failures.append('Preuve de source OSM incoherente')
+    boundary = read('limite_provenance_audit_01.json')
+    if not all(x['extracted_file_identical'] for x in boundary['archive']['members']):
+        failures.append('Archive shapefile et extraction non identiques')
     for name in ('vecteurs_v3_audit_01.json','osm_decoupage_comparaison_01.json'):
         vectors = read(name)
         if vectors['status'] != 'passed' or not all(c['equal'] for c in vectors['comparisons']):

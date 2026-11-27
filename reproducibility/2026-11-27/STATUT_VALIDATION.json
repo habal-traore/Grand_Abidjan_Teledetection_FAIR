@@ -28,5 +28,9 @@
   "config_preparer_matches_executed_config_after_path_normalization": true,
   "vector_exact_geometry_attribute_hashes": "verified_for_original_structured_work_and_filtered_copies",
   "osm_clipping_from_local_geopackages": "passed",
-  "osm_snapshot_date": "not_established"
+  "osm_snapshot_date": "2026-11-05T21:23:02Z_confirmed_by_original_readme",
+  "osm_extract_publisher": "Geofabrik_confirmed_by_original_readme",
+  "aoi_local_geometry_identity": "different_boundaries_documented",
+  "aoi_institutional_source": "unresolved",
+  "gee_aoi_vs_local_geometry": "not_tested"
 }

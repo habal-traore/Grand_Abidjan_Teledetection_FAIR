@@ -1,0 +1,179 @@
+{
+  "scope": "Comparaison geometrique des limites locales; aucune attribution institutionnelle deduite",
+  "datasets": [
+    {
+      "role": "shapefile",
+      "path": "D:\\03_These_Recherche_et_Projets\\Articles\\Grand_Abidjan\\Dossier_Article\\Raster_diachronie_GEE\\Limites_GA\\drive-download-20261012T152236Z-1-001\\Limite_Grand_Abidjan.shp",
+      "rows": 1,
+      "epsg": 4326,
+      "crs_wkt": "GEOGCS[\"GCS_WGS_1984\",DATUM[\"D_WGS_1984\",SPHEROID[\"WGS_1984\",6378137.0,298.257223563]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]]",
+      "attributes": [
+        {
+          "FID": 0,
+          "surf_ha": 3830893.737,
+          "id": 0
+        }
+      ],
+      "point_count": 1392,
+      "part_count": 1,
+      "exact_wkb_sha256": "116f45d964fd006dbc33d87d0aefb9c48fc950e031b45f6dd5fb98a2e47c8f1e",
+      "area_geodesic_km2": 3858.495723493973,
+      "metadata_xml_sha256": "07e591ec9910d2ff6918cdbe4b444de714e9311ec80567018cd02a57560bcfbb",
+      "descriptions": [],
+      "processes": []
+    },
+    {
+      "role": "geopackage",
+      "path": "D:\\03_These_Recherche_et_Projets\\Articles\\Grand_Abidjan\\Dossier_Article\\Raster_diachronie_GEE\\Projet_restructure_2026-11-23\\01_sources\\Dependances_externes\\Grand_Abidjan.gpkg\\main.Grand_Abidjan",
+      "rows": 1,
+      "epsg": 3857,
+      "crs_wkt": "PROJCS[\"WGS_1984_Web_Mercator_Auxiliary_Sphere\",GEOGCS[\"GCS_WGS_1984\",DATUM[\"D_WGS_1984\",SPHEROID[\"WGS_1984\",6378137.0,298.257223563]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]],PROJECTION[\"Mercator_Auxiliary_Sphere\"],PARAMETER[\"False_Easting\",0.0],PARAMETER[\"False_Northing\",0.0],PARAMETER[\"Central_Meridian\",0.0],PARAMETER[\"Standard_Parallel_1\",0.0],PARAMETER[\"Auxiliary_Sphere_Type\",0.0],UNIT[\"Meter\",1.0]]",
+      "attributes": [
+        {
+          "fid": 1,
+          "id": null,
+          "surf_ha": 3830893.737
+        }
+      ],
+      "point_count": 1389,
+      "part_count": 1,
+      "exact_wkb_sha256": "ef2f866a28355540d957ec2a7b77cc155cd3e4642964f4032e1f10e28765d7c5",
+      "area_geodesic_km2": 3858.3060505407357,
+      "metadata_xml_sha256": "07e591ec9910d2ff6918cdbe4b444de714e9311ec80567018cd02a57560bcfbb",
+      "descriptions": [],
+      "processes": []
+    }
+  ],
+  "comparison_epsg": 32630,
+  "topological_equals_after_projection": false,
+  "symmetric_difference_geodesic_m2": 403609.18842162576,
+  "source_files": [
+    {
+      "file": "D:\\03_These_Recherche_et_Projets\\Articles\\Grand_Abidjan\\Dossier_Article\\Raster_diachronie_GEE\\Projet_restructure_2026-11-23\\01_sources\\Dependances_externes\\Grand_Abidjan.gpkg",
+      "sha256": "dc80d3ac87ba7d2fd845816c3d0a1395b2c858748b5dbf5bd03f667022726c1f",
+      "bytes": 139264
+    },
+    {
+      "file": "D:\\03_These_Recherche_et_Projets\\Articles\\Grand_Abidjan\\Dossier_Article\\Raster_diachronie_GEE\\Limites_GA\\drive-download-20261012T152236Z-1-001\\Limite_Grand_Abidjan.cpg",
+      "sha256": "3ad3031f5503a4404af825262ee8232cc04d4ea6683d42c5dd0a2f2a27ac9824",
+      "bytes": 5
+    },
+    {
+      "file": "D:\\03_These_Recherche_et_Projets\\Articles\\Grand_Abidjan\\Dossier_Article\\Raster_diachronie_GEE\\Limites_GA\\drive-download-20261012T152236Z-1-001\\Limite_Grand_Abidjan.dbf",
+      "sha256": "c5b0a902324e880fc5cdac4f603ac704a9cc48251d3f2e03cfabfae86a9247a5",
+      "bytes": 110
+    },
+    {
+      "file": "D:\\03_These_Recherche_et_Projets\\Articles\\Grand_Abidjan\\Dossier_Article\\Raster_diachronie_GEE\\Limites_GA\\drive-download-20261012T152236Z-1-001\\Limite_Grand_Abidjan.fix",
+      "sha256": "1f84ee8e6d835074df79102e1239a6aa417f27618b7da143cb277f994933f1c9",
+      "bytes": 25
+    },
+    {
+      "file": "D:\\03_These_Recherche_et_Projets\\Articles\\Grand_Abidjan\\Dossier_Article\\Raster_diachronie_GEE\\Limites_GA\\drive-download-20261012T152236Z-1-001\\Limite_Grand_Abidjan.prj",
+      "sha256": "de5c1395a1ffc517ee2112b217c89595d01a7944eb65374c06547d4771b29167",
+      "bytes": 335
+    },
+    {
+      "file": "D:\\03_These_Recherche_et_Projets\\Articles\\Grand_Abidjan\\Dossier_Article\\Raster_diachronie_GEE\\Limites_GA\\drive-download-20261012T152236Z-1-001\\Limite_Grand_Abidjan.shp",
+      "sha256": "e7df8f936c849c4a19fe385d8335f13bd9904027585bb0aad7ed6ea6f6271eb3",
+      "bytes": 22428
+    },
+    {
+      "file": "D:\\03_These_Recherche_et_Projets\\Articles\\Grand_Abidjan\\Dossier_Article\\Raster_diachronie_GEE\\Limites_GA\\drive-download-20261012T152236Z-1-001\\Limite_Grand_Abidjan.shx",
+      "sha256": "d19d1cd353ddd7d519694ccc6d65f972dd9a7709dc57981f3b49a5df7beced28",
+      "bytes": 108
+    }
+  ],
+  "archive": {
+    "path": "D:\\03_These_Recherche_et_Projets\\Articles\\Grand_Abidjan\\Dossier_Article\\Raster_diachronie_GEE\\Limites_GA\\drive-download-20261012T152236Z-1-001.zip",
+    "sha256": "b6b8391d8f4a5475480e4b25bad3d3afe1094c32fbd4b29ff05a1377100783d9",
+    "members": [
+      {
+        "name": "Limite_Grand_Abidjan.cpg",
+        "size": 5,
+        "member_timestamp": [
+          2026,
+          10,
+          12,
+          8,
+          13,
+          12
+        ],
+        "member_sha256": "3ad3031f5503a4404af825262ee8232cc04d4ea6683d42c5dd0a2f2a27ac9824",
+        "extracted_file_identical": true
+      },
+      {
+        "name": "Limite_Grand_Abidjan.prj",
+        "size": 335,
+        "member_timestamp": [
+          2026,
+          10,
+          12,
+          8,
+          13,
+          10
+        ],
+        "member_sha256": "de5c1395a1ffc517ee2112b217c89595d01a7944eb65374c06547d4771b29167",
+        "extracted_file_identical": true
+      },
+      {
+        "name": "Limite_Grand_Abidjan.fix",
+        "size": 25,
+        "member_timestamp": [
+          2026,
+          10,
+          12,
+          8,
+          13,
+          10
+        ],
+        "member_sha256": "1f84ee8e6d835074df79102e1239a6aa417f27618b7da143cb277f994933f1c9",
+        "extracted_file_identical": true
+      },
+      {
+        "name": "Limite_Grand_Abidjan.dbf",
+        "size": 110,
+        "member_timestamp": [
+          2026,
+          10,
+          12,
+          8,
+          12,
+          0
+        ],
+        "member_sha256": "c5b0a902324e880fc5cdac4f603ac704a9cc48251d3f2e03cfabfae86a9247a5",
+        "extracted_file_identical": true
+      },
+      {
+        "name": "Limite_Grand_Abidjan.shp",
+        "size": 22428,
+        "member_timestamp": [
+          2026,
+          10,
+          12,
+          8,
+          13,
+          12
+        ],
+        "member_sha256": "e7df8f936c849c4a19fe385d8335f13bd9904027585bb0aad7ed6ea6f6271eb3",
+        "extracted_file_identical": true
+      },
+      {
+        "name": "Limite_Grand_Abidjan.shx",
+        "size": 108,
+        "member_timestamp": [
+          2026,
+          10,
+          12,
+          8,
+          13,
+          12
+        ],
+        "member_sha256": "d19d1cd353ddd7d519694ccc6d65f972dd9a7709dc57981f3b49a5df7beced28",
+        "extracted_file_identical": true
+      }
+    ]
+  },
+  "institutional_source": null,
+  "redistribution_license": null
+}

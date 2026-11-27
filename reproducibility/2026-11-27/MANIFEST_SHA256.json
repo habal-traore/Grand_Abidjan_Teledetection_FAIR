@@ -10,6 +10,11 @@
     "sha256": "32e71297298ba83b2c529b6a5cd3c2e6ad129f0a65bd85c411d86aafa4ba631d"
   },
   {
+    "path": "auditer_provenance_limite.py",
+    "bytes": 4229,
+    "sha256": "f63f592041bbcc8c74e704642a67cbe90e3e0fe808300215e1f189fcb7813b24"
+  },
+  {
     "path": "auditer_vecteurs_v3.py",
     "bytes": 6682,
     "sha256": "64cd221ebb06bb482784f2256f91695b6efdd312ac2f27a146f9a51045d6d4a3"
@@ -200,6 +205,11 @@
     "sha256": "26bb209512d5b536ae8b25071b6abc785c0f15ce196a3ad6885653a47cf593cf"
   },
   {
+    "path": "limite_provenance_audit_01.json",
+    "bytes": 7176,
+    "sha256": "8420c8deccfc22b36d4bb7428b5475094d18a05ffdfab2bcca834fab22c9d3c4"
+  },
+  {
     "path": "masques_verification_01/rapport.json",
     "bytes": 11411,
     "sha256": "a45f58b6cf080fbf51326c7c1ba835ce34619b30319ea6f23171c0c0f4a16b6b"
@@ -226,8 +236,18 @@
   },
   {
     "path": "OSM_PROVENANCE.json",
-    "bytes": 1735,
-    "sha256": "bcbfb95bed3ac4af9ee2c72b3b3544fa075b76135e527def3d9c0a567f2a6843"
+    "bytes": 2060,
+    "sha256": "ec84c2d1c7167c52241a31c5395a34d4cf7a7456933db4d0c2b028dcb5929847"
+  },
+  {
+    "path": "OSM_README_Geofabrik_original.txt",
+    "bytes": 659,
+    "sha256": "9d68d676bebcf4d7b93cb8522edb3ba9f2eb1d4d9038383e1be8773f422a1385"
+  },
+  {
+    "path": "OSM_source_provenance_confirmee.json",
+    "bytes": 804,
+    "sha256": "636868d67f43f53b936dfd13af0443a6af482df024d4fce744a3b96103c779cf"
   },
   {
     "path": "potentiel_verification_01/rapport.json",
@@ -240,9 +260,14 @@
     "sha256": "d0c7ca17d7bfa3c10a95720cfed854c4142961387a3049ad4ff98806eceb7bb4"
   },
   {
+    "path": "PROVENANCE_LIMITES.json",
+    "bytes": 1019,
+    "sha256": "bd347e70f86a5e70d87fde9edbc763cf1c6f81ce1a904c5ee45816e42d8aa1ae"
+  },
+  {
     "path": "README.txt",
-    "bytes": 9234,
-    "sha256": "0ef8cea914fd3a94ade8c99a0ef513f458da9e166bb359102667ba8bec2e5ec4"
+    "bytes": 10582,
+    "sha256": "ef2bdce4aa39b18a7ee8dfc672f9b85b7c2db73da6f176f8f49849d41a2a844f"
   },
   {
     "path": "reconstruire_masques_v3.py",
@@ -261,8 +286,8 @@
   },
   {
     "path": "STATUT_VALIDATION.json",
-    "bytes": 1583,
-    "sha256": "e6de9b634598d8803a1011a026b4fc689c026b824bb8450e1a36f5c37d12bd57"
+    "bytes": 1847,
+    "sha256": "495f6e111654be794599ce3a6b1d3bfb1ffdb82e7af690a661de52791b81b701"
   },
   {
     "path": "v3_depuis_masques_01/run_report.json",
@@ -316,8 +341,8 @@
   },
   {
     "path": "verifier_archive.py",
-    "bytes": 3608,
-    "sha256": "8c20a57423c937364199a0a21818e00c00cb2927f3767fe0fa9d865eebd3aa6c"
+    "bytes": 4142,
+    "sha256": "d82a1e766b7a1699648fa4fc43f20e1ccc4f1c186a92fa47a9b13d2f24d3b6be"
   },
   {
     "path": "verifier_harmonisation.py",
