@@ -50,7 +50,7 @@ Rasters, GDB, APRX et caches sont exclus de ce dossier. Les fichiers requis
 et empreintes figurent dans config.example.json et les rapports. L acces
 aux TIFF historiques, au potentiel d urbanisation et aux couches OSM locales
 reste necessaire. Le potentiel est regenere depuis la V5 alignee et le masque V5 existants; voir potentiel_verification_01/rapport.json. Les masques amont sont maintenant reconstruits et verifies: voir masques_verification_01/rapport.json.
-Les signatures geometriques canoniques des vecteurs restent a completer.
+Les empreintes exactes WKB et attributs des vecteurs sont verifiees; elles ne constituent pas une canonicalisation topologique.
 Les geometres d apprentissage sont presents dans les sources GEE archivees;
 leurs droits de redistribution restent a confirmer avant publication.
 Aucune licence ou DOI n est invente. Ce dossier ne declare pas une chaine
@@ -113,3 +113,22 @@ references, NoData identiques. Surfaces: 345.0798, 420.6501, 512.7705 km2.
 Rapport: v3_depuis_masques_01/run_report.json. Les rasters ne sont pas inclus.
 Cette verification ne remplace pas la provenance Landsat historique, ni
 la qualification des donnees OSM ou la calibration scientifique du modele.
+
+PROVENANCE ET RECONSTRUCTION OSM
+python auditer_vecteurs_v3.py --root CHEMIN_Raster_diachronie_GEE --work-gdb CHEMIN_WORK_GDB_V3 --config v3_reproductible/config.example.json --output CHEMIN_NOUVEAU_RAPPORT.json
+python reproduire_decoupage_osm_v3.py --root CHEMIN_Raster_diachronie_GEE --config v3_reproductible/config.example.json --output CHEMIN_NOUVEAU_DECOUPAGE
+python auditer_vecteurs_v3.py --root CHEMIN_Raster_diachronie_GEE --work-gdb CHEMIN_NOUVEAU_DECOUPAGE/work.gdb --config v3_reproductible/config.example.json --output CHEMIN_NOUVEAU_RAPPORT_DECOUPAGE.json
+Le decoupage copie ivory-coast.gpkg et Grand_Abidjan.gpkg avant traitement.
+Leurs empreintes avant/apres lecture sont verifiees. Les sources sont dans
+Projet_restructure_2026-11-23/01_sources/Dependances_externes. Les GeoPackages
+ne sont pas fournis par GitHub. Le script utilise ArcGIS Pro sous licence.
+Resultat: 60423 routes, 2 protections, 44340 routes apres filtre de 12 fclass.
+Geometries/attributs identiques aux couches historiques: voir OSM_PROVENANCE.json.
+Les OID et l ordre des lignes sont exclus; les doublons sont conserves.
+Un changement de representation WKB, orientation ou ordre des sommets peut
+modifier les empreintes meme si une geometrie est topologiquement equivalente.
+La date de snapshot OSM, le fournisseur et l URL de cet extrait restent inconnus.
+Ne pas confondre date de decoupage ou modification GPKG avec capture OSM.
+Attribution OSM a documenter: OpenStreetMap contributors; la source officielle
+indique la licence ODbL: https://www.openstreetmap.org/copyright
+La provenance et les droits de la limite Grand Abidjan restent a documenter.

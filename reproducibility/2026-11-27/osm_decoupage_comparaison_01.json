@@ -1,0 +1,628 @@
+{
+  "method": "SHA256 des WKB ArcPy exacts et attributs JSON tries; multiensemble de SHA de lignes trie, doublons conserves; OID et champs geometriques calcules exclus",
+  "limitations": [
+    "Pas une equivalence topologique: orientation et ordre des sommets/parties peuvent changer les empreintes",
+    "Depend de la representation WKB produite par ArcPy; environnement documente",
+    "Une identite de copies ne prouve pas la date ni la completude de l extraction OSM"
+  ],
+  "arcgis": {
+    "LicenseLevel": "Advanced",
+    "InstallDir": "c:\\users\\traore5\\appdata\\local\\programs\\arcgis\\pro\\",
+    "Installer": "N/A",
+    "ProductName": "ArcGISPro",
+    "Version": "3.7.3",
+    "SourceDir": "N/A",
+    "InstallType": "N/A",
+    "BuildNumber": "1901",
+    "InstallDate": "29/10/2026",
+    "InstallTime": "16:39:05",
+    "SPNumber": "N/A",
+    "SPBuild": "N/A",
+    "LicenseType": "Named User"
+  },
+  "road_classes": [
+    "motorway",
+    "motorway_link",
+    "trunk",
+    "trunk_link",
+    "primary",
+    "primary_link",
+    "secondary",
+    "secondary_link",
+    "tertiary",
+    "tertiary_link",
+    "residential",
+    "unclassified"
+  ],
+  "datasets": [
+    {
+      "path": "D:\\03_These_Recherche_et_Projets\\Articles\\Grand_Abidjan\\Dossier_Article\\Raster_diachronie_GEE\\Carte_diachronie\\Carte_diachronie.gdb\\OSM_GA_Routes",
+      "role": "original",
+      "group": "routes",
+      "count": 60423,
+      "null_or_empty_geometries": 0,
+      "shape_type": "Polyline",
+      "epsg": 32630,
+      "crs_wkt_sha256": "c05e9c2713f1e1ada3a79f092dbc1985fa624ec7a3d037fd9f6766e3c5820f8b",
+      "schema": [
+        {
+          "name": "bridge",
+          "type": "String",
+          "length": 1
+        },
+        {
+          "name": "code",
+          "type": "Integer",
+          "length": 4
+        },
+        {
+          "name": "fclass",
+          "type": "String",
+          "length": 28
+        },
+        {
+          "name": "layer",
+          "type": "Integer",
+          "length": 4
+        },
+        {
+          "name": "maxspeed",
+          "type": "Integer",
+          "length": 4
+        },
+        {
+          "name": "name",
+          "type": "String",
+          "length": 100
+        },
+        {
+          "name": "oneway",
+          "type": "String",
+          "length": 1
+        },
+        {
+          "name": "osm_id",
+          "type": "String",
+          "length": 12
+        },
+        {
+          "name": "ref",
+          "type": "String",
+          "length": 20
+        },
+        {
+          "name": "tunnel",
+          "type": "String",
+          "length": 1
+        }
+      ],
+      "exact_geometry_multiset_sha256": "e67fee21642e51eaf067b0b23856a5da1cb0120700fbbf80d04b4fa21abff4a6",
+      "exact_geometry_attributes_multiset_sha256": "ca532874c18b97ce644437627357b93dd6f1fd934b483bf0361867989bffa9c1",
+      "fclass_counts": {
+        "busway": 1,
+        "cycleway": 4,
+        "footway": 2904,
+        "living_street": 18,
+        "motorway": 252,
+        "motorway_link": 226,
+        "path": 1918,
+        "pedestrian": 206,
+        "primary": 511,
+        "primary_link": 123,
+        "residential": 37969,
+        "secondary": 1353,
+        "secondary_link": 81,
+        "service": 8187,
+        "steps": 88,
+        "tertiary": 1886,
+        "tertiary_link": 47,
+        "track": 2619,
+        "track_grade2": 18,
+        "track_grade3": 87,
+        "track_grade4": 9,
+        "track_grade5": 24,
+        "trunk": 355,
+        "trunk_link": 134,
+        "unclassified": 1403
+      },
+      "selected_road_count": 44340,
+      "selected_road_geometry_attributes_sha256": "5feeb87d871b6a801748d42d1c44d9f3b6355e9a3cc7c539a2c1937aac9e5f05",
+      "metadata_xml_sha256": "9f38b62498d7a8104f540adcf3701da4bc3ca667ce763c96efb6f40b06e776e0",
+      "metadata_processes": [
+        {
+          "attributes": {
+            "ToolSource": "c:\\users\\traore5\\appdata\\local\\programs\\arcgis\\pro\\Resources\\ArcToolbox\\toolboxes\\Analysis Tools.tbx\\PairwiseClip",
+            "Date": "20261106",
+            "Time": "151708"
+          },
+          "text": "PairwiseClip Couches_OSM\\main.gis_osm_roads_free main.Grand_Abidjan D:\\Dossier_Article\\Raster_diachronie_GEE\\Carte_diachronie\\Carte_diachronie.gdb\\OSM_GA_Routes # DEFAULT_PRECISION"
+        }
+      ],
+      "metadata_descriptions": []
+    },
+    {
+      "path": "D:\\03_These_Recherche_et_Projets\\Articles\\Grand_Abidjan\\Dossier_Article\\Raster_diachronie_GEE\\Projet_restructure_2026-11-23\\02_donnees_preparees\\Geodatabases\\Carte_diachronie.gdb\\OSM_GA_Routes",
+      "role": "structured",
+      "group": "routes",
+      "count": 60423,
+      "null_or_empty_geometries": 0,
+      "shape_type": "Polyline",
+      "epsg": 32630,
+      "crs_wkt_sha256": "c05e9c2713f1e1ada3a79f092dbc1985fa624ec7a3d037fd9f6766e3c5820f8b",
+      "schema": [
+        {
+          "name": "bridge",
+          "type": "String",
+          "length": 1
+        },
+        {
+          "name": "code",
+          "type": "Integer",
+          "length": 4
+        },
+        {
+          "name": "fclass",
+          "type": "String",
+          "length": 28
+        },
+        {
+          "name": "layer",
+          "type": "Integer",
+          "length": 4
+        },
+        {
+          "name": "maxspeed",
+          "type": "Integer",
+          "length": 4
+        },
+        {
+          "name": "name",
+          "type": "String",
+          "length": 100
+        },
+        {
+          "name": "oneway",
+          "type": "String",
+          "length": 1
+        },
+        {
+          "name": "osm_id",
+          "type": "String",
+          "length": 12
+        },
+        {
+          "name": "ref",
+          "type": "String",
+          "length": 20
+        },
+        {
+          "name": "tunnel",
+          "type": "String",
+          "length": 1
+        }
+      ],
+      "exact_geometry_multiset_sha256": "e67fee21642e51eaf067b0b23856a5da1cb0120700fbbf80d04b4fa21abff4a6",
+      "exact_geometry_attributes_multiset_sha256": "ca532874c18b97ce644437627357b93dd6f1fd934b483bf0361867989bffa9c1",
+      "fclass_counts": {
+        "busway": 1,
+        "cycleway": 4,
+        "footway": 2904,
+        "living_street": 18,
+        "motorway": 252,
+        "motorway_link": 226,
+        "path": 1918,
+        "pedestrian": 206,
+        "primary": 511,
+        "primary_link": 123,
+        "residential": 37969,
+        "secondary": 1353,
+        "secondary_link": 81,
+        "service": 8187,
+        "steps": 88,
+        "tertiary": 1886,
+        "tertiary_link": 47,
+        "track": 2619,
+        "track_grade2": 18,
+        "track_grade3": 87,
+        "track_grade4": 9,
+        "track_grade5": 24,
+        "trunk": 355,
+        "trunk_link": 134,
+        "unclassified": 1403
+      },
+      "selected_road_count": 44340,
+      "selected_road_geometry_attributes_sha256": "5feeb87d871b6a801748d42d1c44d9f3b6355e9a3cc7c539a2c1937aac9e5f05",
+      "metadata_xml_sha256": "9f38b62498d7a8104f540adcf3701da4bc3ca667ce763c96efb6f40b06e776e0",
+      "metadata_processes": [
+        {
+          "attributes": {
+            "ToolSource": "c:\\users\\traore5\\appdata\\local\\programs\\arcgis\\pro\\Resources\\ArcToolbox\\toolboxes\\Analysis Tools.tbx\\PairwiseClip",
+            "Date": "20261106",
+            "Time": "151708"
+          },
+          "text": "PairwiseClip Couches_OSM\\main.gis_osm_roads_free main.Grand_Abidjan D:\\Dossier_Article\\Raster_diachronie_GEE\\Carte_diachronie\\Carte_diachronie.gdb\\OSM_GA_Routes # DEFAULT_PRECISION"
+        }
+      ],
+      "metadata_descriptions": []
+    },
+    {
+      "path": "osm_decoupage_verification_01\\work.gdb\\routes",
+      "role": "work_copy",
+      "group": "routes",
+      "count": 60423,
+      "null_or_empty_geometries": 0,
+      "shape_type": "Polyline",
+      "epsg": 32630,
+      "crs_wkt_sha256": "c05e9c2713f1e1ada3a79f092dbc1985fa624ec7a3d037fd9f6766e3c5820f8b",
+      "schema": [
+        {
+          "name": "bridge",
+          "type": "String",
+          "length": 1
+        },
+        {
+          "name": "code",
+          "type": "Integer",
+          "length": 4
+        },
+        {
+          "name": "fclass",
+          "type": "String",
+          "length": 28
+        },
+        {
+          "name": "layer",
+          "type": "Integer",
+          "length": 4
+        },
+        {
+          "name": "maxspeed",
+          "type": "Integer",
+          "length": 4
+        },
+        {
+          "name": "name",
+          "type": "String",
+          "length": 100
+        },
+        {
+          "name": "oneway",
+          "type": "String",
+          "length": 1
+        },
+        {
+          "name": "osm_id",
+          "type": "String",
+          "length": 12
+        },
+        {
+          "name": "ref",
+          "type": "String",
+          "length": 20
+        },
+        {
+          "name": "tunnel",
+          "type": "String",
+          "length": 1
+        }
+      ],
+      "exact_geometry_multiset_sha256": "e67fee21642e51eaf067b0b23856a5da1cb0120700fbbf80d04b4fa21abff4a6",
+      "exact_geometry_attributes_multiset_sha256": "ca532874c18b97ce644437627357b93dd6f1fd934b483bf0361867989bffa9c1",
+      "fclass_counts": {
+        "busway": 1,
+        "cycleway": 4,
+        "footway": 2904,
+        "living_street": 18,
+        "motorway": 252,
+        "motorway_link": 226,
+        "path": 1918,
+        "pedestrian": 206,
+        "primary": 511,
+        "primary_link": 123,
+        "residential": 37969,
+        "secondary": 1353,
+        "secondary_link": 81,
+        "service": 8187,
+        "steps": 88,
+        "tertiary": 1886,
+        "tertiary_link": 47,
+        "track": 2619,
+        "track_grade2": 18,
+        "track_grade3": 87,
+        "track_grade4": 9,
+        "track_grade5": 24,
+        "trunk": 355,
+        "trunk_link": 134,
+        "unclassified": 1403
+      },
+      "selected_road_count": 44340,
+      "selected_road_geometry_attributes_sha256": "5feeb87d871b6a801748d42d1c44d9f3b6355e9a3cc7c539a2c1937aac9e5f05",
+      "metadata_xml_sha256": "ca32dc77444f3f6c3868afed80d8d35926978f9c93ae2f53c042e65113def595",
+      "metadata_processes": [
+        {
+          "attributes": {
+            "ToolSource": "c:\\users\\traore5\\appdata\\local\\programs\\arcgis\\pro\\Resources\\ArcToolbox\\toolboxes\\Analysis Tools.tbx\\PairwiseClip",
+            "Date": "20261127",
+            "Time": "190535"
+          },
+          "text": "PairwiseClip \"C:\\Users\\traore5\\Documents\\ChatGPT\\Article Télédétection\\osm_decoupage_verification_01\\ivory-coast.gpkg\\main.gis_osm_roads_free\" \"C:\\Users\\traore5\\Documents\\ChatGPT\\Article Télédétection\\osm_decoupage_verification_01\\Grand_Abidjan.gpkg\\main.Grand_Abidjan\" \"C:\\Users\\traore5\\Documents\\ChatGPT\\Article Télédétection\\osm_decoupage_verification_01\\work.gdb\\routes\" # DEFAULT_PRECISION"
+        }
+      ],
+      "metadata_descriptions": []
+    },
+    {
+      "path": "osm_decoupage_verification_01\\work.gdb\\structured_routes",
+      "role": "work_selected",
+      "group": "routes",
+      "count": 44340,
+      "null_or_empty_geometries": 0,
+      "shape_type": "Polyline",
+      "epsg": 32630,
+      "crs_wkt_sha256": "c05e9c2713f1e1ada3a79f092dbc1985fa624ec7a3d037fd9f6766e3c5820f8b",
+      "schema": [
+        {
+          "name": "bridge",
+          "type": "String",
+          "length": 1
+        },
+        {
+          "name": "code",
+          "type": "Integer",
+          "length": 4
+        },
+        {
+          "name": "fclass",
+          "type": "String",
+          "length": 28
+        },
+        {
+          "name": "layer",
+          "type": "Integer",
+          "length": 4
+        },
+        {
+          "name": "maxspeed",
+          "type": "Integer",
+          "length": 4
+        },
+        {
+          "name": "name",
+          "type": "String",
+          "length": 100
+        },
+        {
+          "name": "oneway",
+          "type": "String",
+          "length": 1
+        },
+        {
+          "name": "osm_id",
+          "type": "String",
+          "length": 12
+        },
+        {
+          "name": "ref",
+          "type": "String",
+          "length": 20
+        },
+        {
+          "name": "tunnel",
+          "type": "String",
+          "length": 1
+        }
+      ],
+      "exact_geometry_multiset_sha256": "5ed3e53b493281a00b08e9062746575a180f7b5923bbbbe39fcc0fe3c7f2af43",
+      "exact_geometry_attributes_multiset_sha256": "5feeb87d871b6a801748d42d1c44d9f3b6355e9a3cc7c539a2c1937aac9e5f05",
+      "fclass_counts": {
+        "motorway": 252,
+        "motorway_link": 226,
+        "primary": 511,
+        "primary_link": 123,
+        "residential": 37969,
+        "secondary": 1353,
+        "secondary_link": 81,
+        "tertiary": 1886,
+        "tertiary_link": 47,
+        "trunk": 355,
+        "trunk_link": 134,
+        "unclassified": 1403
+      },
+      "selected_road_count": 44340,
+      "selected_road_geometry_attributes_sha256": "5feeb87d871b6a801748d42d1c44d9f3b6355e9a3cc7c539a2c1937aac9e5f05",
+      "metadata_xml_sha256": "de1fb386c4decb17779f149498c6271025108d914e721abda52337b6ff5beef4",
+      "metadata_processes": [
+        {
+          "attributes": {
+            "ToolSource": "c:\\users\\traore5\\appdata\\local\\programs\\arcgis\\pro\\Resources\\ArcToolbox\\toolboxes\\Analysis Tools.tbx\\PairwiseClip",
+            "Date": "20261127",
+            "Time": "190535"
+          },
+          "text": "PairwiseClip \"C:\\Users\\traore5\\Documents\\ChatGPT\\Article Télédétection\\osm_decoupage_verification_01\\ivory-coast.gpkg\\main.gis_osm_roads_free\" \"C:\\Users\\traore5\\Documents\\ChatGPT\\Article Télédétection\\osm_decoupage_verification_01\\Grand_Abidjan.gpkg\\main.Grand_Abidjan\" \"C:\\Users\\traore5\\Documents\\ChatGPT\\Article Télédétection\\osm_decoupage_verification_01\\work.gdb\\routes\" # DEFAULT_PRECISION"
+        },
+        {
+          "attributes": {
+            "ToolSource": "c:\\users\\traore5\\appdata\\local\\programs\\arcgis\\pro\\Resources\\ArcToolbox\\toolboxes\\Data Management Tools.tbx\\CopyFeatures",
+            "Date": "20261127",
+            "Time": "190540"
+          },
+          "text": "CopyFeatures osm_v3_selected \"C:\\Users\\traore5\\Documents\\ChatGPT\\Article Télédétection\\osm_decoupage_verification_01\\work.gdb\\structured_routes\" # # # #"
+        }
+      ],
+      "metadata_descriptions": []
+    },
+    {
+      "path": "D:\\03_These_Recherche_et_Projets\\Articles\\Grand_Abidjan\\Dossier_Article\\Raster_diachronie_GEE\\Carte_diachronie\\Carte_diachronie.gdb\\OSM_GA_EspacesProteges",
+      "role": "original",
+      "group": "protections",
+      "count": 2,
+      "null_or_empty_geometries": 0,
+      "shape_type": "Polygon",
+      "epsg": 32630,
+      "crs_wkt_sha256": "c05e9c2713f1e1ada3a79f092dbc1985fa624ec7a3d037fd9f6766e3c5820f8b",
+      "schema": [
+        {
+          "name": "code",
+          "type": "Integer",
+          "length": 4
+        },
+        {
+          "name": "fclass",
+          "type": "String",
+          "length": 28
+        },
+        {
+          "name": "osm_id",
+          "type": "String",
+          "length": 12
+        }
+      ],
+      "exact_geometry_multiset_sha256": "5b37de4aee3edebdbf0e490fca2049685b5767a98da2fa1a0a27e5ebbe5aae5e",
+      "exact_geometry_attributes_multiset_sha256": "95e9c588c1ccefa37bb2496155e1c86a2c0446d45e7333f8af3a0b3749ca17fd",
+      "fclass_counts": {
+        "national_park": 1,
+        "nature_reserve": 1
+      },
+      "selected_road_count": 0,
+      "selected_road_geometry_attributes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "metadata_xml_sha256": "b805e7f9f9e82684e81d334cfc76f73752ddcfa29067fef283273590539b0fcd",
+      "metadata_processes": [
+        {
+          "attributes": {
+            "ToolSource": "c:\\users\\traore5\\appdata\\local\\programs\\arcgis\\pro\\Resources\\ArcToolbox\\toolboxes\\Analysis Tools.tbx\\PairwiseClip",
+            "Date": "20261106",
+            "Time": "151802"
+          },
+          "text": "PairwiseClip Couches_OSM\\main.gis_osm_protected_areas_a_free main.Grand_Abidjan D:\\Dossier_Article\\Raster_diachronie_GEE\\Carte_diachronie\\Carte_diachronie.gdb\\OSM_GA_EspacesProteges # DEFAULT_PRECISION"
+        }
+      ],
+      "metadata_descriptions": []
+    },
+    {
+      "path": "D:\\03_These_Recherche_et_Projets\\Articles\\Grand_Abidjan\\Dossier_Article\\Raster_diachronie_GEE\\Projet_restructure_2026-11-23\\02_donnees_preparees\\Geodatabases\\Carte_diachronie.gdb\\OSM_GA_EspacesProteges",
+      "role": "structured",
+      "group": "protections",
+      "count": 2,
+      "null_or_empty_geometries": 0,
+      "shape_type": "Polygon",
+      "epsg": 32630,
+      "crs_wkt_sha256": "c05e9c2713f1e1ada3a79f092dbc1985fa624ec7a3d037fd9f6766e3c5820f8b",
+      "schema": [
+        {
+          "name": "code",
+          "type": "Integer",
+          "length": 4
+        },
+        {
+          "name": "fclass",
+          "type": "String",
+          "length": 28
+        },
+        {
+          "name": "osm_id",
+          "type": "String",
+          "length": 12
+        }
+      ],
+      "exact_geometry_multiset_sha256": "5b37de4aee3edebdbf0e490fca2049685b5767a98da2fa1a0a27e5ebbe5aae5e",
+      "exact_geometry_attributes_multiset_sha256": "95e9c588c1ccefa37bb2496155e1c86a2c0446d45e7333f8af3a0b3749ca17fd",
+      "fclass_counts": {
+        "national_park": 1,
+        "nature_reserve": 1
+      },
+      "selected_road_count": 0,
+      "selected_road_geometry_attributes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "metadata_xml_sha256": "b805e7f9f9e82684e81d334cfc76f73752ddcfa29067fef283273590539b0fcd",
+      "metadata_processes": [
+        {
+          "attributes": {
+            "ToolSource": "c:\\users\\traore5\\appdata\\local\\programs\\arcgis\\pro\\Resources\\ArcToolbox\\toolboxes\\Analysis Tools.tbx\\PairwiseClip",
+            "Date": "20261106",
+            "Time": "151802"
+          },
+          "text": "PairwiseClip Couches_OSM\\main.gis_osm_protected_areas_a_free main.Grand_Abidjan D:\\Dossier_Article\\Raster_diachronie_GEE\\Carte_diachronie\\Carte_diachronie.gdb\\OSM_GA_EspacesProteges # DEFAULT_PRECISION"
+        }
+      ],
+      "metadata_descriptions": []
+    },
+    {
+      "path": "osm_decoupage_verification_01\\work.gdb\\protections",
+      "role": "work_copy",
+      "group": "protections",
+      "count": 2,
+      "null_or_empty_geometries": 0,
+      "shape_type": "Polygon",
+      "epsg": 32630,
+      "crs_wkt_sha256": "c05e9c2713f1e1ada3a79f092dbc1985fa624ec7a3d037fd9f6766e3c5820f8b",
+      "schema": [
+        {
+          "name": "code",
+          "type": "Integer",
+          "length": 4
+        },
+        {
+          "name": "fclass",
+          "type": "String",
+          "length": 28
+        },
+        {
+          "name": "osm_id",
+          "type": "String",
+          "length": 12
+        }
+      ],
+      "exact_geometry_multiset_sha256": "5b37de4aee3edebdbf0e490fca2049685b5767a98da2fa1a0a27e5ebbe5aae5e",
+      "exact_geometry_attributes_multiset_sha256": "95e9c588c1ccefa37bb2496155e1c86a2c0446d45e7333f8af3a0b3749ca17fd",
+      "fclass_counts": {
+        "national_park": 1,
+        "nature_reserve": 1
+      },
+      "selected_road_count": 0,
+      "selected_road_geometry_attributes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "metadata_xml_sha256": "addc4369ef3416bfc31208c4240a4253a41fcb398ad40ea762d5ada4ea41dfd2",
+      "metadata_processes": [
+        {
+          "attributes": {
+            "ToolSource": "c:\\users\\traore5\\appdata\\local\\programs\\arcgis\\pro\\Resources\\ArcToolbox\\toolboxes\\Analysis Tools.tbx\\PairwiseClip",
+            "Date": "20261127",
+            "Time": "190536"
+          },
+          "text": "PairwiseClip \"C:\\Users\\traore5\\Documents\\ChatGPT\\Article Télédétection\\osm_decoupage_verification_01\\ivory-coast.gpkg\\main.gis_osm_protected_areas_a_free\" \"C:\\Users\\traore5\\Documents\\ChatGPT\\Article Télédétection\\osm_decoupage_verification_01\\Grand_Abidjan.gpkg\\main.Grand_Abidjan\" \"C:\\Users\\traore5\\Documents\\ChatGPT\\Article Télédétection\\osm_decoupage_verification_01\\work.gdb\\protections\" # DEFAULT_PRECISION"
+        }
+      ],
+      "metadata_descriptions": []
+    }
+  ],
+  "comparisons": [
+    {
+      "group": "routes",
+      "reference": "original",
+      "candidate": "structured",
+      "equal": true
+    },
+    {
+      "group": "routes",
+      "reference": "original",
+      "candidate": "work_copy",
+      "equal": true
+    },
+    {
+      "group": "routes",
+      "reference": "structured filtered by configured fclass",
+      "candidate": "work_selected",
+      "equal": true
+    },
+    {
+      "group": "protections",
+      "reference": "original",
+      "candidate": "structured",
+      "equal": true
+    },
+    {
+      "group": "protections",
+      "reference": "original",
+      "candidate": "work_copy",
+      "equal": true
+    }
+  ],
+  "status": "passed"
+}

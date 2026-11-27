@@ -15,7 +15,7 @@
   "data_redistribution_rights": "not_resolved",
   "code_license": "not_selected",
   "private_asset_access": "not_provided",
-  "vector_canonical_hashes": "not_complete",
+  "vector_canonical_hashes": "exact_WKB_multiset_verified_not_topological_canonicalization",
   "full_workflow_reproduction": "not_established",
   "potential_from_existing_ocs_and_mask": "passed",
   "upstream_masks_reexecution": "passed",
@@ -25,5 +25,8 @@
   "masks_report": "masques_verification_01/rapport.json",
   "v3_from_reconstructed_masks": "passed",
   "v3_chained_report": "v3_depuis_masques_01/run_report.json",
-  "config_preparer_matches_executed_config_after_path_normalization": true
+  "config_preparer_matches_executed_config_after_path_normalization": true,
+  "vector_exact_geometry_attribute_hashes": "verified_for_original_structured_work_and_filtered_copies",
+  "osm_clipping_from_local_geopackages": "passed",
+  "osm_snapshot_date": "not_established"
 }

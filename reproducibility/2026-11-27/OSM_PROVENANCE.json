@@ -1,0 +1,43 @@
+{
+  "status": "local_clipping_and_copy_identity_verified",
+  "sources": [
+    {
+      "name": "ivory-coast.gpkg",
+      "bytes": 476467200,
+      "sha256": "4252be4f3e1a6aba8937209149698c14e7faec6dea5a7a9fc723f04356725296",
+      "source_unchanged": true
+    },
+    {
+      "name": "Grand_Abidjan.gpkg",
+      "bytes": 139264,
+      "sha256": "dc80d3ac87ba7d2fd845816c3d0a1395b2c858748b5dbf5bd03f667022726c1f",
+      "source_unchanged": true
+    }
+  ],
+  "osm_snapshot_date": null,
+  "osm_download_url": null,
+  "osm_extract_publisher": null,
+  "clip_date_observed_in_metadata": "2026-11-06",
+  "source_modification_dates_not_snapshot_dates": true,
+  "clipping_method": "PairwiseClip, limite Grand_Abidjan, sortie EPSG32630",
+  "clipping_report": "osm_decoupage_verification_01/rapport.json",
+  "exact_comparison_report": "osm_decoupage_comparaison_01.json",
+  "copy_identity_report": "vecteurs_v3_audit_01.json",
+  "road_filter_count": 44340,
+  "road_count": 60423,
+  "protected_feature_count": 2,
+  "rights_source": {
+    "url": "https://www.openstreetmap.org/copyright",
+    "consulted": "2026-11-27",
+    "stated_license": "ODbL",
+    "attribution": "OpenStreetMap contributors"
+  },
+  "limits": [
+    "Date de capture OSM, URL de telechargement et fournisseur de cet extrait non etablis",
+    "Date interne gpkg_contents.last_change non assimilee a date extraction",
+    "Empreintes exactes WKB et attributs, pas equivalence topologique generale",
+    "Deux entites OSM ne demontrent pas une couverture exhaustive des espaces proteges",
+    "Droits et provenance de la limite Grand Abidjan restent a documenter",
+    "Aucune redistribution des GeoPackages dans cette contribution"
+  ]
+}

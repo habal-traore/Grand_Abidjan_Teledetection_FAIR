@@ -1,0 +1,214 @@
+{
+  "status": "completed_not_yet_compared",
+  "method": "PairwiseClip copies GeoPackage; sortie EPSG32630; aucun snap ou tolerance ajoute",
+  "sources": [
+    {
+      "name": "ivory-coast.gpkg",
+      "path": "D:\\03_These_Recherche_et_Projets\\Articles\\Grand_Abidjan\\Dossier_Article\\Raster_diachronie_GEE\\Projet_restructure_2026-11-23\\01_sources\\Dependances_externes\\ivory-coast.gpkg",
+      "sha256": "4252be4f3e1a6aba8937209149698c14e7faec6dea5a7a9fc723f04356725296",
+      "bytes": 476467200,
+      "gpkg_contents": [
+        [
+          "gis_osm_transport_free",
+          "features",
+          "gis_osm_transport_free",
+          "",
+          "2026-11-06T02:04:11.687Z",
+          100000
+        ],
+        [
+          "gis_osm_places_free",
+          "features",
+          "gis_osm_places_free",
+          "",
+          "2026-11-06T02:04:11.686Z",
+          100000
+        ],
+        [
+          "gis_osm_traffic_free",
+          "features",
+          "gis_osm_traffic_free",
+          "",
+          "2026-11-06T02:04:11.687Z",
+          100000
+        ],
+        [
+          "gis_osm_pois_free",
+          "features",
+          "gis_osm_pois_free",
+          "",
+          "2026-11-06T02:04:11.687Z",
+          100000
+        ],
+        [
+          "gis_osm_natural_free",
+          "features",
+          "gis_osm_natural_free",
+          "",
+          "2026-11-06T02:04:11.687Z",
+          100000
+        ],
+        [
+          "gis_osm_pofw_free",
+          "features",
+          "gis_osm_pofw_free",
+          "",
+          "2026-11-06T02:04:11.686Z",
+          100000
+        ],
+        [
+          "gis_osm_waterways_free",
+          "features",
+          "gis_osm_waterways_free",
+          "",
+          "2026-11-06T02:04:11.688Z",
+          100000
+        ],
+        [
+          "gis_osm_roads_free",
+          "features",
+          "gis_osm_roads_free",
+          "",
+          "2026-11-06T02:04:11.688Z",
+          100000
+        ],
+        [
+          "gis_osm_railways_free",
+          "features",
+          "gis_osm_railways_free",
+          "",
+          "2026-11-06T02:04:11.688Z",
+          100000
+        ],
+        [
+          "gis_osm_places_a_free",
+          "features",
+          "gis_osm_places_a_free",
+          "",
+          "2026-11-06T02:04:11.686Z",
+          100000
+        ],
+        [
+          "gis_osm_water_a_free",
+          "features",
+          "gis_osm_water_a_free",
+          "",
+          "2026-11-06T02:04:11.688Z",
+          100000
+        ],
+        [
+          "gis_osm_landuse_a_free",
+          "features",
+          "gis_osm_landuse_a_free",
+          "",
+          "2026-11-06T02:04:11.688Z",
+          100000
+        ],
+        [
+          "gis_osm_traffic_a_free",
+          "features",
+          "gis_osm_traffic_a_free",
+          "",
+          "2026-11-06T02:04:11.688Z",
+          100000
+        ],
+        [
+          "gis_osm_transport_a_free",
+          "features",
+          "gis_osm_transport_a_free",
+          "",
+          "2026-11-06T02:04:11.687Z",
+          100000
+        ],
+        [
+          "gis_osm_pois_a_free",
+          "features",
+          "gis_osm_pois_a_free",
+          "",
+          "2026-11-06T02:04:11.687Z",
+          100000
+        ],
+        [
+          "gis_osm_natural_a_free",
+          "features",
+          "gis_osm_natural_a_free",
+          "",
+          "2026-11-06T02:04:11.687Z",
+          100000
+        ],
+        [
+          "gis_osm_buildings_a_free",
+          "features",
+          "gis_osm_buildings_a_free",
+          "",
+          "2026-11-06T02:04:11.688Z",
+          100000
+        ],
+        [
+          "gis_osm_pofw_a_free",
+          "features",
+          "gis_osm_pofw_a_free",
+          "",
+          "2026-11-06T02:04:11.687Z",
+          100000
+        ],
+        [
+          "gis_osm_protected_areas_a_free",
+          "features",
+          "gis_osm_protected_areas_a_free",
+          "",
+          "2026-11-06T02:04:11.688Z",
+          100000
+        ],
+        [
+          "gis_osm_adminareas_a_free",
+          "features",
+          "gis_osm_adminareas_a_free",
+          "",
+          "2026-11-06T02:04:11.688Z",
+          100000
+        ]
+      ],
+      "last_change_is_not_extraction_date": true,
+      "original_sha256_after": "4252be4f3e1a6aba8937209149698c14e7faec6dea5a7a9fc723f04356725296"
+    },
+    {
+      "name": "Grand_Abidjan.gpkg",
+      "path": "D:\\03_These_Recherche_et_Projets\\Articles\\Grand_Abidjan\\Dossier_Article\\Raster_diachronie_GEE\\Projet_restructure_2026-11-23\\01_sources\\Dependances_externes\\Grand_Abidjan.gpkg",
+      "sha256": "dc80d3ac87ba7d2fd845816c3d0a1395b2c858748b5dbf5bd03f667022726c1f",
+      "bytes": 139264,
+      "gpkg_contents": [
+        [
+          "Grand_Abidjan",
+          "features",
+          "Grand_Abidjan",
+          "",
+          "2026-05-07T08:53:37.698Z",
+          3857
+        ]
+      ],
+      "last_change_is_not_extraction_date": true,
+      "original_sha256_after": "dc80d3ac87ba7d2fd845816c3d0a1395b2c858748b5dbf5bd03f667022726c1f"
+    }
+  ],
+  "arcgis": {
+    "LicenseLevel": "Advanced",
+    "InstallDir": "c:\\users\\traore5\\appdata\\local\\programs\\arcgis\\pro\\",
+    "Installer": "N/A",
+    "ProductName": "ArcGISPro",
+    "Version": "3.7.3",
+    "SourceDir": "N/A",
+    "InstallType": "N/A",
+    "BuildNumber": "1901",
+    "InstallDate": "29/10/2026",
+    "InstallTime": "16:39:05",
+    "SPNumber": "N/A",
+    "SPBuild": "N/A",
+    "LicenseType": "Named User"
+  },
+  "counts": {
+    "routes": 60423,
+    "protections": 2,
+    "structured_routes": 44340
+  }
+}

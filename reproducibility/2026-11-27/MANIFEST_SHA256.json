@@ -10,6 +10,11 @@
     "sha256": "32e71297298ba83b2c529b6a5cd3c2e6ad129f0a65bd85c411d86aafa4ba631d"
   },
   {
+    "path": "auditer_vecteurs_v3.py",
+    "bytes": 6682,
+    "sha256": "64cd221ebb06bb482784f2256f91695b6efdd312ac2f27a146f9a51045d6d4a3"
+  },
+  {
     "path": "BILAN_reproduction_V5_2026-11-27.txt",
     "bytes": 3251,
     "sha256": "faeae60903851b66534dfb80b85e586ca10e15df85dc7968b214a16db3bd34f5"
@@ -205,6 +210,26 @@
     "sha256": "482439fc3807420564543a32a222133b167bc9437c95f4cee60ed3dd439d82d9"
   },
   {
+    "path": "osm_decoupage_comparaison_01.json",
+    "bytes": 21625,
+    "sha256": "2005332f28b6598c5056d5d09da26c377e76acf1836c699b35b7d1d2bb9b8343"
+  },
+  {
+    "path": "osm_decoupage_verification_01/rapport.json",
+    "bytes": 5784,
+    "sha256": "4860bf9e409d88afbe60322bc2ace6fa30b998240be3c2bf026c226642e3776b"
+  },
+  {
+    "path": "OSM_preparation_extrait.json",
+    "bytes": 3059,
+    "sha256": "b1beafe4b6807e7a351b4eb499b119a126330e97641809f615206682a2bd160c"
+  },
+  {
+    "path": "OSM_PROVENANCE.json",
+    "bytes": 1735,
+    "sha256": "bcbfb95bed3ac4af9ee2c72b3b3544fa075b76135e527def3d9c0a567f2a6843"
+  },
+  {
     "path": "potentiel_verification_01/rapport.json",
     "bytes": 2893,
     "sha256": "fda03bbac58202b484f8c8f64d145cd2fc1878bdb5e0faf6cba0b3ed53fda6ac"
@@ -216,8 +241,8 @@
   },
   {
     "path": "README.txt",
-    "bytes": 7519,
-    "sha256": "3f22db544a5145f9e736df6dc22016aa31db129adb94aa1772e4c37383a481e7"
+    "bytes": 9234,
+    "sha256": "0ef8cea914fd3a94ade8c99a0ef513f458da9e166bb359102667ba8bec2e5ec4"
   },
   {
     "path": "reconstruire_masques_v3.py",
@@ -230,9 +255,14 @@
     "sha256": "2a273ad8513f42d7102db02b2d9d38fea5fb686bf0aa28d856009cccf7075710"
   },
   {
+    "path": "reproduire_decoupage_osm_v3.py",
+    "bytes": 3726,
+    "sha256": "63e054bd268260c5722af881155ad9525709a30ac03c4252229646962007fdc3"
+  },
+  {
     "path": "STATUT_VALIDATION.json",
-    "bytes": 1334,
-    "sha256": "de6f7f76c9b67fbd2f788daffd7f8e591c637086547d030866836189ddb1e8f8"
+    "bytes": 1583,
+    "sha256": "e6de9b634598d8803a1011a026b4fc689c026b824bb8450e1a36f5c37d12bd57"
   },
   {
     "path": "v3_depuis_masques_01/run_report.json",
@@ -280,9 +310,14 @@
     "sha256": "443766d08188a276aa5feac3b85c3cfb251ae3821750ba31cb9aebc199a558df"
   },
   {
+    "path": "vecteurs_v3_audit_01.json",
+    "bytes": 22792,
+    "sha256": "18119d35321d451d51867268631b79386ec42221ed4a0d46ba528ad76e8bf2c1"
+  },
+  {
     "path": "verifier_archive.py",
-    "bytes": 3031,
-    "sha256": "6bb831940d61ab3e679cc4738012a4fd5d4de0d383be63f4ec1c9b72cf28a028"
+    "bytes": 3608,
+    "sha256": "8c20a57423c937364199a0a21818e00c00cb2927f3767fe0fa9d865eebd3aa6c"
   },
   {
     "path": "verifier_harmonisation.py",

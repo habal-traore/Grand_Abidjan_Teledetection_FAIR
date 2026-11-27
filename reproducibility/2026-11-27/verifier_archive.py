@@ -20,6 +20,14 @@ def verify(root):
         return json.loads((root/path).read_text(encoding='utf-8'))
     if read('v3_execution_02/run_report.json')['status'] != 'passed':
         failures.append('V3 non validee')
+    for name in ('vecteurs_v3_audit_01.json','osm_decoupage_comparaison_01.json'):
+        vectors = read(name)
+        if vectors['status'] != 'passed' or not all(c['equal'] for c in vectors['comparisons']):
+            failures.append('Vecteurs non identiques: '+name)
+    clipping = read('osm_decoupage_verification_01/rapport.json')
+    if clipping['status'] != 'completed_not_yet_compared' or any(
+            x['sha256'] != x['original_sha256_after'] for x in clipping['sources']):
+        failures.append('Sources GeoPackage modifiees ou decoupage non termine')
     chained = read('v3_depuis_masques_01/run_report.json')
     if chained['status'] != 'passed' or len(chained['results']) != 3 or any(
             x['reference_different_pixels'] or not x['reference_nodata_equal'] for x in chained['results']):
