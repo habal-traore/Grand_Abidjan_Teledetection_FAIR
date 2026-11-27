@@ -1,0 +1,43 @@
+"""Controle les empreintes et statuts des preuves archivees, sans ArcGIS ni GEE."""
+import hashlib
+import json
+from pathlib import Path
+
+
+def verify(root):
+    root = Path(root).resolve()
+    failures = []
+    manifest = json.loads((root/'MANIFEST_SHA256.json').read_text(encoding='utf-8'))
+    for item in manifest:
+        path = (root/item['path']).resolve()
+        if root not in path.parents:
+            failures.append('Chemin hors archive: '+item['path'])
+        elif not path.is_file():
+            failures.append('Absent: '+item['path'])
+        elif hashlib.sha256(path.read_bytes()).hexdigest() != item['sha256']:
+            failures.append('Empreinte differente: '+item['path'])
+    def read(path):
+        return json.loads((root/path).read_text(encoding='utf-8'))
+    if read('v3_execution_02/run_report.json')['status'] != 'passed':
+        failures.append('V3 non validee')
+    raw = read('comparaison_v5_export_01.json')
+    if not raw['same_grid'] or raw['raster_identity_verified']:
+        failures.append('Statut de comparaison V5 inattendu')
+    matrix = raw['transition_reference_rows_candidate_columns']
+    if sum(map(sum,matrix)) != raw['common_classified_domain_pixels']:
+        failures.append('Effectifs de transitions incoherents')
+    if sum(matrix[i][j] for i in range(6) for j in range(6) if i != j) != raw['different_classes_in_common_domain']:
+        failures.append('Differences de classes incoherentes')
+    article = read('comparaison_v5_article_01/rapport.json')
+    gains, losses = article['urban_gains_vs_article_pixels'], article['urban_losses_vs_article_pixels']
+    if gains-losses != article['candidate_urban_pixels']-article['article_urban_pixels']:
+        failures.append('Solde urbain incoherent')
+    if gains+losses != article['different_urban_status_pixels']:
+        failures.append('Changements urbains incoherents')
+    return failures
+
+
+if __name__ == '__main__':
+    errors = verify(Path(__file__).resolve().parent)
+    print(json.dumps({'passed': not errors, 'errors': errors}, ensure_ascii=False))
+    raise SystemExit(bool(errors))

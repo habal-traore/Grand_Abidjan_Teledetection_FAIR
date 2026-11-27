@@ -91,11 +91,21 @@ def dbf_summary(path):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--source-root', type=Path)
+    parser.add_argument('--output', required=True, type=Path, help='Nouveau dossier distinct des archives')
     args = parser.parse_args()
     workspace = Path(__file__).resolve().parent
+    output = args.output.resolve()
+    if output == workspace or output in workspace.parents or workspace in output.parents:
+        raise ValueError('Separer les sorties des archives')
+    output.mkdir(parents=True, exist_ok=False)
     manifest = {'date': '2026-11-27', 'method': 'Copie UI des corps et imports, analyse statique uniquement',
         'repository': 'users/traore74/Image_Landsat_00_20_26_pansharpen_6_classes',
-        'remote_revision': None, 'gee_executed': False, 'sources': []}
+        'remote_revision': None, 'gee_executed_by_this_audit': False, 'sources': []}
+    pp = workspace / 'GEE_V5_provenance.json'
+    if pp.exists():
+        state = json.loads(pp.read_text(encoding='utf-8'))
+        manifest['observed_v5_execution'] = {k: state.get(k) for k in
+            ('gee_executed', 'raster_identity_tested', 'raster_identity_verified', 'raster_comparison_report')}
     for version, script, body, imports in SOURCES:
         path = workspace / body
         text = path.read_text(encoding='utf-8')
@@ -131,12 +141,13 @@ def main():
     manifest['local_verifications'] = []
     for relative in ('harmonisation_verification_01/rapport_harmonisation.json',
                      'harmonisation_legacy_01/rapport_harmonisation.json',
-                     'comparaison_versions_2026.json', 'GEE_V5_provenance.json'):
+                     'comparaison_versions_2026.json', 'GEE_V5_provenance.json',
+                     'comparaison_v5_export_01.json', 'comparaison_v5_article_01/rapport.json'):
         report = workspace / relative
         if report.exists():
             manifest['local_verifications'].append({'file': relative,
                 'sha256': digest(report), 'result': json.loads(report.read_text(encoding='utf-8'))})
-    (workspace / 'GEE_manifest.json').write_text(json.dumps(manifest, ensure_ascii=False, indent=2), encoding='utf-8')
+    (output / 'GEE_manifest.json').write_text(json.dumps(manifest, ensure_ascii=False, indent=2), encoding='utf-8')
     rows = [
         ('2000', 'classification_2000_BNETD_manual_6_classes-v3',
          'Rasters/OCS_Grand_Abidjan_2000_manual_v3.tif',
@@ -158,7 +169,15 @@ def main():
         ('2026_V6', 'OCS_GA_2026_RF_V6_OSM_EQUILIBRE_30m', '',
          'Aucun GeoTIFF portant ce nom recensé dans le répertoire audité'),
     ]
-    with (workspace / 'GEE_correspondances.csv').open('w', encoding='utf-8-sig', newline='') as f:
+    comparison = workspace / 'comparaison_v5_export_01.json'
+    if comparison.exists():
+        result = json.loads(comparison.read_text(encoding='utf-8'))
+        rows = [tuple(list(row[:3]) + [
+            'Essai actuel compare : identite=' + str(result['raster_identity_verified']) +
+            ', pixels de classes differentes=' + str(result['different_classes_in_common_domain']) +
+            ' ; revision historique non etablie']) if row[0] == '2026_V5' and
+            row[2].endswith('OCS_GA_2026_Landsat_RF_V5_30m.tif') else row for row in rows]
+    with (output / 'GEE_correspondances.csv').open('w', encoding='utf-8-sig', newline='') as f:
         writer = csv.writer(f)
         writer.writerow(['version', 'prefixe_export_GEE', 'candidat_local_relatif', 'niveau_preuve'])
         writer.writerows(rows)

@@ -6,8 +6,8 @@
   },
   {
     "path": "audit_gee_local.py",
-    "bytes": 8824,
-    "sha256": "56a2d683870111c207e4cd03097f730391226b3238adf8e5515c1eba600ee991"
+    "bytes": 10325,
+    "sha256": "32e71297298ba83b2c529b6a5cd3c2e6ad129f0a65bd85c411d86aafa4ba631d"
   },
   {
     "path": "BILAN_reproduction_V5_2026-11-27.txt",
@@ -191,13 +191,18 @@
   },
   {
     "path": "mesurer_polygones_v5.py",
-    "bytes": 1436,
-    "sha256": "e3d718d4dc5eb0083ecc71455542ca716b52111adadfa7b9ba1d61687bf4566b"
+    "bytes": 1826,
+    "sha256": "482439fc3807420564543a32a222133b167bc9437c95f4cee60ed3dd439d82d9"
   },
   {
     "path": "README.txt",
-    "bytes": 4513,
-    "sha256": "276a6b84205751bbd6f86becd5ec0e545e013ba0b12e78c15f6fb7dbd3aec805"
+    "bytes": 5109,
+    "sha256": "32aef1280a3a8bbe4d8e61e5c5eb7a85c660a1e1bc8e4a9be38c5e9b63daa4f7"
+  },
+  {
+    "path": "RELECTURE_CONTROLES.json",
+    "bytes": 367,
+    "sha256": "2a273ad8513f42d7102db02b2d9d38fea5fb686bf0aa28d856009cccf7075710"
   },
   {
     "path": "STATUT_VALIDATION.json",
@@ -238,6 +243,11 @@
     "path": "VALIDATION_harmonisation_et_versions.txt",
     "bytes": 3385,
     "sha256": "443766d08188a276aa5feac3b85c3cfb251ae3821750ba31cb9aebc199a558df"
+  },
+  {
+    "path": "verifier_archive.py",
+    "bytes": 2099,
+    "sha256": "8ead37f96fc4bd0325dd4cd1d483b3a0cdb3352e92bd07cbfca43d691159a670"
   },
   {
     "path": "verifier_harmonisation.py",

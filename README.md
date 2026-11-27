@@ -58,8 +58,8 @@ Les principes FAIR visent la possibilité de retrouver, accéder, faire interop�
 
 ## À faire pour atteindre une reproduction de bout en bout
 
-- Exporter les scripts GEE effectivement exécutés et les métadonnées des assets d'entraînement.
-- Retrouver les paramètres complets de V1, V2, V3 et Markov_CA_B.
+- Completer les metadonnees des assets et identifier les revisions GEE productrices des rasters historiques.
+- Retrouver les parametres de V1, V2 et Markov_CA_B ; conserver les parametres V3 deja verifies.
 - Documenter AOI, masques, réseau routier et 23 unités territoriales.
 - Fixer les versions logicielles et les graines aléatoires.
 - Exécuter les scripts sur le jeu source et comparer toutes les sorties au manuscrit.

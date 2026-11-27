@@ -70,3 +70,15 @@ Revoir les droits du code et des echantillons, les assets prives et l acces
 aux donnees; examiner le README propose et les limites. La comparaison GEE
 ne doit pas etre marquee comme reussie a l identique. L evolution historique
 des scenes est une piste, pas une cause demontree des differences.
+
+RELANCER LES OUTILS D INVENTAIRE
+Depuis n importe quel dossier, fournir une sortie neuve hors des archives:
+python audit_gee_local.py --output CHEMIN_NOUVEAU_DOSSIER_AUDIT
+python mesurer_polygones_v5.py --output CHEMIN_NOUVEAU_RAPPORT.json
+Ces outils ne remplacent plus les rapports archives. Le statut observe de V5
+est distingue du fait que l inventaire statique lui-meme n execute pas GEE.
+
+VERIFIER LE DOSSIER SANS DONNEES PRIVEES
+python verifier_archive.py
+Ce controle verifie les empreintes et la coherence des rapports archives.
+Il ne reexecute ni GEE ni les traitements SIG.
