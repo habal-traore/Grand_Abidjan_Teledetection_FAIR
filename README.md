@@ -37,6 +37,8 @@ Le dossier `reproducibility/2026-11-27/` rassemble les sources archivées, les s
 
 Le potentiel d’urbanisation utilisé par V3 a aussi été reproduit à l’identique à partir de la classification V5 alignée et du masque existants : classes 4 à 6 autorisées, 3 309 667 pixels, zéro différence. Le masque commun, le masque V5, le binaire urbain et le potentiel ont ensuite été reconstruits en chaîne à partir des classifications alignées historiques : les quatre sorties retrouvent les grilles, NoData et pixels de leurs références.
 
+V3 a également été relancé depuis le binaire urbain et le potentiel reconstruits : les simulations 2030, 2040 et 2050 retrouvent les pixels et NoData des références, avec respectivement 345,0798, 420,6501 et 512,7705 km² urbains. Les routes et protections historiques restent des entrées externes.
+
 Sur le masque de l'article, l'essai V5 donne 327,3408 km² urbains contre 318,8007 km² dans la référence. La différence n'est pas attribuée à une cause établie. Deux produits actuels ont une date de traitement postérieure au raster historique ; la composition des collections à l'époque reste à retrouver. V3 est un scénario multicritère à croissance imposée de 2 %/an, sans calibration CA-Markov.
 
 ## Organisation du dépôt

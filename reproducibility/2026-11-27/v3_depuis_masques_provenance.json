@@ -1,0 +1,21 @@
+{
+  "mask_reconstruction_report": "masques_verification_01/rapport.json",
+  "inputs": [
+    {
+      "input": "urban",
+      "reconstructed": "C:\\Users\\traore5\\Documents\\ChatGPT\\Article Télédétection\\masques_verification_01\\Urbain_GA_2026_V5_commun_30m.tif",
+      "reconstructed_sha256": "6dd0c5ee95b656e1b39d8e5ad7a65d193236ab5cafad67350b4d89a46d511547",
+      "historical_reference_sha256": "6dd0c5ee95b656e1b39d8e5ad7a65d193236ab5cafad67350b4d89a46d511547",
+      "pixel_identity_verified": true
+    },
+    {
+      "input": "potential",
+      "reconstructed": "C:\\Users\\traore5\\Documents\\ChatGPT\\Article Télédétection\\masques_verification_01\\Espaces_potentiels_urbanisation_GA_2026_30m.tif",
+      "reconstructed_sha256": "94a402d212c13bfe8c000ef800ae6a0e0ced634a2532972d4babe6d938d05e29",
+      "historical_reference_sha256": "94a402d212c13bfe8c000ef800ae6a0e0ced634a2532972d4babe6d938d05e29",
+      "pixel_identity_verified": true
+    }
+  ],
+  "vectors": "Couches OSM historiques existantes, copiees dans la GDB de travail par run_v3.py",
+  "scope": "Classifications alignees historiques -> masques reconstruits -> V3; pas de regeneration Landsat"
+}

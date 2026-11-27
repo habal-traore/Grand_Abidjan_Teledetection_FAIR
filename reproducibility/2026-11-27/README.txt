@@ -99,3 +99,17 @@ binaire urbain et le potentiel sont calcules depuis le masque V5 reconstruit.
 Les references sont uniquement lues pour les grilles et les comparaisons.
 Quatre sorties verifiees: memes grilles et NoData, zero difference de pixels.
 Cela ne constitue pas une regeneration des classifications depuis Landsat.
+
+EXECUTER V3 AVEC LES ENTREES RECONSTRUITES
+1. python reconstruire_masques_v3.py --root CHEMIN_Raster_diachronie_GEE --output CHEMIN_NOUVEAU_MASQUES
+2. python preparer_config_v3_reconstruite.py --masks-output CHEMIN_NOUVEAU_MASQUES --structured-root CHEMIN_Projet_restructure_2026-11-23 --output CHEMIN_CONFIG_LOCAL.json
+3. python v3_reproductible/run_v3.py --config CHEMIN_CONFIG_LOCAL.json --output CHEMIN_NOUVEAU_V3
+Utiliser le Python ArcGIS Pro pour les etapes 1 et 3. Le preparateur de
+configuration utilise seulement la bibliotheque standard et verifie le
+rapport, la correspondance aux references et les empreintes reconstruites.
+Les routes et protections restent lues depuis la copie structuree historique.
+Trois horizons verifies depuis les nouveaux rasters: zero difference aux
+references, NoData identiques. Surfaces: 345.0798, 420.6501, 512.7705 km2.
+Rapport: v3_depuis_masques_01/run_report.json. Les rasters ne sont pas inclus.
+Cette verification ne remplace pas la provenance Landsat historique, ni
+la qualification des donnees OSM ou la calibration scientifique du modele.

@@ -1,0 +1,116 @@
+{
+  "status": "passed",
+  "config": {
+    "source_root": "D:/03_These_Recherche_et_Projets/Articles/Grand_Abidjan/Dossier_Article/Raster_diachronie_GEE/Projet_restructure_2026-11-23",
+    "inputs": {
+      "urban": "C:\\Users\\traore5\\Documents\\ChatGPT\\Article Télédétection\\masques_verification_01\\Urbain_GA_2026_V5_commun_30m.tif",
+      "potential": "C:\\Users\\traore5\\Documents\\ChatGPT\\Article Télédétection\\masques_verification_01\\Espaces_potentiels_urbanisation_GA_2026_30m.tif",
+      "routes": "02_donnees_preparees/Geodatabases/Carte_diachronie.gdb/OSM_GA_Routes",
+      "protections": "02_donnees_preparees/Geodatabases/Carte_diachronie.gdb/OSM_GA_EspacesProteges"
+    },
+    "input_sha256": {
+      "urban": "6dd0c5ee95b656e1b39d8e5ad7a65d193236ab5cafad67350b4d89a46d511547",
+      "potential": "94a402d212c13bfe8c000ef800ae6a0e0ced634a2532972d4babe6d938d05e29"
+    },
+    "reference_directory": "05_resultats_reference",
+    "parameters": {
+      "epsg": 32630,
+      "resolution_m": 30,
+      "initial_year": 2026,
+      "years": [
+        2030,
+        2040,
+        2050
+      ],
+      "annual_rate": 0.02,
+      "urban_weight": 0.6,
+      "road_weight": 0.4,
+      "urban_distance_m": 1500,
+      "road_distance_m": 1000,
+      "road_classes": [
+        "motorway",
+        "motorway_link",
+        "trunk",
+        "trunk_link",
+        "primary",
+        "primary_link",
+        "secondary",
+        "secondary_link",
+        "tertiary",
+        "tertiary_link",
+        "residential",
+        "unclassified"
+      ]
+    }
+  },
+  "python": "3.13.13 | packaged by Anaconda, Inc. | (main, Apr 22 2026, 16:49:16) [MSC v.1938 64 bit (AMD64)]",
+  "arcgis": {
+    "LicenseLevel": "Advanced",
+    "InstallDir": "c:\\users\\traore5\\appdata\\local\\programs\\arcgis\\pro\\",
+    "Installer": "N/A",
+    "ProductName": "ArcGISPro",
+    "Version": "3.7.3",
+    "SourceDir": "N/A",
+    "InstallType": "N/A",
+    "BuildNumber": "1901",
+    "InstallDate": "29/10/2026",
+    "InstallTime": "16:39:05",
+    "SPNumber": "N/A",
+    "SPBuild": "N/A",
+    "LicenseType": "Named User"
+  },
+  "numpy": "2.3.5",
+  "scipy": "1.16.3",
+  "inputs": {
+    "urban": {
+      "source": "C:\\Users\\traore5\\Documents\\ChatGPT\\Article Télédétection\\masques_verification_01\\Urbain_GA_2026_V5_commun_30m.tif",
+      "sha256": "6dd0c5ee95b656e1b39d8e5ad7a65d193236ab5cafad67350b4d89a46d511547"
+    },
+    "potential": {
+      "source": "C:\\Users\\traore5\\Documents\\ChatGPT\\Article Télédétection\\masques_verification_01\\Espaces_potentiels_urbanisation_GA_2026_30m.tif",
+      "sha256": "94a402d212c13bfe8c000ef800ae6a0e0ced634a2532972d4babe6d938d05e29"
+    },
+    "routes": {
+      "source": "D:\\03_These_Recherche_et_Projets\\Articles\\Grand_Abidjan\\Dossier_Article\\Raster_diachronie_GEE\\Projet_restructure_2026-11-23\\02_donnees_preparees\\Geodatabases\\Carte_diachronie.gdb\\OSM_GA_Routes",
+      "rows": 60423
+    },
+    "protections": {
+      "source": "D:\\03_These_Recherche_et_Projets\\Articles\\Grand_Abidjan\\Dossier_Article\\Raster_diachronie_GEE\\Projet_restructure_2026-11-23\\02_donnees_preparees\\Geodatabases\\Carte_diachronie.gdb\\OSM_GA_EspacesProteges",
+      "rows": 2
+    }
+  },
+  "results": [
+    {
+      "year": 2030,
+      "urban_pixels": 383422,
+      "area_km2": 345.0798,
+      "requested": 29199,
+      "added": 29199,
+      "reference_nodata_equal": true,
+      "reference_different_pixels": 0,
+      "sha256": "3b4e37a71a58e561e3f083fe4582147db73b4ae2a27519df866ce986c7dd7980"
+    },
+    {
+      "year": 2040,
+      "urban_pixels": 467389,
+      "area_km2": 420.6501,
+      "requested": 83967,
+      "added": 83967,
+      "reference_nodata_equal": true,
+      "reference_different_pixels": 0,
+      "sha256": "3fc92d8b389bef28a786f729c4ded574b00f055c661c0d58b11c5b5c48fe0b2d"
+    },
+    {
+      "year": 2050,
+      "urban_pixels": 569745,
+      "area_km2": 512.7705,
+      "requested": 102356,
+      "added": 102356,
+      "reference_nodata_equal": true,
+      "reference_different_pixels": 0,
+      "sha256": "dfb4c5d127e4cecf65992ce120f8ebd32a3ee046e2a3e54ea88523a36f4a4153"
+    }
+  ],
+  "selected_routes": 44340,
+  "initial_pixels": 354223
+}
