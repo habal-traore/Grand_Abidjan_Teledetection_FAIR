@@ -366,8 +366,8 @@
   },
   {
     "path": "README.txt",
-    "sha256": "fb3e9335ced407a0b60d22945ce0760ab2d66b25234f9ada649e7e13da02acdd",
-    "bytes": 12590
+    "sha256": "4a5a7a060c2a8540369195836c967d3efbb9adf68052d3fb7ab874d3ab20f4aa",
+    "bytes": 12886
   },
   {
     "path": "reconstruire_masques_v3.py",
@@ -383,6 +383,61 @@
     "path": "reproduire_decoupage_osm_v3.py",
     "sha256": "63e054bd268260c5722af881155ad9525709a30ac03c4252229646962007fdc3",
     "bytes": 3726
+  },
+  {
+    "path": "stabilisation/impact_seed_2026.json",
+    "sha256": "1c3f6c6c96313fcd3582e605848a6c36d11b9ace3388d8bb390a53ddbb125951",
+    "bytes": 27919
+  },
+  {
+    "path": "stabilisation/impact_seed_42.json",
+    "sha256": "8b8cf4172c81c6114b147c0dd097c9a4d14cfa3ae2a87369fa23e3c714d2cd2a",
+    "bytes": 27909
+  },
+  {
+    "path": "stabilisation/markov_departage_stable.py",
+    "sha256": "747c3869a30bd12afe6716d8ec869aacfc4dbaf4a51d4fbe848330531b91a7c3",
+    "bytes": 8771
+  },
+  {
+    "path": "stabilisation/rapport.json",
+    "sha256": "e687779f2f171b1fbcdcc4094b2a6c3c47274a414a46c9ade528cdbb958b2c0f",
+    "bytes": 11490
+  },
+  {
+    "path": "stabilisation/README.txt",
+    "sha256": "a0e7733afc31d3e735a41b8f38c99a81364744f0a741d1dc97ec15a80b04cd4a",
+    "bytes": 1868
+  },
+  {
+    "path": "stabilisation/territoires_seed_2026.csv",
+    "sha256": "1525d15fba4689e4ac4ad472849a665af7d9d9be1138f7b703ba93f5c58b64d3",
+    "bytes": 3012
+  },
+  {
+    "path": "stabilisation/territoires_seed_42.csv",
+    "sha256": "c252a648bfc86b9c0ae90e030a064d740a51e6832a34a04a8f070264095bdc0f",
+    "bytes": 3017
+  },
+  {
+    "path": "stabilisation/test_markov_departage_stable.py",
+    "sha256": "0f593d525fafb5d9cd9db7b8fdb891ce2aae792e45289d50df3f0d9c70ecbbd6",
+    "bytes": 1620
+  },
+  {
+    "path": "stabilisation/tests_executed.json",
+    "sha256": "446fbe66a3dbf5637379b59e46e80adf5d37d4ba0c6f9a1ce8ddc316b300baa9",
+    "bytes": 2428
+  },
+  {
+    "path": "stabilisation/transitions_rasterio_rapport.json",
+    "sha256": "b253bd8601c0c42a269d258cdec982794e064fdd8718a1e91a176b31ff3e1cdb",
+    "bytes": 2359
+  },
+  {
+    "path": "stabilisation/verifier_transitions_rasterio.py",
+    "sha256": "08273279156bfdbcdee2b4e05bf480047ce67590c98221b10fa07ca8e5782ffa",
+    "bytes": 3048
   },
   {
     "path": "STATUT_VALIDATION.json",
@@ -516,8 +571,8 @@
   },
   {
     "path": "verifier_archive.py",
-    "sha256": "a65c22bee49ab7bc6aafae532576400558b1b4d4d1c6b10aaeb34f714e3f38cc",
-    "bytes": 9966
+    "sha256": "39c4de7ed69ed1b697f6a3aeb9dd311670e2a540eb2ff0fab12c69b5b5a21ec2",
+    "bytes": 12358
   },
   {
     "path": "verifier_harmonisation.py",

@@ -183,3 +183,8 @@ B documentee (identifiant 2 non exclu). Aucun remplacement des references.
 CORRECTION MARKOV DISTINCTE: voir correction_markov/README.txt.
 Les deux polygones sont exclus; quantites conservees. Effets des ex aequo
 mesures et documentes. Aucun remplacement des references historiques.
+LIVRAISON FINALE: consulter docs/DEPOT_FINAL_2026-11-27.md a la racine du
+depot et le dossier stabilisation/ pour la comparaison controlee terminee.
+Les bilans intermediaires ci-dessous sont conserves pour la tracabilite;
+leurs propositions de suite ne decrivent pas toujours l etat final.
+

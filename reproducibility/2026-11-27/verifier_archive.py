@@ -18,6 +18,33 @@ def verify(root):
             failures.append('Empreinte differente: '+item['path'])
     def read(path):
         return json.loads((root/path).read_text(encoding='utf-8'))
+    stable = read('stabilisation/rapport.json')
+    if stable['status'] != 'verified' or len(stable['runs']) != 12 or len(stable['paired_comparisons']) != 6 or any(
+            not x['verified'] or not x['candidate_order_invariant'] or not x['persisted_grid_nodata_values_verified'] for x in stable['runs']):
+        failures.append('Comparaison stable non verifiee')
+    for pair in stable['paired_comparisons']:
+        if pair['removed_pixels'] != pair['added_pixels'] or pair['complete_new_in_protections_pixels'] or (pair['year']==2030 and pair['changed_status_pixels']):
+            failures.append('Effet de protection stable incoherent')
+    for seed in stable['seeds']:
+        effect = read('stabilisation/impact_seed_'+str(seed)+'.json')
+        if effect['status'] != 'verified' or effect['territories']['feature_count'] != 23:
+            failures.append('Impact stable territorial non verifie')
+        if hashlib.sha256((root/('stabilisation/territoires_seed_'+str(seed)+'.csv')).read_bytes()).hexdigest() != effect['territorial_csv_sha256']:
+            failures.append('CSV stable territorial different du rapport')
+        for result in effect['results']:
+            pair = next(x for x in stable['paired_comparisons'] if x['seed']==seed and x['year']==result['year'])
+            if not result['verification_passed'] or pair['removed_pixels'] != result['removed_from_historical_pixels']:
+                failures.append('Bilans stables non concordants')
+            rows = [x for x in effect['territorial_rows'] if x['Annee']==result['year']]
+            if len(rows)!=24 or sum(x['Delta_pixels'] for x in rows) or sum(x['Pixels_retires'] for x in rows)!=pair['removed_pixels'] or sum(x['Pixels_ajoutes'] for x in rows)!=pair['added_pixels']:
+                failures.append('Sommes territoriales stables incoherentes')
+    transitions = read('stabilisation/transitions_rasterio_rapport.json')
+    if transitions['status']!='verified' or transitions['domain_pixels']!=4262454 or any(
+            not x['net_count_identity_verified'] or not x['domain_verified'] for x in transitions['results']):
+        failures.append('Transitions independantes non verifiees')
+    tests = read('stabilisation/tests_executed.json')
+    if not tests['passed'] or any(x['returncode'] for x in tests['runs']):
+        failures.append('Tests logiciels non passes')
     corrected = read('correction_markov/correction_rapport.json')
     impact = read('correction_markov/impact_rapport.json')
     protocol = read('correction_markov/markov_b_correction_protocole_01.json')

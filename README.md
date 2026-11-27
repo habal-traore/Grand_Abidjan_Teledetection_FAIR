@@ -4,7 +4,15 @@
 
 **Responsable scientifique :** Habal Kassoum Traoré.
 
-> **État au 27 novembre 2026 : V5 et V3 reproduites sur les références contrôlées.** Le second essai GEE V5, avec 51 produits explicitement fixés, retrouve le raster historique avec zéro différence de pixels, de grille et de NoData. Les simulations V1, V2, V3 et Markov B, la convergence 2050, les masques, le découpage OSM et quatre harmonisations ont également été reproduits sur les références contrôlées. La contrainte incomplète du scénario historique Markov B est documentée et une variante corrigée distincte a été testée. La chaîne complète du manuscrit reste à vérifier. Les repères ci-dessous ne sont pas des cibles à imposer.
+> **Livraison privée vérifiée du 27 novembre 2026.** V5 et les simulations contrôlées sont reproduites ; une comparaison des deux règles de protection Markov avec départage stable et deux graines est terminée. Les preuves, commandes et limites sont consolidées dans le [bilan final](docs/DEPOT_FINAL_2026-11-27.md). Cette livraison ne certifie pas une reproduction complète du manuscrit ni une validation prédictive.
+
+Pour commencer : [exécution et environnements](docs/EXECUTION_ET_TRACABILITE.md), [état vérifié](docs/ETAT_DE_REPRODUCTION.md), [droits et accès](docs/DROITS_ET_LICENCES.md).
+
+```powershell
+python validate_delivery.py
+```
+
+Ce contrôle de l’archive utilise uniquement la bibliothèque standard Python. Les données sources restent externes ; les traitements ArcPy nécessitent ArcGIS Pro et Spatial Analyst.
 
 ## Chaîne scientifique cible
 
@@ -17,7 +25,7 @@
 
 Les étapes, hypothèses et outils ne doivent être qualifiés de **validés** que si leurs sources exactes, paramètres et sorties ont été contrôlés.
 
-## Repères numériques du manuscrit (non recalculés ici)
+## Repères numériques du manuscrit
 
 | Indicateur | Valeur |
 |---|---:|
@@ -33,7 +41,7 @@ Ces valeurs sont des **repères de contrôle**, pas des valeurs à imposer aux t
 
 ## Vérifications du 27 novembre 2026
 
-Le dossier `reproducibility/2026-11-27/` rassemble les sources archivées, les scripts de contrôle, les scènes GEE imposées et les rapports. Consulter son `README.txt` avant exécution. Les rasters et géodatabases ne sont pas inclus. ArcGIS Pro 3.7.3 avec Spatial Analyst est requis pour les traitements ArcPy ; l'environnement Python 3.11 général ci-dessous ne le remplace pas.
+Le dossier `reproducibility/2026-11-27/` rassemble les sources archivées, les scripts de contrôle, les scènes GEE imposées et les rapports. Consulter son `README.txt` avant exécution. Les rasters et géodatabases ne sont pas inclus. ArcGIS Pro 3.7.3 avec Spatial Analyst est requis pour les traitements ArcPy ; l’environnement général de tests ne le remplace pas.
 
 Le potentiel d’urbanisation utilisé par V3 a aussi été reproduit à l’identique à partir de la classification V5 alignée et du masque existants : classes 4 à 6 autorisées, 3 309 667 pixels, zéro différence. Le masque commun, le masque V5, le binaire urbain et le potentiel ont ensuite été reconstruits en chaîne à partir des classifications alignées historiques : les quatre sorties retrouvent les grilles, NoData et pixels de leurs références.
 
@@ -63,7 +71,7 @@ Les principes FAIR visent la possibilité de retrouver, accéder, faire interop�
 ## À faire pour atteindre une reproduction de bout en bout
 
 - Completer les metadonnees des assets et identifier les revisions GEE productrices des rasters historiques.
-- Stabiliser le départage des scores égaux pour comparer les deux règles de protection ; poursuivre la validation indépendante et rétrospective.
+- Poursuivre la validation indépendante et rétrospective ; la comparaison stable des deux règles de protection est livrée dans `stabilisation/`.
 - Documenter AOI, masques, réseau routier et 23 unités territoriales.
 - Fixer les versions logicielles et les graines aléatoires.
 - Exécuter les scripts sur le jeu source et comparer toutes les sorties au manuscrit.
@@ -114,6 +122,21 @@ ont exactement le même score seuil dans les deux scénarios. Le retrait de
 candidats modifie le choix parmi les ex æquo de `numpy.argpartition`, puis
 les distances et voisinages des horizons suivants. Les réallocations ne
 mesurent donc pas uniquement l’effet direct d’une implantation interdite.
-Un départage stable sur une base commune reste à tester avant une analyse
-de sensibilité définitive ou une révision du manuscrit. La variante testée
-n’est pas adoptée comme remplacement des résultats historiques.
+Cette première comparaison est conservée comme diagnostic. La comparaison
+stable sur une base commune est maintenant livrée ci-dessous. Aucune variante
+n’est adoptée comme remplacement des résultats historiques du manuscrit.
+
+## Comparaison finale avec départage stable
+
+Les deux règles de protection sont comparées avec une priorité spatiale
+SplitMix64 reproductible et les graines 42 et 2026. L’inversion de l’ordre
+des candidats conserve exactement les sélections à chacun des douze calculs.
+Les quantités, grilles, NoData et pixels urbains initiaux sont conservés.
+La règle complète n’ajoute aucun pixel dans les deux protections.
+
+En 2030, les deux règles donnent la même sélection. En 2050, la correction
+déplace 147 pixels avec la graine 42 et 145 avec la graine 2026. Les bilans
+de convergence et des 23 unités plus hors découpage sont contrôlés. Voir
+`reproducibility/2026-11-27/stabilisation/` et le bilan final de livraison.
+Ces deux graines mesurent une sensibilité des localisations ; elles ne
+définissent pas un intervalle de confiance ou une validation prédictive.

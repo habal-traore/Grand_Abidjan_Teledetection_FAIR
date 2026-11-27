@@ -1,0 +1,35 @@
+{
+  "passed": true,
+  "runs": [
+    {
+      "command": [
+        "C:\\Users\\traore5\\Documents\\ChatGPT\\Article Télédétection\\.verification-env\\Scripts\\python.exe",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "C:\\Users\\traore5\\Documents\\ChatGPT\\Article Télédétection\\github_preparation_20261127\\contribution\\tests",
+        "-v"
+      ],
+      "returncode": 0,
+      "stdout": "",
+      "stderr": "test_counts_and_areas (test_urban_transitions.TestUrbanTransitions.test_counts_and_areas) ... C:\\Users\\traore5\\Documents\\ChatGPT\\Article Télédétection\\.verification-env\\Lib\\site-packages\\rasterio\\transform.py:178: PendingDeprecationWarning: Use `@` matmul instead of `*` mul operator for matrix multiplication\n  return Affine.translation(west, north) * Affine.scale(xsize, -ysize)\nok\ntest_grid_mismatch_refused (test_urban_transitions.TestUrbanTransitions.test_grid_mismatch_refused) ... ok\ntest_input_and_existing_output_are_preserved (test_urban_transitions.TestUrbanTransitions.test_input_and_existing_output_are_preserved) ... ok\ntest_mask_excludes_cells (test_urban_transitions.TestUrbanTransitions.test_mask_excludes_cells) ... ok\n\n----------------------------------------------------------------------\nRan 4 tests in 0.276s\n\nOK\n"
+    },
+    {
+      "command": [
+        "C:\\Users\\traore5\\Documents\\ChatGPT\\Article Télédétection\\.verification-env\\Scripts\\python.exe",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "C:\\Users\\traore5\\Documents\\ChatGPT\\Article Télédétection\\github_preparation_20261127\\contribution\\reproducibility\\2026-11-27\\stabilisation",
+        "-p",
+        "test_markov_departage_stable.py",
+        "-v"
+      ],
+      "returncode": 0,
+      "stdout": "",
+      "stderr": "test_invalid_quantity_rejected (test_markov_departage_stable.StableSelectionTests.test_invalid_quantity_rejected) ... ok\ntest_removing_unselected_candidates_preserves_selection (test_markov_departage_stable.StableSelectionTests.test_removing_unselected_candidates_preserves_selection) ... ok\ntest_score_priority_and_permutation_invariance (test_markov_departage_stable.StableSelectionTests.test_score_priority_and_permutation_invariance) ... ok\n\n----------------------------------------------------------------------\nRan 3 tests in 0.004s\n\nOK\n"
+    }
+  ]
+}
