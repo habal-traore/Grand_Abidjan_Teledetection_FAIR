@@ -88,5 +88,11 @@
   "raster_identity_tested": true,
   "raster_comparison_report": "comparaison_v5_export_01.json",
   "article_domain_comparison_report": "comparaison_v5_article_01/rapport.json",
-  "reproduction_summary": "BILAN_reproduction_V5_2026-11-27.txt"
+  "reproduction_summary": "BILAN_reproduction_V5_2026-11-27.txt",
+  "controlled_replication_02": {
+    "status": "pixel_identity_verified",
+    "report": "GEE_V5_essai_02_protocole.json",
+    "baseline_01_fields_preserved": true,
+    "historical_scene_list_proven": false
+  }
 }

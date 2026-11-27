@@ -1,0 +1,45 @@
+Verification complementaire du 27 novembre 2026
+
+REFERENCE HISTORIQUE
+Le fichier retrouve dans Drive (GEE_Exports), version courante affichee du
+6 novembre a 09:53, a ete telecharge en lecture seule. Son SHA256 differe
+du TIFF local, mais grille, valeurs et NoData sont identiques pixel par pixel.
+Rapports: GEE_V5_reference_Drive_provenance.json et
+comparaison_V5_Drive_reference_locale.json. L encodage du TIFF n est donc
+pas une preuve suffisante de difference scientifique.
+
+ESSAI CONTROLE 02
+La seule modification scientifique par rapport a l essai 01 est le retrait
+de deux produits dont la date de traitement (10 novembre) est posterieure
+aux traces locales et Drive du raster historique (6 novembre).
+Il reste 36 produits principaux et 15 complementaires, soit 51 produits.
+Corps, imports, RF, graines, dates et ordre des produits restants conserves.
+La liste historique des scenes n est pas prouvee par cet essai.
+La retention affichee des taches GEE (10 jours) ne permet pas de retrouver
+l export du 6 novembre dans les interfaces consultees.
+Validation actuelle: 366/499, accuracy 0.7334669338677354,
+kappa 0.629960245552018. Cette validation n etablit pas l identite du raster.
+Le rapport de comparaison des pixels doit etre consulte separement.
+
+LIMITES GEOGRAPHIQUES
+La geometrie de l asset GEE users/traore74/Limite_Grand_Abidjan, lue le
+27 novembre, est topologiquement identique au shapefile local: difference
+symetrique nulle apres projection EPSG32630.
+Elle differe de la limite du GeoPackage utilise pour decouper OSM:
+403609.1956 m2 de difference symetrique geodesique (environ 0.404 km2).
+Ce n est pas une mesure de biais urbain ni une justification pour remplacer
+une limite. Aucun remplacement de limite n a ete effectue.
+La date d observation ne prouve pas la geometrie de l asset au 6 novembre.
+Source institutionnelle et licence de la limite toujours non etablies.
+Les coordonnees brutes lues restent dans le dossier de travail local.
+
+RESULTAT FINAL DE L ESSAI 02
+Comparaison brute: meme grille EPSG32630, 30 m, 3706 x 1940,
+zero difference de valeurs et de NoData; 4291554 pixels classes communs.
+SHA256 du TIFF: 5cbf443b382e1d1539626d99047f61b129be4110b766bb63719fc8dd75d50b25,
+identique au TIFF historique telecharge dans Drive.
+Sur le domaine final de l article (4262454 pixels): zero difference de
+classes et de statut urbain. Urbain: 354223 pixels, soit 318.8007 km2.
+Le retrait des deux produits suffit a reproduire le raster dans cet essai.
+La liste historique des scenes et la revision productrice restent non prouvees.
+La comparaison exacte ne leve pas les limites de validation thematique.

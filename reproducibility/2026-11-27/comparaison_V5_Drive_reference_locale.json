@@ -1,0 +1,119 @@
+{
+  "reference": "D:\\03_These_Recherche_et_Projets\\Articles\\Grand_Abidjan\\Dossier_Article\\Raster_diachronie_GEE\\Rasters\\OCS_GA_2026_Landsat_RF_V5_30m.tif",
+  "candidate": "C:\\Users\\traore5\\Documents\\ChatGPT\\Article Télédétection\\V5_reference_Drive_20261106.tif",
+  "reference_sha256": "f68abd5cc0bff401f2b69479ecc8aaff4fc3be7d211046866625ac872f2dbd32",
+  "candidate_sha256": "5cbf443b382e1d1539626d99047f61b129be4110b766bb63719fc8dd75d50b25",
+  "reference_grid": {
+    "width": 3706,
+    "height": 1940,
+    "epsg": 32630,
+    "wkt": "PROJCS[\"WGS_1984_UTM_Zone_30N\",GEOGCS[\"GCS_WGS_1984\",DATUM[\"D_WGS_1984\",SPHEROID[\"WGS_1984\",6378137.0,298.257223563]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]],PROJECTION[\"Transverse_Mercator\"],PARAMETER[\"False_Easting\",500000.0],PARAMETER[\"False_Northing\",0.0],PARAMETER[\"Central_Meridian\",-3.0],PARAMETER[\"Scale_Factor\",0.9996],PARAMETER[\"Latitude_Of_Origin\",0.0],UNIT[\"Meter\",1.0]]",
+    "dx": 30.0,
+    "dy": 30.0,
+    "xmin": 336060.0,
+    "ymin": 570990.0,
+    "xmax": 447240.0,
+    "ymax": 629190.0
+  },
+  "candidate_grid": {
+    "width": 3706,
+    "height": 1940,
+    "epsg": 32630,
+    "wkt": "PROJCS[\"WGS_1984_UTM_Zone_30N\",GEOGCS[\"GCS_WGS_1984\",DATUM[\"D_WGS_1984\",SPHEROID[\"WGS_1984\",6378137.0,298.257223563]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]],PROJECTION[\"Transverse_Mercator\"],PARAMETER[\"False_Easting\",500000.0],PARAMETER[\"False_Northing\",0.0],PARAMETER[\"Central_Meridian\",-3.0],PARAMETER[\"Scale_Factor\",0.9996],PARAMETER[\"Latitude_Of_Origin\",0.0],UNIT[\"Meter\",1.0]]",
+    "dx": 30.0,
+    "dy": 30.0,
+    "xmin": 336060.0,
+    "ymin": 570990.0,
+    "xmax": 447240.0,
+    "ymax": 629190.0
+  },
+  "same_grid": true,
+  "raster_identity_verified": true,
+  "comparison_scope": "Grille brute, aucun reechantillonnage",
+  "different_nodata_pixels": 0,
+  "common_valid_pixels": 7189606,
+  "different_valid_pixels": 0,
+  "different_classified_domain_pixels": 0,
+  "common_classified_domain_pixels": 4291554,
+  "different_classes_in_common_domain": 0,
+  "different_urban_status_in_common_domain": 0,
+  "classified_domain_definition": "Pixels non NoData dont le code appartient a 1..6; codes 0 et 255 exclus",
+  "class_order": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "transition_reference_rows_candidate_columns": [
+    [
+      514787,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      88133,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      356107,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      472709,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      917234,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1942584
+    ]
+  ],
+  "reference_class_counts": {
+    "0": 2898052,
+    "1": 514787,
+    "2": 88133,
+    "3": 356107,
+    "4": 472709,
+    "5": 917234,
+    "6": 1942584
+  },
+  "reference_urban_pixels": 356107,
+  "candidate_class_counts": {
+    "0": 2898052,
+    "1": 514787,
+    "2": 88133,
+    "3": 356107,
+    "4": 472709,
+    "5": 917234,
+    "6": 1942584
+  },
+  "candidate_urban_pixels": 356107
+}

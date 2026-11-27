@@ -4,7 +4,7 @@
 
 **Responsable scientifique :** Habal Kassoum Traoré.
 
-> **État au 27 novembre 2026 : reproduction partielle vérifiée.** La simulation exploratoire V3 et quatre harmonisations ont été reproduites sur les données locales avec zéro différence de pixels. La réexécution actuelle de GEE V5 est tracée, mais diffère du raster historique : 117 061 pixels de classes différentes sur le domaine brut commun (2,73 %). La chaîne complète n'est pas encore reproductible de bout en bout. Les repères du manuscrit ci-dessous ne sont pas des cibles à imposer.
+> **État au 27 novembre 2026 : V5 et V3 reproduites sur les références contrôlées.** Le second essai GEE V5, avec 51 produits explicitement fixés, retrouve le raster historique avec zéro différence de pixels, de grille et de NoData. La simulation exploratoire V3, les masques, le découpage OSM et quatre harmonisations ont également été reproduits. La chaîne complète du manuscrit reste à vérifier. Les repères ci-dessous ne sont pas des cibles à imposer.
 
 ## Chaîne scientifique cible
 
@@ -39,7 +39,7 @@ Le potentiel d’urbanisation utilisé par V3 a aussi été reproduit à l’ide
 
 V3 a également été relancé depuis le binaire urbain et le potentiel reconstruits : les simulations 2030, 2040 et 2050 retrouvent les pixels et NoData des références, avec respectivement 345,0798, 420,6501 et 512,7705 km² urbains. Les routes et protections ont ensuite été reproduites par découpage des deux GeoPackages locaux : géométries et attributs identiques aux références, avec 60 423 routes, 2 entités de protection et 44 340 routes après filtre. La notice originale confirme un extrait Geofabrik arrêté au 5 novembre 2026 à 21:23:02 UTC. Les empreintes relient cette notice au GeoPackage utilisé.
 
-Sur le masque de l'article, l'essai V5 donne 327,3408 km² urbains contre 318,8007 km² dans la référence. La différence n'est pas attribuée à une cause établie. Deux produits actuels ont une date de traitement postérieure au raster historique ; la composition des collections à l'époque reste à retrouver. V3 est un scénario multicritère à croissance imposée de 2 %/an, sans calibration CA-Markov.
+Sur le masque de l'article, le second essai V5 retrouve exactement 318,8007 km² urbains (354 223 pixels), avec zéro différence multiclasses ou urbaine. Le premier essai à 53 produits reste archivé avec ses 117 061 pixels bruts différents. Le retrait contrôlé de deux produits traités le 10 novembre, après les traces du raster du 6 novembre, suffit à reproduire celui-ci. Ce constat ne prouve pas la liste historique exacte des scènes ni la révision productrice. La validation actuelle du second essai est de 73,35 % (kappa 0,6300), avec seulement 14 pixels de validation urbaine. V3 est un scénario multicritère à croissance imposée de 2 %/an, sans calibration CA-Markov.
 
 ## Organisation du dépôt
 
@@ -72,4 +72,4 @@ Les principes FAIR visent la possibilité de retrouver, accéder, faire interop�
 
 ## Limites territoriales et provenance
 
-Le découpage OSM vérifié utilise `Grand_Abidjan.gpkg`. Cette géométrie diffère du shapefile local `Limite_Grand_Abidjan.shp` : différence symétrique géodésique d’environ 0,404 km² après projection commune. Aucun remplacement n’a été effectué. La correspondance géométrique de l’asset GEE avec ces deux limites n’est pas encore vérifiée. Auteur institutionnel et licence de la limite restent à documenter.
+Le découpage OSM vérifié utilise `Grand_Abidjan.gpkg`. Cette géométrie diffère du shapefile local `Limite_Grand_Abidjan.shp` : différence symétrique géodésique d’environ 0,404 km² après projection commune. Aucun remplacement n’a été effectué. La lecture du 27 novembre confirme que l’asset GEE correspond exactement au shapefile local ; il diffère donc aussi de la limite du découpage OSM. Cette observation ne prouve pas l’état historique de l’asset. Auteur institutionnel et licence de la limite restent à documenter.

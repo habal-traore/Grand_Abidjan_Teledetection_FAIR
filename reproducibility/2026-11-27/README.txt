@@ -9,8 +9,9 @@ eau, zones humides, urbain, sol nu, vegetation arboree, cultures.
 STATUT SCIENTIFIQUE
 - V3: trois horizons reproduits avec zero difference de pixels.
 - Harmonisation: 2000, 2020, V5 2026 et variante historique 2026 reproduites.
-- GEE V5: reexecution et export realises, mais non-identite historique.
-  117061 changements de classe sur 4291554 pixels bruts classes (2.73 %).
+- GEE V5: essai 02 a 51 produits identique au raster historique (0 pixel
+  different, grille et NoData identiques). Essai 01 a 53 produits conserve
+  comme comparaison distincte: 117061 changements de classe (2.73 %).
   Meme grille, meme domaine classe. Sur domaine article: +8.5401 km2 urbains.
 - Les autres scripts GEE sont archives, leur reproduction raster non demontree.
 - V3 est exploratoire multicritere, croissance imposee 2 %/an; pas un
@@ -144,10 +145,33 @@ Les deux limites locales ne sont pas interchangeables: le shapefile WGS84
 et la limite du GeoPackage Web Mercator ont une difference symetrique
 geodesique d environ 0.403609 km2 apres projection commune EPSG32630.
 Le decoupage OSM verifie utilise le GeoPackage. La geometrie de l asset GEE
-users/traore74/Limite_Grand_Abidjan n a pas ete comparee a ces deux fichiers.
+users/traore74/Limite_Grand_Abidjan a ete lue le 27 novembre: identite
+topologique avec le shapefile, difference de 0.403609 km2 avec le GeoPackage.
+Ce constat ne prouve pas l etat historique de l asset. Voir
+GEE_AOI_comparaison_limites_01.json. Les coordonnees lues restent locales.
 Les 6 membres extraits du ZIP de limite sont identiques a ceux de l archive.
 Ces dates ZIP ne prouvent pas la creation ou publication de la limite.
 Auteur, source institutionnelle et licence de la limite restent non etablis.
 L attribut surf_ha est conserve, mais son unite/calcul ne sont pas verifies.
 Voir PROVENANCE_LIMITES.json et limite_provenance_audit_01.json.
 python auditer_provenance_limite.py --root CHEMIN_Raster_diachronie_GEE --output CHEMIN_NOUVEAU_RAPPORT.json
+
+RESULTAT COMPLEMENTAIRE: ESSAI 02
+Les 51 produits du protocole GEE_V5_essai_02_protocole.json reproduisent
+le raster brut historique avec zero difference de valeurs et de NoData.
+Le TIFF est aussi identique par SHA256 au telechargement historique Drive.
+Apres alignement sur le masque de l article: zero difference multiclasses
+et urbaine; 354223 pixels urbains, soit 318.8007 km2 (pixels de 900 m2).
+Les deux produits exclus ont une date de traitement du 10 novembre,
+posterieure aux traces du raster du 6 novembre. Ce retrait suffit dans
+les conditions actuelles; il ne prouve ni la liste historique exacte ni
+la revision du script producteur. L essai 01 reste archive sans correction.
+Le script GEE_V5_essai_02_sans_produits_posterieurs.js est celui execute:
+son ajout final prepare un export prive supplementaire a valider dans GEE.
+Pour une simple inspection, ne pas executer son bloc final Export.image.
+Les scripts originaux sauvegardes et les rasters de reference restent intacts.
+Validation actuelle: 366/499 (73.35 %), kappa 0.6300; classe urbaine
+validee sur seulement 14 pixels. Identite de calcul et qualite thematique
+sont deux questions distinctes.
+Voir comparaison_v5_export_02.json, comparaison_v5_article_02/rapport.json
+et V5_essai_02_et_limites_bilan.txt.

@@ -25,6 +25,14 @@ def verify(root):
     if hashlib.sha256(notice.read_bytes()).hexdigest() != osm_source['readme_sha256'] or not osm_source['source_matches_copied_gpkg']:
         failures.append('Preuve de source OSM incoherente')
     boundary = read('limite_provenance_audit_01.json')
+    gee_boundary = read('GEE_AOI_comparaison_limites_01.json')
+    shp = next(x for x in gee_boundary['comparisons'] if x['role'] == 'shapefile')
+    gpkg = next(x for x in gee_boundary['comparisons'] if x['role'] == 'geopackage')
+    if not shp['topological_equals_after_projection'] or shp['symmetric_difference_geodesic_m2'] != 0 or gpkg['topological_equals_after_projection']:
+        failures.append('Correspondance des limites GEE incoherente')
+    drive = read('comparaison_V5_Drive_reference_locale.json')
+    if not drive['same_grid'] or not drive['raster_identity_verified']:
+        failures.append('Reference Drive et locale non identiques')
     if not all(x['extracted_file_identical'] for x in boundary['archive']['members']):
         failures.append('Archive shapefile et extraction non identiques')
     for name in ('vecteurs_v3_audit_01.json','osm_decoupage_comparaison_01.json'):
@@ -47,6 +55,17 @@ def verify(root):
     if potential['status'] != 'passed' or potential['different_valid_pixels'] != 0 or potential['different_nodata_pixels'] != 0:
         failures.append('Potentiel non reproduit')
     raw = read('comparaison_v5_export_01.json')
+    raw2 = read('comparaison_v5_export_02.json')
+    protocol2 = read('GEE_V5_essai_02_protocole.json')
+    if not raw2['same_grid'] or not raw2['raster_identity_verified'] or raw2['different_valid_pixels'] or raw2['different_nodata_pixels']:
+        failures.append('Essai V5 02 non identique')
+    if raw2['candidate_sha256'] != read('GEE_V5_reference_Drive_provenance.json')['download_sha256'] or not protocol2['byte_identical_to_historical_drive_download']:
+        failures.append('Empreinte V5 02 et reference Drive differente')
+    if protocol2['historical_scene_list_proven'] or len(protocol2['remaining_products']) != 51 or len(protocol2['excluded_products']) != 2:
+        failures.append('Portee de preuve ou scenes de l essai 02 incoherentes')
+    article2 = read('comparaison_v5_article_02/rapport.json')
+    if article2['different_multiclass_pixels'] or article2['different_urban_status_pixels'] or article2['candidate_urban_pixels'] != 354223:
+        failures.append('Essai V5 02 different sur domaine article')
     if not raw['same_grid'] or raw['raster_identity_verified']:
         failures.append('Statut de comparaison V5 inattendu')
     matrix = raw['transition_reference_rows_candidate_columns']

@@ -1,0 +1,16 @@
+{
+  "scope": "Nouvel essai aligne NEAREST sur grille observee; domaine final de l article conserve",
+  "candidate": "C:\\Users\\traore5\\Documents\\ChatGPT\\Article Télédétection\\FAIR_V5_20261127_02_SANS_POSTERIEURES.tif",
+  "aligned_candidate": "C:\\Users\\traore5\\Documents\\ChatGPT\\Article Télédétection\\comparaison_v5_article_02\\FAIR_V5_20261127_01_alignee.tif",
+  "domain_pixels": 4262454,
+  "common_pixels": 4262454,
+  "missing_candidate_on_domain": 0,
+  "old_vs_article_binary_differences": 0,
+  "different_multiclass_pixels": 0,
+  "different_urban_status_pixels": 0,
+  "article_urban_pixels": 354223,
+  "candidate_urban_pixels": 354223,
+  "urban_gains_vs_article_pixels": 0,
+  "urban_losses_vs_article_pixels": 0,
+  "candidate_apparent_loss_from_2020_pixels": 93546
+}

@@ -1,0 +1,19 @@
+{
+  "drive_name": "OCS_GA_2026_Landsat_RF_V5_30m.tif",
+  "drive_folder": "GEE_Exports",
+  "observed_created_display": "6 nov. 2026",
+  "observed_modified_display": "6 nov. 2026",
+  "observed_version_display": "6 nov. 09:53",
+  "observed_version_original_name": "OCS_GA_2026_Landsat_RF_V5_30m-0000000000-0000000000.tif",
+  "observed_sharing": "Prive",
+  "download_path": "C:\\Users\\traore5\\Downloads\\OCS_GA_2026_Landsat_RF_V5_30m.tif",
+  "download_bytes": 637209,
+  "download_sha256": "5cbf443b382e1d1539626d99047f61b129be4110b766bb63719fc8dd75d50b25",
+  "local_reference_sha256": "f68abd5cc0bff401f2b69479ecc8aaff4fc3be7d211046866625ac872f2dbd32",
+  "byte_identical_to_local_reference": false,
+  "evidence": "Metadonnees et version lues dans interface Google Drive puis empreinte du telechargement",
+  "gee_task_id_historical": null,
+  "original_gee_scene_list": null,
+  "pixel_comparison_report": "comparaison_V5_Drive_reference_locale.json",
+  "pixel_identity_to_local_reference": true
+}

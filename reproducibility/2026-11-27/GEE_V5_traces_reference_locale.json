@@ -1,0 +1,28 @@
+{
+  "records": [
+    {
+      "file": "OCS_GA_2026_Landsat_RF_V5_30m.tif",
+      "bytes": 639610,
+      "mtime_utc": "2026-11-06T08:58:26+00:00",
+      "xml_exists": false,
+      "processes": []
+    },
+    {
+      "file": "OCS_GA_2026_V5_alignee_30m.tif",
+      "bytes": 691658,
+      "mtime_utc": "2026-11-06T09:12:36+00:00",
+      "xml_exists": true,
+      "processes": [
+        {
+          "attributes": {
+            "ToolSource": "c:\\users\\traore5\\appdata\\local\\programs\\arcgis\\pro\\Resources\\ArcToolbox\\toolboxes\\Data Management Tools.tbx\\ProjectRaster",
+            "Date": "20261106",
+            "Time": "101235"
+          },
+          "text": "ProjectRaster OCS_GA_2026_Landsat_RF_V5_30m.tif D:\\03_These_Recherche_et_Projets\\Articles\\Grand_Abidjan\\Dossier_Article\\Raster_diachronie_GEE\\Rasters\\OCS_GA_2026_V5_alignee_30m.tif PROJCRS[\"WGS_1984_UTM_Zone_30N\",BASEGEOGCRS[\"GCS_WGS_1984\",DYNAMIC[FRAMEEPOCH[1990.5],MODEL[\"AM0-2\"]],DATUM[\"D_WGS_1984\",ELLIPSOID[\"WGS_1984\",6378137.0,298.257223563]],PRIMEM[\"Greenwich\",0.0],CS[ellipsoidal,2],AXIS[\"Latitude (lat)\",north,ORDER[1]],AXIS[\"Longitude (lon)\",east,ORDER[2]],ANGLEUNIT[\"Degree\",0.0174532925199433]],CONVERSION[\"Transverse_Mercator\",METHOD[\"Transverse_Mercator\"],PARAMETER[\"False_Easting\",500000.0],PARAMETER[\"False_Northing\",0.0],PARAMETER[\"Central_Meridian\",-3.0],PARAMETER[\"Scale_Factor\",0.9996],PARAMETER[\"Latitude_Of_Origin\",0.0]],CS[Cartesian,2],AXIS[\"Easting (X)\",east,ORDER[1]],AXIS[\"Northing (Y)\",north,ORDER[2]],LENGTHUNIT[\"Meter\",1.0],ID[\"EPSG\",\"32630\"]] NEAREST \"30 30\" # # PROJCRS[\"WGS_1984_UTM_Zone_30N\",BASEGEOGCRS[\"GCS_WGS_1984\",DYNAMIC[FRAMEEPOCH[1990.5],MODEL[\"AM0-2\"]],DATUM[\"D_WGS_1984\",ELLIPSOID[\"WGS_1984\",6378137.0,298.257223563]],PRIMEM[\"Greenwich\",0.0],CS[ellipsoidal,2],AXIS[\"Latitude (lat)\",north,ORDER[1]],AXIS[\"Longitude (lon)\",east,ORDER[2]],ANGLEUNIT[\"Degree\",0.0174532925199433]],CONVERSION[\"Transverse_Mercator\",METHOD[\"Transverse_Mercator\"],PARAMETER[\"False_Easting\",500000.0],PARAMETER[\"False_Northing\",0.0],PARAMETER[\"Central_Meridian\",-3.0],PARAMETER[\"Scale_Factor\",0.9996],PARAMETER[\"Latitude_Of_Origin\",0.0]],CS[Cartesian,2],AXIS[\"Easting (X)\",east,ORDER[1]],AXIS[\"Northing (Y)\",north,ORDER[2]],LENGTHUNIT[\"Meter\",1.0],ID[\"EPSG\",\"32630\"]] NO_VERTICAL"
+        }
+      ]
+    }
+  ],
+  "limits": "mtime non assimile a date acquisition/export GEE; operation ProjectRaster enregistree comme preuve de presence locale au 6 novembre"
+}

@@ -11,7 +11,14 @@
     "geopackage": 3858.3060505407357
   },
   "gee_asset": "users/traore74/Limite_Grand_Abidjan",
-  "gee_asset_geometry_identity_to_local_limits": "not_tested",
+  "gee_asset_geometry_identity_to_local_limits": {
+    "date": "2026-11-27",
+    "shapefile_topological_equals": true,
+    "geopackage_topological_equals": false,
+    "geopackage_symmetric_difference_geodesic_km2": 0.4036091955954631,
+    "report": "GEE_AOI_comparaison_limites_01.json",
+    "historical_asset_state_proven": false
+  },
   "institutional_source": null,
   "license": null,
   "archive_dates_are_not_creation_or_publication_evidence": true,
