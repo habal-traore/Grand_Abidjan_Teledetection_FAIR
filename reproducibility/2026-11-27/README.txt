@@ -179,3 +179,7 @@ et V5_essai_02_et_limites_bilan.txt.
 VARIANTES PROSPECTIVES: voir variantes/README.txt et le bilan.
 V1/V2, Markov B et convergence reproduits; anomalie de contrainte Markov
 B documentee (identifiant 2 non exclu). Aucun remplacement des references.
+
+CORRECTION MARKOV DISTINCTE: voir correction_markov/README.txt.
+Les deux polygones sont exclus; quantites conservees. Effets des ex aequo
+mesures et documentes. Aucun remplacement des references historiques.

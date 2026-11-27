@@ -18,6 +18,25 @@ def verify(root):
             failures.append('Empreinte differente: '+item['path'])
     def read(path):
         return json.loads((root/path).read_text(encoding='utf-8'))
+    corrected = read('correction_markov/correction_rapport.json')
+    impact = read('correction_markov/impact_rapport.json')
+    protocol = read('correction_markov/markov_b_correction_protocole_01.json')
+    historical = read('variantes/markov_b_rapport.json')
+    if corrected['status'] != 'corrected_variant_verified' or len(corrected['results']) != 3 or any(
+            not x['corrected_constraints_passed'] or x['new_urban_in_protection'] or x['lost_initial_urban_pixels'] for x in corrected['results']):
+        failures.append('Variante Markov corrigee non verifiee')
+    if any(corrected[k] != historical[k] for k in ('projection','parameters','inputs')) or not protocol['projection_parameters_inputs_equal_to_historical']:
+        failures.append('Parametres ou projection modifies dans la correction')
+    if impact['status'] != 'verified' or impact['territories']['feature_count'] != 23 or any(not x['verification_passed'] for x in impact['results']):
+        failures.append('Impact de la correction non verifie')
+    if not impact['first_horizon_selection_diagnostic']['all_changed_pixels_tied_at_shared_selection_threshold']:
+        failures.append('Diagnostic des ex aequo non confirme')
+    for result in impact['results']:
+        rows = [x for x in impact['territorial_rows'] if x['Annee'] == result['year']]
+        if len(rows) != 24 or sum(x['Delta_pixels'] for x in rows) or sum(x['Pixels_retires'] for x in rows) != result['removed_from_historical_pixels'] or sum(x['Pixels_ajoutes'] for x in rows) != result['added_elsewhere_pixels']:
+            failures.append('Bilan territorial de correction incoherent')
+    if hashlib.sha256((root/'correction_markov/impact_territorial_correction.csv').read_bytes()).hexdigest() != impact['territorial_csv_sha256']:
+        failures.append('CSV territorial different du rapport de correction')
     variants = read('variantes/v1_v2_rapport.json')
     markov = read('variantes/markov_b_rapport.json')
     convergence = read('variantes/convergence_rapport.json')

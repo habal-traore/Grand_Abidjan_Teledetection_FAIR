@@ -1,0 +1,66 @@
+Variante distincte: Markov B avec protection des deux polygones
+
+Modification scientifique unique: tout pixel non NoData du masque est
+exclu des nouvelles allocations, au lieu des seuls pixels de valeur 1.
+Le masque, les sources, cibles, poids 65/35, distance 1500 m, voisinage
+5x5, grille et ordre des horizons sont conserves. Les scripts historiques
+et leurs rasters de reference ne sont pas remplaces.
+
+CONTROLES
+Les alignements et projections retrouvent les valeurs historiques.
+Les quantites allouees restent 380722 / 442356 / 497922 pixels urbains,
+soit 342.6498 / 398.1204 / 448.1298 km2 en 2030 / 2040 / 2050.
+Grille et NoData sont inchanges; tous les pixels urbains initiaux persistent.
+Aucun nouveau pixel urbain dans l un ou l autre polygone protege.
+Le champ passed des comparaisons raster du rapport du runner indique
+l identite avec l historique: false est attendu pour cette variante.
+La validation de la correction utilise corrected_constraints_passed et le
+statut corrected_variant_verified, pas l identite avec l historique.
+
+RELOCALISATIONS PAR RAPPORT AU SCENARIO HISTORIQUE
+2030: 892 pixels retires et 892 ajoutes ailleurs; 1784 statuts differents.
+2040: 745 retires et 745 ajoutes; 1490 statuts differents.
+2050: 722 retires et 722 ajoutes; 1444 statuts differents.
+Les 146 nouveaux pixels historiques en zone protegee en 2050 sont exclus.
+La correction n est cependant pas limitee a ces seuls 146 pixels.
+
+EGALITES DE SCORES
+En 2030, aucune nouvelle implantation historique n etait dans les protections.
+Pourtant 1784 statuts changent. Tous ont exactement le meme score float32
+0.8331291079521179, egal au seuil de selection dans les deux scenarios.
+np.argpartition ne definit pas un departage spatial explicite des ex aequo.
+Le retrait de candidats modifie la selection parmi ces egalites. Les
+horizons suivants recalculent distances et voisinage a partir de ces choix.
+Ne pas interpreter tous les deplacements comme l effet direct d une
+implantation interdite. Fixer une regle de departage stable dans une
+variante methodologique distincte avant une analyse de sensibilite definitive.
+
+CONVERGENCE AVEC V3
+Desaccord spatial historique -> corrige (km2):
+2030: 35.0532 -> 35.0316
+2040: 84.0537 -> 83.9547
+2050: 133.8381 -> 133.6509
+Jaccard des extensions en 2050: 41.445081 -> 41.503027 %.
+La convergence globale evolue peu; cela ne prouve pas une meilleure
+prediction. La nouvelle synthese 2050 est creee dans un dossier distinct.
+
+TERRITOIRES
+Statistiques calculees sur les 23 unites historiques et une categorie
+hors decoupage. Extraction par decalage entier de 2 lignes, 0 colonne:
+aucune interpolation. 44066 pixels du domaine hors unites nommees sont
+conserves dans les totaux. Somme des deltas territoriaux nulle a chaque
+horizon; nombres de pixels retires/ajoutes agrees aux totaux globaux.
+En 2050, plus grand delta net territorial: Bingerville -106 pixels
+(-0.0954 km2). Grand-Bassam +33 (+0.0297 km2), Anyama +29 (+0.0261 km2).
+Les deltas incluent l effet des ex aequo et ne constituent pas a eux seuls
+une mesure territoriale pure de la contrainte de protection.
+Noms repris de SHAPENAME; source institutionnelle et droits non etablis
+par cet essai. Aucun remplacement du decoupage.
+
+PORTEE
+Scenario corrige de comparaison, pas remplacement approuve du manuscrit.
+Pas de revision des cartes, graphiques ou conclusions historiques.
+Pas de validation predictive independante ajoutee. Etape suivante:
+departage stable des scores egaux, comparaison controlee des deux regles
+de protection sur cette base commune, puis validation scientifique avant
+adoption eventuelle. Les licences et dependances restent a documenter.

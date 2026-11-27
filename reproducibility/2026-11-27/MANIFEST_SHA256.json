@@ -70,6 +70,51 @@
     "bytes": 4700
   },
   {
+    "path": "correction_markov/BILAN_correction_Markov_2026-11-27.txt",
+    "sha256": "f73cc7bf4d01051d3c715142595ea6753bfde05e2d7dcab0f273bdd1ca1f130c",
+    "bytes": 3650
+  },
+  {
+    "path": "correction_markov/correction_rapport.json",
+    "sha256": "b072e2f62afb6049973898d3830c862355ab9d81310cdd72ba6e55c298d9a25b",
+    "bytes": 7010
+  },
+  {
+    "path": "correction_markov/impact_rapport.json",
+    "sha256": "1424d888c8fddbf7d45be4612149ff2ae52d6cf33dd681fffbfa61fa3b413ef1",
+    "bytes": 27991
+  },
+  {
+    "path": "correction_markov/impact_territorial_correction.csv",
+    "sha256": "1b991672ec7132565c504a081a0eab96422a1769b223d7399d5dfde96e583c01",
+    "bytes": 3270
+  },
+  {
+    "path": "correction_markov/markov_b_correction_diff_01.txt",
+    "sha256": "6f85155453d7203f9cae23585e5c83c2396db7b230a96d69873998d4defdf05a",
+    "bytes": 3327
+  },
+  {
+    "path": "correction_markov/markov_b_correction_protocole_01.json",
+    "sha256": "bbf6e1eabd8a16bbd6a1893d88a5f516468e8d652a80e962631e0e62fc29780b",
+    "bytes": 1115
+  },
+  {
+    "path": "correction_markov/mesurer_impact_correction_markov.py",
+    "sha256": "94d321a827431c526d86549697ab54c7bdd8517e0357df9855bba0b298d6c848",
+    "bytes": 10017
+  },
+  {
+    "path": "correction_markov/README.txt",
+    "sha256": "77d3dee5fb1957581dcf0faeefacf99e894d88fa5f6a3efc0f0f79bb018dc5f8",
+    "bytes": 2198
+  },
+  {
+    "path": "correction_markov/reproduire_markov_b_protections_completes.py",
+    "sha256": "c7b54d2ea5c47d5f2e52bae23c6fda22603dce435c5f61c4f3e69468d9a5f55a",
+    "bytes": 10278
+  },
+  {
     "path": "DEPENDANCES_POTENTIEL_V3.json",
     "sha256": "6131b15bc31cbbc6e23390ddf7341fa53a1d7234b6a056579aa6119338da4782",
     "bytes": 1972
@@ -321,8 +366,8 @@
   },
   {
     "path": "README.txt",
-    "sha256": "73ad0f2760424a02fcb0075d9c4ff9b40530ef1603720efd78de1d6341bf9831",
-    "bytes": 12377
+    "sha256": "fb3e9335ced407a0b60d22945ce0760ab2d66b25234f9ada649e7e13da02acdd",
+    "bytes": 12590
   },
   {
     "path": "reconstruire_masques_v3.py",
@@ -471,8 +516,8 @@
   },
   {
     "path": "verifier_archive.py",
-    "sha256": "c74856374ddedfb1e9eb5ad976148feb46c2afeacb3c2d8f53ca4cb1d5fd88bc",
-    "bytes": 8089
+    "sha256": "a65c22bee49ab7bc6aafae532576400558b1b4d4d1c6b10aaeb34f714e3f38cc",
+    "bytes": 9966
   },
   {
     "path": "verifier_harmonisation.py",

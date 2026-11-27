@@ -1,0 +1,209 @@
+{
+  "status": "corrected_variant_verified",
+  "variant": "Markov_B_protections_completes",
+  "historical_references_replaced": false,
+  "python": "3.13.13 | packaged by Anaconda, Inc. | (main, Apr 22 2026, 16:49:16) [MSC v.1938 64 bit (AMD64)]",
+  "numpy": "2.3.5",
+  "scipy": "1.16.3",
+  "arcgis": "3.7.3",
+  "inputs": {
+    "urban": {
+      "path": "D:\\03_These_Recherche_et_Projets\\Articles\\Grand_Abidjan\\Dossier_Article\\Raster_diachronie_GEE\\Projet_restructure_2026-11-23\\02_donnees_preparees\\Rasters\\Urbain_GA_2026_V5_commun_30m.tif",
+      "sha256": "6dd0c5ee95b656e1b39d8e5ad7a65d193236ab5cafad67350b4d89a46d511547"
+    },
+    "potential": {
+      "path": "D:\\03_These_Recherche_et_Projets\\Articles\\Grand_Abidjan\\Dossier_Article\\Raster_diachronie_GEE\\Projet_restructure_2026-11-23\\02_donnees_preparees\\Rasters\\Espaces_potentiels_urbanisation_GA_2026_30m.tif",
+      "sha256": "94a402d212c13bfe8c000ef800ae6a0e0ced634a2532972d4babe6d938d05e29"
+    },
+    "protection": {
+      "path": "D:\\03_These_Recherche_et_Projets\\Articles\\Grand_Abidjan\\Dossier_Article\\Raster_diachronie_GEE\\Projet_restructure_2026-11-23\\02_donnees_preparees\\Geodatabases\\Carte_diachronie.gdb\\Masque_EspacesProteges_GA_V3",
+      "sha256": null
+    },
+    "2000": {
+      "path": "D:\\03_These_Recherche_et_Projets\\Articles\\Grand_Abidjan\\Dossier_Article\\Raster_diachronie_GEE\\Rasters\\OCS_Grand_Abidjan_2000_manual_v3.tif",
+      "sha256": "42f0ac0d7d6526b3a315edea889b58452025049831a3523ba174a44c17b02d30"
+    },
+    "2020": {
+      "path": "D:\\03_These_Recherche_et_Projets\\Articles\\Grand_Abidjan\\Dossier_Article\\Raster_diachronie_GEE\\Rasters\\OCS_Grand_Abidjan_2020_manual_v2.tif",
+      "sha256": "840471fa7b8a7a7da6b344488bde106c4dd3cac2143b96e5b05497dc280288b1"
+    }
+  },
+  "alignments": [
+    {
+      "passed": true,
+      "same_grid": true,
+      "different_nodata_pixels": 0,
+      "different_valid_pixels": 0,
+      "year": 2000,
+      "output": "C:\\Users\\traore5\\Documents\\ChatGPT\\Article Télédétection\\markov_b_protections_completes_01\\OCS_GA_2000_CA_Markov_30m.tif"
+    },
+    {
+      "passed": true,
+      "same_grid": true,
+      "different_nodata_pixels": 0,
+      "different_valid_pixels": 0,
+      "year": 2020,
+      "output": "C:\\Users\\traore5\\Documents\\ChatGPT\\Article Télédétection\\markov_b_protections_completes_01\\OCS_GA_2020_CA_Markov_30m.tif"
+    }
+  ],
+  "results": [
+    {
+      "passed": false,
+      "same_grid": true,
+      "different_nodata_pixels": 0,
+      "different_valid_pixels": 1784,
+      "year": 2030,
+      "target_km2": 342.65,
+      "urban_pixels": 380722,
+      "urban_km2": 342.64979999999997,
+      "added_pixels": 26499,
+      "output": "C:\\Users\\traore5\\Documents\\ChatGPT\\Article Télédétection\\markov_b_protections_completes_01\\Simulation_Urbain_GA_2030_Markov_CA_B.tif",
+      "sha256": "c150540d6474245ed95a7b2b69202c1d494669ef1ea814f029a3b0563cc561b5",
+      "new_urban_in_protection": 0,
+      "lost_initial_urban_pixels": 0,
+      "corrected_constraints_passed": true
+    },
+    {
+      "passed": false,
+      "same_grid": true,
+      "different_nodata_pixels": 0,
+      "different_valid_pixels": 1490,
+      "year": 2040,
+      "target_km2": 398.12,
+      "urban_pixels": 442356,
+      "urban_km2": 398.12039999999996,
+      "added_pixels": 61634,
+      "output": "C:\\Users\\traore5\\Documents\\ChatGPT\\Article Télédétection\\markov_b_protections_completes_01\\Simulation_Urbain_GA_2040_Markov_CA_B.tif",
+      "sha256": "9da11cd78ef96ca93cb0328e735deda5bc390f2b010f47f9bf7a9a074796c791",
+      "new_urban_in_protection": 0,
+      "lost_initial_urban_pixels": 0,
+      "corrected_constraints_passed": true
+    },
+    {
+      "passed": false,
+      "same_grid": true,
+      "different_nodata_pixels": 0,
+      "different_valid_pixels": 1444,
+      "year": 2050,
+      "target_km2": 448.13,
+      "urban_pixels": 497922,
+      "urban_km2": 448.1298,
+      "added_pixels": 55566,
+      "output": "C:\\Users\\traore5\\Documents\\ChatGPT\\Article Télédétection\\markov_b_protections_completes_01\\Simulation_Urbain_GA_2050_Markov_CA_B.tif",
+      "sha256": "a926a087127c960e9e6d20e958b2d87e376cb753a71c43870eb6e5d1ec77870d",
+      "new_urban_in_protection": 0,
+      "lost_initial_urban_pixels": 0,
+      "corrected_constraints_passed": true
+    }
+  ],
+  "scope": "Projection et allocation reproduites; ne prouve pas une validation predictive independante",
+  "parameters": {
+    "distance_weight": 0.65,
+    "neighbourhood_weight": 0.35,
+    "distance_decay_m": 1500,
+    "window": 5,
+    "resolution_m": 30,
+    "update": "successif par horizon, pas annuel",
+    "losses_allocated": false,
+    "selection": "numpy.argpartition sans departage explicite des ex aequo"
+  },
+  "projection": {
+    "domain_pixels": 4262454,
+    "urban_2000_pixels": 160917,
+    "urban_2020_pixels": 319255,
+    "urban_2026_pixels": 354223,
+    "gains_pixels": 181338,
+    "losses_pixels": 23000,
+    "P20": [
+      [
+        0.955787793697826,
+        0.04421220630217404
+      ],
+      [
+        0.14293082769378002,
+        0.85706917230622
+      ]
+    ],
+    "lambda20": 0.8128569660040459,
+    "matrix6_counts": [
+      [
+        365587,
+        3286,
+        4092,
+        1645,
+        10463,
+        2693
+      ],
+      [
+        756,
+        11930,
+        18465,
+        39444,
+        72914,
+        158246
+      ],
+      [
+        2079,
+        310,
+        137917,
+        14139,
+        4258,
+        2214
+      ],
+      [
+        133,
+        1132,
+        71053,
+        55422,
+        7086,
+        16811
+      ],
+      [
+        8174,
+        60053,
+        26602,
+        76775,
+        1154852,
+        802972
+      ],
+      [
+        505,
+        28248,
+        61126,
+        113917,
+        438322,
+        488833
+      ]
+    ],
+    "unrounded_targets_km2": {
+      "2030": 342.6490270038362,
+      "2040": 398.1200276740476,
+      "2050": 448.13189453595095
+    },
+    "rounded_targets_km2": {
+      "2030": 342.65,
+      "2040": 398.12,
+      "2050": 448.13
+    },
+    "matches_targets_in_original_allocation_cell": true
+  },
+  "table_checks": [
+    {
+      "file": "Transitions_2000_2020_km2.csv",
+      "sha256": "0d397512dcc807873d91c4ff2362c32656b444d920585f56a0420b610f3690df",
+      "numeric_equal_at_6_decimals": true
+    },
+    {
+      "file": "Probabilites_Markov_2000_2020.csv",
+      "sha256": "bb846adc7d8de87ef88adafdd8363097d37ab1add46a2b78bf47a42ec8526467",
+      "numeric_equal_at_6_decimals": true
+    },
+    {
+      "file": "Projections_Markov_Binaire_2026_2050.csv",
+      "sha256": "5fb557a98ea5aec7d35ef40338faea3ec8e35979a126b381c65834146d74bf04",
+      "numeric_equal_at_2_decimals": true
+    }
+  ],
+  "candidate_pixels": 3272336,
+  "protected_domain_pixels": 38366
+}

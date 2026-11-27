@@ -4,7 +4,7 @@
 
 **Responsable scientifique :** Habal Kassoum Traoré.
 
-> **État au 27 novembre 2026 : V5 et V3 reproduites sur les références contrôlées.** Le second essai GEE V5, avec 51 produits explicitement fixés, retrouve le raster historique avec zéro différence de pixels, de grille et de NoData. Les simulations V1, V2, V3 et Markov B, la convergence 2050, les masques, le découpage OSM et quatre harmonisations ont également été reproduits sur les références contrôlées. Une contrainte de protection incomplète dans Markov B est documentée ci-dessous. La chaîne complète du manuscrit reste à vérifier. Les repères ci-dessous ne sont pas des cibles à imposer.
+> **État au 27 novembre 2026 : V5 et V3 reproduites sur les références contrôlées.** Le second essai GEE V5, avec 51 produits explicitement fixés, retrouve le raster historique avec zéro différence de pixels, de grille et de NoData. Les simulations V1, V2, V3 et Markov B, la convergence 2050, les masques, le découpage OSM et quatre harmonisations ont également été reproduits sur les références contrôlées. La contrainte incomplète du scénario historique Markov B est documentée et une variante corrigée distincte a été testée. La chaîne complète du manuscrit reste à vérifier. Les repères ci-dessous ne sont pas des cibles à imposer.
 
 ## Chaîne scientifique cible
 
@@ -63,7 +63,7 @@ Les principes FAIR visent la possibilité de retrouver, accéder, faire interop�
 ## À faire pour atteindre une reproduction de bout en bout
 
 - Completer les metadonnees des assets et identifier les revisions GEE productrices des rasters historiques.
-- Examiner la contrainte de protection partielle de Markov B avec une variante corrigée distincte ; poursuivre la validation indépendante et rétrospective.
+- Stabiliser le départage des scores égaux pour comparer les deux règles de protection ; poursuivre la validation indépendante et rétrospective.
 - Documenter AOI, masques, réseau routier et 23 unités territoriales.
 - Fixer les versions logicielles et les graines aléatoires.
 - Exécuter les scripts sur le jeu source et comparer toutes les sorties au manuscrit.
@@ -97,3 +97,23 @@ exacts. Les deux bases sont documentées. La validation prédictive, les
 analyses des 23 territoires et les autres résultats du manuscrit restent
 à contrôler ; les distances V2 et le masque de protection sont encore des
 dépendances historiques explicites de ces nouveaux essais.
+
+## Variante Markov B avec protections complètes
+
+Une variante distincte exclut désormais les deux polygones, sans modifier
+les références historiques. Les quantités projetées, paramètres, grilles et
+NoData restent identiques ; aucun pixel urbain initial n’est perdu et aucun
+nouveau pixel n’est alloué dans les protections aux trois horizons.
+En 2050, 722 pixels sont retirés de leurs implantations historiques et 722
+ajoutés ailleurs. Le désaccord avec V3 passe de 133,8381 à 133,6509 km².
+Les variations sont comptées sur les 23 unités et la partie hors découpage,
+avec conservation des totaux. Voir `reproducibility/2026-11-27/correction_markov/`.
+
+**Limite d’interprétation :** en 2030, les 1 784 pixels dont le statut change
+ont exactement le même score seuil dans les deux scénarios. Le retrait de
+candidats modifie le choix parmi les ex æquo de `numpy.argpartition`, puis
+les distances et voisinages des horizons suivants. Les réallocations ne
+mesurent donc pas uniquement l’effet direct d’une implantation interdite.
+Un départage stable sur une base commune reste à tester avant une analyse
+de sensibilité définitive ou une révision du manuscrit. La variante testée
+n’est pas adoptée comme remplacement des résultats historiques.
