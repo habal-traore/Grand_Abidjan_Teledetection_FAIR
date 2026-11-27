@@ -1,0 +1,62 @@
+{
+  "status": "passed",
+  "formula": "Con((masque_V5 == 1) & (OCS_V5 >= 4) & (OCS_V5 <= 6), 1, 0)",
+  "historical_processes": [
+    {
+      "attributes": {
+        "ToolSource": "c:\\users\\traore5\\appdata\\local\\programs\\arcgis\\pro\\Resources\\ArcToolbox\\toolboxes\\Image Analyst Tools.tbx\\RasterCalculator",
+        "Date": "20261106",
+        "Time": "135913"
+      },
+      "text": "RasterCalculator Con(    (Raster(\"Masque_commun_GA_V5_30m.tif\") == 1) &    (Raster(\"OCS_GA_2026_V5_alignee_30m.tif\") >= 4) &    (Raster(\"OCS_GA_2026_V5_alignee_30m.tif\") <= 6),    1,    0) D:\\03_These_Recherche_et_Projets\\Articles\\Grand_Abidjan\\Dossier_Article\\Raster_diachronie_GEE\\Rasters\\Espaces_potentiels_urbanisation_GA_2026_30m.tif"
+    }
+  ],
+  "inputs": [
+    {
+      "path": "D:\\03_These_Recherche_et_Projets\\Articles\\Grand_Abidjan\\Dossier_Article\\Raster_diachronie_GEE\\Rasters\\OCS_GA_2026_V5_alignee_30m.tif",
+      "sha256": "783ca4c9d78b7b4ea35b71d09fa30a1a8e68c99a691da266b00580fd89c52cc0"
+    },
+    {
+      "path": "D:\\03_These_Recherche_et_Projets\\Articles\\Grand_Abidjan\\Dossier_Article\\Raster_diachronie_GEE\\Rasters\\Masque_commun_GA_V5_30m.tif",
+      "sha256": "8da02a7ef2b81108f241c52518a196cf7b21a03bcffc28da2fdb870b3f5d31a7"
+    },
+    {
+      "path": "D:\\03_These_Recherche_et_Projets\\Articles\\Grand_Abidjan\\Dossier_Article\\Raster_diachronie_GEE\\Rasters\\Espaces_potentiels_urbanisation_GA_2026_30m.tif",
+      "sha256": "94a402d212c13bfe8c000ef800ae6a0e0ced634a2532972d4babe6d938d05e29"
+    },
+    {
+      "path": "D:\\03_These_Recherche_et_Projets\\Articles\\Grand_Abidjan\\Dossier_Article\\Raster_diachronie_GEE\\Rasters\\Espaces_potentiels_urbanisation_GA_2026_30m.tif.xml",
+      "sha256": "f50a8cceedafd6ad4333210c3d8654e355e93de0bdeaf7434ba9b49fd9718264"
+    }
+  ],
+  "scope": "Reconstruction sur grille observee; ne prouve pas les environnements historiques complets",
+  "reference_grid": {
+    "width": 3707,
+    "height": 1941,
+    "epsg": 32630,
+    "xmin": 336055.29714596097,
+    "ymin": 570987.5652370125,
+    "xmax": 447265.29714596097,
+    "ymax": 629217.5652370125,
+    "dx": 30.0,
+    "dy": 30.0
+  },
+  "output_grid": {
+    "width": 3707,
+    "height": 1941,
+    "epsg": 32630,
+    "xmin": 336055.29714596097,
+    "ymin": 570987.5652370125,
+    "xmax": 447265.29714596097,
+    "ymax": 629217.5652370125,
+    "dx": 30.0,
+    "dy": 30.0
+  },
+  "output": "C:\\Users\\traore5\\Documents\\ChatGPT\\Article Télédétection\\potentiel_verification_01\\Espaces_potentiels_urbanisation_GA_2026_30m.tif",
+  "output_sha256": "94a402d212c13bfe8c000ef800ae6a0e0ced634a2532972d4babe6d938d05e29",
+  "different_nodata_pixels": 0,
+  "different_valid_pixels": 0,
+  "common_valid_pixels": 4262454,
+  "reference_candidate_pixels": 3309667,
+  "reproduced_candidate_pixels": 3309667
+}

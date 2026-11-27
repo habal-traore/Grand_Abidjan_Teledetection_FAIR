@@ -20,6 +20,9 @@ def verify(root):
         return json.loads((root/path).read_text(encoding='utf-8'))
     if read('v3_execution_02/run_report.json')['status'] != 'passed':
         failures.append('V3 non validee')
+    potential = read('potentiel_verification_01/rapport.json')
+    if potential['status'] != 'passed' or potential['different_valid_pixels'] != 0 or potential['different_nodata_pixels'] != 0:
+        failures.append('Potentiel non reproduit')
     raw = read('comparaison_v5_export_01.json')
     if not raw['same_grid'] or raw['raster_identity_verified']:
         failures.append('Statut de comparaison V5 inattendu')

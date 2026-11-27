@@ -40,6 +40,11 @@
     "sha256": "603e41cd403bf26d4a1a48fc7eedac4f47ab2ee85cdb8fc9981cbb0b29e19d4a"
   },
   {
+    "path": "DEPENDANCES_POTENTIEL_V3.json",
+    "bytes": 1589,
+    "sha256": "9c2787952b2c1fa0f86a2f675ef25b00234e7a1f47863b48e30acf13db0fb6c2"
+  },
+  {
     "path": "GEE_2000_corps_original.js",
     "bytes": 22772,
     "sha256": "efc84df6063d0a2a6c636d90d78e73c610672a6b6c17af3e2d5948c0239800c5"
@@ -195,9 +200,14 @@
     "sha256": "482439fc3807420564543a32a222133b167bc9437c95f4cee60ed3dd439d82d9"
   },
   {
+    "path": "potentiel_verification_01/rapport.json",
+    "bytes": 2893,
+    "sha256": "fda03bbac58202b484f8c8f64d145cd2fc1878bdb5e0faf6cba0b3ed53fda6ac"
+  },
+  {
     "path": "README.txt",
-    "bytes": 5109,
-    "sha256": "32aef1280a3a8bbe4d8e61e5c5eb7a85c660a1e1bc8e4a9be38c5e9b63daa4f7"
+    "bytes": 5741,
+    "sha256": "911e9a323a6b6b60dd65decb215a81e76d03e1a751191e2eb952f59dc24fc536"
   },
   {
     "path": "RELECTURE_CONTROLES.json",
@@ -206,8 +216,8 @@
   },
   {
     "path": "STATUT_VALIDATION.json",
-    "bytes": 856,
-    "sha256": "f7f9189140ed5d9bac60a04789a9d5cdc8cf393d0fb78268b1b9afb122efc87e"
+    "bytes": 1002,
+    "sha256": "b3de0f0724fca5ec18e832dd4fe819c469fa8d3f553cc14e288d3ad984a09e38"
   },
   {
     "path": "v3_execution_02/run_report.json",
@@ -246,13 +256,18 @@
   },
   {
     "path": "verifier_archive.py",
-    "bytes": 2099,
-    "sha256": "8ead37f96fc4bd0325dd4cd1d483b3a0cdb3352e92bd07cbfca43d691159a670"
+    "bytes": 2388,
+    "sha256": "3a37e15d66952c21d5c3e5e68763ed56f24436c77da4a710a7332f727e6f94fc"
   },
   {
     "path": "verifier_harmonisation.py",
     "bytes": 6417,
     "sha256": "58b10bf66d28a01367d55c6850e56298596bfb5fd0ed3a925eb33c1e33bfcad8"
+  },
+  {
+    "path": "verifier_potentiel_v3.py",
+    "bytes": 4446,
+    "sha256": "cfb381bcfb4c5f547f8b7ca612576ef22bef79fff71e0c64420f0bafe11253b2"
   },
   {
     "path": "verifier_versions_2026.py",

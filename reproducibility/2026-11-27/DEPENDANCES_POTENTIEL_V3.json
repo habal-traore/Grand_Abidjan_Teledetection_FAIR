@@ -1,0 +1,47 @@
+{
+  "scope": "Formules observees dans les metadonnees; seule etape potentiel reexecutee dans cette verification",
+  "common_mask": {
+    "inputs": [
+      "OCS_GA_2000_30m_UTM.tif",
+      "OCS_GA_2020_30m_UTM.tif",
+      "OCS_GA_2026_30m_UTM.tif"
+    ],
+    "formula": "Con(toutes les trois classifications entre 1 et 6, 1, 0)",
+    "historical_date": "2026-11-04",
+    "reexecution_in_this_report": false
+  },
+  "v5_mask": {
+    "inputs": [
+      "Masque_commun_GA_2000_2020_2026_30m.tif",
+      "OCS_GA_2026_V5_alignee_30m.tif"
+    ],
+    "formula": "Con((masque_commun == 1) & (OCS_V5 >= 1) & (OCS_V5 <= 6), 1); false = NoData",
+    "historical_date": "2026-11-06",
+    "reexecution_in_this_report": false
+  },
+  "urban_binary": {
+    "inputs": [
+      "Masque_commun_GA_V5_30m.tif",
+      "OCS_GA_2026_V5_alignee_30m.tif"
+    ],
+    "formula": "Con(masque_V5 == 1, Con(OCS_V5 == 3,1,0)); false = NoData",
+    "historical_date": "2026-11-06",
+    "reexecution_in_this_report": false
+  },
+  "potential": {
+    "inputs": [
+      "Masque_commun_GA_V5_30m.tif",
+      "OCS_GA_2026_V5_alignee_30m.tif"
+    ],
+    "formula": "Con((masque_V5 == 1) & (OCS_V5 >= 4) & (OCS_V5 <= 6), 1, 0)",
+    "historical_date": "2026-11-06",
+    "pixel_reproduction": "passed",
+    "report": "potentiel_verification_01/rapport.json",
+    "matches_v3_input_sha256": true
+  },
+  "limitations": [
+    "Masques amont non encore recalcules dans cette verification",
+    "Identite historique GEE V5 non demontree",
+    "Droits et acces aux donnees non resolves"
+  ]
+}

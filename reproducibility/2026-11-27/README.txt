@@ -49,7 +49,7 @@ DONNEES NON INCLUSES
 Rasters, GDB, APRX et caches sont exclus de ce dossier. Les fichiers requis
 et empreintes figurent dans config.example.json et les rapports. L acces
 aux TIFF historiques, au potentiel d urbanisation et aux couches OSM locales
-reste necessaire. La preparation initiale du potentiel n est pas regeneree.
+reste necessaire. Le potentiel est regenere depuis la V5 alignee et le masque V5 existants; voir potentiel_verification_01/rapport.json. Les masques amont ne sont pas encore recalcules.
 Les signatures geometriques canoniques des vecteurs restent a completer.
 Les geometres d apprentissage sont presents dans les sources GEE archivees;
 leurs droits de redistribution restent a confirmer avant publication.
@@ -82,3 +82,11 @@ VERIFIER LE DOSSIER SANS DONNEES PRIVEES
 python verifier_archive.py
 Ce controle verifie les empreintes et la coherence des rapports archives.
 Il ne reexecute ni GEE ni les traitements SIG.
+
+REPRODUIRE LE POTENTIEL V3
+python verifier_potentiel_v3.py --root CHEMIN_Raster_diachronie_GEE --output CHEMIN_NOUVEAU_DOSSIER
+Formule retrouvee dans les metadonnees: classes 4..6 dans le masque V5.
+Resultat verifie: zero difference de pixels et de NoData; 3309667 pixels autorises.
+Ces pixels ne sont pas tous des candidats finaux V3: les protections et les
+autres conditions de V3 sont appliquees ensuite. Le potentiel n est pas une
+carte d aptitude calibree; c est un masque binaire d autorisation par classe.

@@ -16,5 +16,8 @@
   "code_license": "not_selected",
   "private_asset_access": "not_provided",
   "vector_canonical_hashes": "not_complete",
-  "full_workflow_reproduction": "not_established"
+  "full_workflow_reproduction": "not_established",
+  "potential_from_existing_ocs_and_mask": "passed",
+  "upstream_masks_reexecution": "not_tested",
+  "potential_input_matches_v3_sha256": true
 }
