@@ -1,0 +1,123 @@
+{
+  "indexing": "0-based indices in cells array, including markdown",
+  "comparison": "exact cell source text; notebook metadata and outputs not required to match",
+  "cells": [
+    {
+      "structured_notebook": "02_simulation_v1.ipynb",
+      "notebook_sha256": "a5494900d54e2f4336a649fcb5fa0289ad59c62f162042d3cb63bd1d8816a671",
+      "cell_index": 1,
+      "code_utf8_sha256": "b9a94fe1cbb79a86f8bcce21771b4d51af56e45feb288322fa3b54293e220ed0",
+      "original_code_exact_matches": [
+        {
+          "notebook": "Nouveau notebook (1).ipynb",
+          "notebook_sha256": "dbf6ad48e071449c7de48cf4d58bfdbb2c664ae485baacb3d946ede928f23e6c",
+          "cell_index": 0
+        }
+      ]
+    },
+    {
+      "structured_notebook": "04_modeles_v2_v3_calibration.ipynb",
+      "notebook_sha256": "5be8d3b6fa20c543c25dbabffd5f41871400f4575ae0eca159de744e2767ced0",
+      "cell_index": 1,
+      "code_utf8_sha256": "53e255fd8dbb7e3fa381bf3378c40819e4f918f7cbae73dacd4a9ae6e53fda4d",
+      "original_code_exact_matches": [
+        {
+          "notebook": "Nouveau notebook (3).ipynb",
+          "notebook_sha256": "45cf1d2b6229d4538f7af8dcd74a8b03c970e55de895acc48414d39870f257eb",
+          "cell_index": 0
+        }
+      ]
+    },
+    {
+      "structured_notebook": "04_modeles_v2_v3_calibration.ipynb",
+      "notebook_sha256": "5be8d3b6fa20c543c25dbabffd5f41871400f4575ae0eca159de744e2767ced0",
+      "cell_index": 6,
+      "code_utf8_sha256": "7714eeea4bc46bb9ab9cba3ca03ed7b0c9269ff8f77e601e3d8d098a73108b35",
+      "original_code_exact_matches": [
+        {
+          "notebook": "Nouveau notebook (3).ipynb",
+          "notebook_sha256": "45cf1d2b6229d4538f7af8dcd74a8b03c970e55de895acc48414d39870f257eb",
+          "cell_index": 5
+        }
+      ]
+    },
+    {
+      "structured_notebook": "07_validation_markov_analyses.ipynb",
+      "notebook_sha256": "e1ca659f93725a4110a97d0339fa5f9eb2579d3ce09e11612c00bb653df26cde",
+      "cell_index": 12,
+      "code_utf8_sha256": "ddcee2c5690107c6f4b3a1ddb44da396fbbd74538dd3e6c86d9c7fa14ca51361",
+      "original_code_exact_matches": [
+        {
+          "notebook": "Nouveau notebook (6).ipynb",
+          "notebook_sha256": "0e5cbab5628052545cbdc1bc423469643becc7f0b0874a60567225c25093708e",
+          "cell_index": 11
+        }
+      ]
+    },
+    {
+      "structured_notebook": "07_validation_markov_analyses.ipynb",
+      "notebook_sha256": "e1ca659f93725a4110a97d0339fa5f9eb2579d3ce09e11612c00bb653df26cde",
+      "cell_index": 13,
+      "code_utf8_sha256": "d45892b48c4a26b1e70230835d8dc83e99fe7d362f932503676d20b1f6360f3e",
+      "original_code_exact_matches": [
+        {
+          "notebook": "Nouveau notebook (6).ipynb",
+          "notebook_sha256": "0e5cbab5628052545cbdc1bc423469643becc7f0b0874a60567225c25093708e",
+          "cell_index": 12
+        }
+      ]
+    },
+    {
+      "structured_notebook": "07_validation_markov_analyses.ipynb",
+      "notebook_sha256": "e1ca659f93725a4110a97d0339fa5f9eb2579d3ce09e11612c00bb653df26cde",
+      "cell_index": 14,
+      "code_utf8_sha256": "53c0f88bbcd6c1924bd03b667af249867c1fd4cf629f4d7052fe1d019c3bade3",
+      "original_code_exact_matches": [
+        {
+          "notebook": "Nouveau notebook (6).ipynb",
+          "notebook_sha256": "0e5cbab5628052545cbdc1bc423469643becc7f0b0874a60567225c25093708e",
+          "cell_index": 13
+        }
+      ]
+    },
+    {
+      "structured_notebook": "08_comparaisons_scenarios.ipynb",
+      "notebook_sha256": "c035b7430bd622d148ec6a1f5ed356fddb1ddb85ea329a7537b1d4cf73e59d04",
+      "cell_index": 3,
+      "code_utf8_sha256": "52d089e10293ec0cb579dd1d5395de435d2a07b9e1b933d0d91b3e5446cb8380",
+      "original_code_exact_matches": [
+        {
+          "notebook": "Nouveau notebook (7).ipynb",
+          "notebook_sha256": "6e915e506f72c481a4684ceffbe129902d36f98fa0b40b97c193dca9f0673d65",
+          "cell_index": 2
+        }
+      ]
+    },
+    {
+      "structured_notebook": "08_comparaisons_scenarios.ipynb",
+      "notebook_sha256": "c035b7430bd622d148ec6a1f5ed356fddb1ddb85ea329a7537b1d4cf73e59d04",
+      "cell_index": 5,
+      "code_utf8_sha256": "d5c7081947863771a3ab71a6dec9d2a60a7d69537717cf00d4bf825eb0ea5f46",
+      "original_code_exact_matches": [
+        {
+          "notebook": "Nouveau notebook (7).ipynb",
+          "notebook_sha256": "6e915e506f72c481a4684ceffbe129902d36f98fa0b40b97c193dca9f0673d65",
+          "cell_index": 4
+        }
+      ]
+    },
+    {
+      "structured_notebook": "08_comparaisons_scenarios.ipynb",
+      "notebook_sha256": "c035b7430bd622d148ec6a1f5ed356fddb1ddb85ea329a7537b1d4cf73e59d04",
+      "cell_index": 7,
+      "code_utf8_sha256": "05e79ed886d961f2a69274338b0d7e7d98144cf243ec3b6f0834d6df56e23d5a",
+      "original_code_exact_matches": [
+        {
+          "notebook": "Nouveau notebook (7).ipynb",
+          "notebook_sha256": "6e915e506f72c481a4684ceffbe129902d36f98fa0b40b97c193dca9f0673d65",
+          "cell_index": 6
+        }
+      ]
+    }
+  ]
+}

@@ -4,7 +4,7 @@
 
 **Responsable scientifique :** Habal Kassoum Traoré.
 
-> **État au 27 novembre 2026 : V5 et V3 reproduites sur les références contrôlées.** Le second essai GEE V5, avec 51 produits explicitement fixés, retrouve le raster historique avec zéro différence de pixels, de grille et de NoData. La simulation exploratoire V3, les masques, le découpage OSM et quatre harmonisations ont également été reproduits. La chaîne complète du manuscrit reste à vérifier. Les repères ci-dessous ne sont pas des cibles à imposer.
+> **État au 27 novembre 2026 : V5 et V3 reproduites sur les références contrôlées.** Le second essai GEE V5, avec 51 produits explicitement fixés, retrouve le raster historique avec zéro différence de pixels, de grille et de NoData. Les simulations V1, V2, V3 et Markov B, la convergence 2050, les masques, le découpage OSM et quatre harmonisations ont également été reproduits sur les références contrôlées. Une contrainte de protection incomplète dans Markov B est documentée ci-dessous. La chaîne complète du manuscrit reste à vérifier. Les repères ci-dessous ne sont pas des cibles à imposer.
 
 ## Chaîne scientifique cible
 
@@ -63,7 +63,7 @@ Les principes FAIR visent la possibilité de retrouver, accéder, faire interop�
 ## À faire pour atteindre une reproduction de bout en bout
 
 - Completer les metadonnees des assets et identifier les revisions GEE productrices des rasters historiques.
-- Retrouver les parametres de V1, V2 et Markov_CA_B ; conserver les parametres V3 deja verifies.
+- Examiner la contrainte de protection partielle de Markov B avec une variante corrigée distincte ; poursuivre la validation indépendante et rétrospective.
 - Documenter AOI, masques, réseau routier et 23 unités territoriales.
 - Fixer les versions logicielles et les graines aléatoires.
 - Exécuter les scripts sur le jeu source et comparer toutes les sorties au manuscrit.
@@ -73,3 +73,27 @@ Les principes FAIR visent la possibilité de retrouver, accéder, faire interop�
 ## Limites territoriales et provenance
 
 Le découpage OSM vérifié utilise `Grand_Abidjan.gpkg`. Cette géométrie diffère du shapefile local `Limite_Grand_Abidjan.shp` : différence symétrique géodésique d’environ 0,404 km² après projection commune. Aucun remplacement n’a été effectué. La lecture du 27 novembre confirme que l’asset GEE correspond exactement au shapefile local ; il diffère donc aussi de la limite du découpage OSM. Cette observation ne prouve pas l’état historique de l’asset. Auteur institutionnel et licence de la limite restent à documenter.
+
+## Variantes prospectives vérifiées et contrainte à examiner
+
+Les six sorties V1/V2, les trois sorties Markov B, deux alignements de
+calibration et la convergence V3–Markov 2050 retrouvent les références sans
+différence de grille, NoData ou pixels. Les cibles Markov découlent bien des
+transitions recalculées 2000–2020. La convergence 2050 retrouve un désaccord
+de 133,8381 km². Les cellules sources correspondent exactement aux notebooks
+originaux ; voir `reproducibility/2026-11-27/variantes/`.
+
+**Anomalie conservée dans la reproduction :** Markov B exclut uniquement la
+valeur 1 d’un masque portant les identifiants 1 et 2. Le second polygone
+protégé reçoit 46 nouveaux pixels en 2040 et 146 en 2050 (0,1314 km² en
+2050). V3 exclut les deux polygones ; V1/V2 n’appliquent pas cette contrainte.
+Une reproduction exacte ne suffit donc pas à confirmer toutes les contraintes
+annoncées. Les références n’ont pas été corrigées ni remplacées.
+
+Trois CSV prospectifs concordent numériquement. Les surfaces de G11 concordent
+aussi ; ses pourcentages sont calculés à partir des surfaces arrondies et
+diffèrent de 0,0005 point pour deux catégories si l’on utilise les pixels
+exacts. Les deux bases sont documentées. La validation prédictive, les
+analyses des 23 territoires et les autres résultats du manuscrit restent
+à contrôler ; les distances V2 et le masque de protection sont encore des
+dépendances historiques explicites de ces nouveaux essais.

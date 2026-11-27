@@ -321,8 +321,8 @@
   },
   {
     "path": "README.txt",
-    "sha256": "b3e872bae8d0855a6f881ff0ca8f65776ec8725946bc3683f877e3f5d749e653",
-    "bytes": 12161
+    "sha256": "73ad0f2760424a02fcb0075d9c4ff9b40530ef1603720efd78de1d6341bf9831",
+    "bytes": 12377
   },
   {
     "path": "reconstruire_masques_v3.py",
@@ -395,14 +395,84 @@
     "bytes": 3385
   },
   {
+    "path": "variantes/auditer_contraintes_scenarios.py",
+    "sha256": "3b716bd949e77268b4bdc654898ba6bf74b7650aa948be1f208049f8868ad235",
+    "bytes": 3060
+  },
+  {
+    "path": "variantes/auditer_sources_variantes.py",
+    "sha256": "ef4d50d9eb6bbd6c24e43fa7d8a4bd8c99a2cb308d7c7e2faed74260ac571325",
+    "bytes": 2067
+  },
+  {
+    "path": "variantes/BILAN_variantes_2026-11-27.txt",
+    "sha256": "a84e1666c144871371f16b12be65a37e1677084beec0423dcb8529f4221260ec",
+    "bytes": 3198
+  },
+  {
+    "path": "variantes/contraintes_scenarios_audit_01.json",
+    "sha256": "921ed044668c7a52b0d8da2c7794ca2cc894cbf15af63b87338c96264bff9d9e",
+    "bytes": 2910
+  },
+  {
+    "path": "variantes/convergence_rapport.json",
+    "sha256": "e995c9b56129ee78bc3470e96482cb01a92ea807fd3dd3f8d9370395202e8183",
+    "bytes": 3569
+  },
+  {
+    "path": "variantes/markov_b_rapport.json",
+    "sha256": "8d0759e5653f22119833adef7335d9c62d6281df5571dba0a876f6b7f1fa1ea9",
+    "bytes": 6589
+  },
+  {
+    "path": "variantes/README.txt",
+    "sha256": "ffed9955919d635f764f78edd503ee53318ad9dd6732d0da1b30e73e45b376bc",
+    "bytes": 2116
+  },
+  {
+    "path": "variantes/reproduire_markov_b.py",
+    "sha256": "538a438bb12c72aa5bae711f2040c23874fd05bce49dc0469188cc88cd086bc2",
+    "bytes": 9684
+  },
+  {
+    "path": "variantes/reproduire_v1_v2.py",
+    "sha256": "29fd4096fab8dedced1a8942c5127e988b77c04ef30b43bbc96e52a7930e6cd2",
+    "bytes": 5778
+  },
+  {
+    "path": "variantes/tableaux_prospectifs_verification_02.json",
+    "sha256": "452a10709b04328498dfd3b56023be5c8ef65676ed2801aab1a2d89439faf8c8",
+    "bytes": 2105
+  },
+  {
+    "path": "variantes/v1_v2_rapport.json",
+    "sha256": "5d379d237e4a470ca1d0f85f69f99bbe687fc5b1e1ca36dbf55a9b137e2a88a6",
+    "bytes": 6897
+  },
+  {
+    "path": "variantes/variantes_sources_provenance_01.json",
+    "sha256": "c43f886a696fc635f76a2d8627e37bfd5fdbc469967fc16af0e1ea2ad187d0cb",
+    "bytes": 5082
+  },
+  {
+    "path": "variantes/verifier_convergence_scenarios.py",
+    "sha256": "20435248b484a4860929fc46dc16134cfbce8ef32c8e18e5b570b16aa3bf6cbf",
+    "bytes": 5048
+  },
+  {
+    "path": "variantes/verifier_tableaux_prospectifs.py",
+    "sha256": "58fc04c1f3587c75f403ae768ebe1423719d5d11562d6d2bd8e100e525054bde",
+    "bytes": 4124
+  },
+  {
     "path": "vecteurs_v3_audit_01.json",
     "sha256": "18119d35321d451d51867268631b79386ec42221ed4a0d46ba528ad76e8bf2c1",
     "bytes": 22792
   },
   {
     "path": "verifier_archive.py",
-    "sha256": "0e4d8d1ddc665b9267a590328a3346a2f8daf1c0c9fd7870c9f22a7b905fd98e",
-    "bytes": 5843
+    "sha256": "c74856374ddedfb1e9eb5ad976148feb46c2afeacb3c2d8f53ca4cb1d5fd88bc",
+    "bytes": 8089
   },
   {
     "path": "verifier_harmonisation.py",

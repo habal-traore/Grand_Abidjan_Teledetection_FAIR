@@ -18,6 +18,33 @@ def verify(root):
             failures.append('Empreinte differente: '+item['path'])
     def read(path):
         return json.loads((root/path).read_text(encoding='utf-8'))
+    variants = read('variantes/v1_v2_rapport.json')
+    markov = read('variantes/markov_b_rapport.json')
+    convergence = read('variantes/convergence_rapport.json')
+    if variants['status'] != 'passed' or len(variants['results']) != 6 or any(
+            not x['passed'] or x['different_valid_pixels'] or x['different_nodata_pixels'] for x in variants['results']):
+        failures.append('V1/V2 non reproduites')
+    if markov['status'] != 'passed' or len(markov['results']) != 3 or len(markov['alignments']) != 2 or any(
+            not x['passed'] or x['different_valid_pixels'] or x['different_nodata_pixels'] for x in markov['results']+markov['alignments']):
+        failures.append('Markov B ou alignements non reproduits')
+    if not markov['projection']['matches_targets_in_original_allocation_cell']:
+        failures.append('Cibles Markov non reliees a la projection')
+    if convergence['status'] != 'passed' or not convergence['convergence_raster']['passed'] or not convergence['csv_comparison']['passed']:
+        failures.append('Convergence non reproduite')
+    provenance = read('variantes/variantes_sources_provenance_01.json')
+    if len(provenance['cells']) != 9 or any(not x['original_code_exact_matches'] for x in provenance['cells']):
+        failures.append('Cellules des variantes non reliees aux originaux')
+    constraints = read('variantes/contraintes_scenarios_audit_01.json')
+    if not constraints['protection_union_matches_regenerated_v3'] or constraints['historical_mask_codes'] != [1,2]:
+        failures.append('Provenance du masque de protection incoherente')
+    for x in constraints['results']:
+        if x['new_urban_in_any_protected_polygon_pixels'] != sum(x['new_urban_by_protection_code'].values()):
+            failures.append('Comptage des protections incoherent')
+    tables = read('variantes/tableaux_prospectifs_verification_02.json')
+    if tables['status'] != 'passed_with_rounding_difference' or any(
+            not x['passed'] and not (x.get('percentages_match_displayed_rounded_surfaces',False)
+                and all(d['field']=='Part_union_pct' for d in x['differences'])) for x in tables['checks']):
+        failures.append('Tableaux prospectifs incoherents')
     if read('v3_execution_02/run_report.json')['status'] != 'passed':
         failures.append('V3 non validee')
     osm_source = read('OSM_source_provenance_confirmee.json')

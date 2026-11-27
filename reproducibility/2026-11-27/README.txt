@@ -175,3 +175,7 @@ validee sur seulement 14 pixels. Identite de calcul et qualite thematique
 sont deux questions distinctes.
 Voir comparaison_v5_export_02.json, comparaison_v5_article_02/rapport.json
 et V5_essai_02_et_limites_bilan.txt.
+
+VARIANTES PROSPECTIVES: voir variantes/README.txt et le bilan.
+V1/V2, Markov B et convergence reproduits; anomalie de contrainte Markov
+B documentee (identifiant 2 non exclu). Aucun remplacement des references.
