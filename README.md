@@ -35,7 +35,7 @@ Ces valeurs sont des **repères de contrôle**, pas des valeurs à imposer aux t
 
 Le dossier `reproducibility/2026-11-27/` rassemble les sources archivées, les scripts de contrôle, les scènes GEE imposées et les rapports. Consulter son `README.txt` avant exécution. Les rasters et géodatabases ne sont pas inclus. ArcGIS Pro 3.7.3 avec Spatial Analyst est requis pour les traitements ArcPy ; l'environnement Python 3.11 général ci-dessous ne le remplace pas.
 
-Le potentiel d’urbanisation utilisé par V3 a aussi été reproduit à l’identique à partir de la classification V5 alignée et du masque existants : classes 4 à 6 autorisées, 3 309 667 pixels, zéro différence. Les masques amont ne sont pas encore recalculés.
+Le potentiel d’urbanisation utilisé par V3 a aussi été reproduit à l’identique à partir de la classification V5 alignée et du masque existants : classes 4 à 6 autorisées, 3 309 667 pixels, zéro différence. Le masque commun, le masque V5, le binaire urbain et le potentiel ont ensuite été reconstruits en chaîne à partir des classifications alignées historiques : les quatre sorties retrouvent les grilles, NoData et pixels de leurs références.
 
 Sur le masque de l'article, l'essai V5 donne 327,3408 km² urbains contre 318,8007 km² dans la référence. La différence n'est pas attribuée à une cause établie. Deux produits actuels ont une date de traitement postérieure au raster historique ; la composition des collections à l'époque reste à retrouver. V3 est un scénario multicritère à croissance imposée de 2 %/an, sans calibration CA-Markov.
 

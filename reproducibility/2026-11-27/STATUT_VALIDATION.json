@@ -18,6 +18,9 @@
   "vector_canonical_hashes": "not_complete",
   "full_workflow_reproduction": "not_established",
   "potential_from_existing_ocs_and_mask": "passed",
-  "upstream_masks_reexecution": "not_tested",
-  "potential_input_matches_v3_sha256": true
+  "upstream_masks_reexecution": "passed",
+  "potential_input_matches_v3_sha256": true,
+  "urban_binary_reexecution": "passed",
+  "potential_from_reconstructed_masks": "passed",
+  "masks_report": "masques_verification_01/rapport.json"
 }

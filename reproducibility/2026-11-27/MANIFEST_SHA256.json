@@ -41,8 +41,8 @@
   },
   {
     "path": "DEPENDANCES_POTENTIEL_V3.json",
-    "bytes": 1589,
-    "sha256": "9c2787952b2c1fa0f86a2f675ef25b00234e7a1f47863b48e30acf13db0fb6c2"
+    "bytes": 1972,
+    "sha256": "6131b15bc31cbbc6e23390ddf7341fa53a1d7234b6a056579aa6119338da4782"
   },
   {
     "path": "GEE_2000_corps_original.js",
@@ -195,6 +195,11 @@
     "sha256": "26bb209512d5b536ae8b25071b6abc785c0f15ce196a3ad6885653a47cf593cf"
   },
   {
+    "path": "masques_verification_01/rapport.json",
+    "bytes": 11411,
+    "sha256": "a45f58b6cf080fbf51326c7c1ba835ce34619b30319ea6f23171c0c0f4a16b6b"
+  },
+  {
     "path": "mesurer_polygones_v5.py",
     "bytes": 1826,
     "sha256": "482439fc3807420564543a32a222133b167bc9437c95f4cee60ed3dd439d82d9"
@@ -206,8 +211,13 @@
   },
   {
     "path": "README.txt",
-    "bytes": 5741,
-    "sha256": "911e9a323a6b6b60dd65decb215a81e76d03e1a751191e2eb952f59dc24fc536"
+    "bytes": 6416,
+    "sha256": "9a5c95f4e7a707a956b2a7a99bf0fb1de5708e9c2a348654c4ac4110bd21ef39"
+  },
+  {
+    "path": "reconstruire_masques_v3.py",
+    "bytes": 5963,
+    "sha256": "c259461a1105f04e75953a1e55d8a01f6b2740cf6b2ee0945ac8983d389ce48d"
   },
   {
     "path": "RELECTURE_CONTROLES.json",
@@ -216,8 +226,8 @@
   },
   {
     "path": "STATUT_VALIDATION.json",
-    "bytes": 1002,
-    "sha256": "b3de0f0724fca5ec18e832dd4fe819c469fa8d3f553cc14e288d3ad984a09e38"
+    "bytes": 1149,
+    "sha256": "9e54212a385390f0b618ddbc9058623c2f646040edee6f85ab3e0f9280d6c0db"
   },
   {
     "path": "v3_execution_02/run_report.json",
@@ -256,8 +266,8 @@
   },
   {
     "path": "verifier_archive.py",
-    "bytes": 2388,
-    "sha256": "3a37e15d66952c21d5c3e5e68763ed56f24436c77da4a710a7332f727e6f94fc"
+    "bytes": 2710,
+    "sha256": "3fed96f61849a5df168d9b370313fb7c1e66b9c68494e50e18f9994c048e48ad"
   },
   {
     "path": "verifier_harmonisation.py",

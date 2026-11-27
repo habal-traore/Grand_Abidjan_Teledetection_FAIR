@@ -49,7 +49,7 @@ DONNEES NON INCLUSES
 Rasters, GDB, APRX et caches sont exclus de ce dossier. Les fichiers requis
 et empreintes figurent dans config.example.json et les rapports. L acces
 aux TIFF historiques, au potentiel d urbanisation et aux couches OSM locales
-reste necessaire. Le potentiel est regenere depuis la V5 alignee et le masque V5 existants; voir potentiel_verification_01/rapport.json. Les masques amont ne sont pas encore recalcules.
+reste necessaire. Le potentiel est regenere depuis la V5 alignee et le masque V5 existants; voir potentiel_verification_01/rapport.json. Les masques amont sont maintenant reconstruits et verifies: voir masques_verification_01/rapport.json.
 Les signatures geometriques canoniques des vecteurs restent a completer.
 Les geometres d apprentissage sont presents dans les sources GEE archivees;
 leurs droits de redistribution restent a confirmer avant publication.
@@ -90,3 +90,12 @@ Resultat verifie: zero difference de pixels et de NoData; 3309667 pixels autoris
 Ces pixels ne sont pas tous des candidats finaux V3: les protections et les
 autres conditions de V3 sont appliquees ensuite. Le potentiel n est pas une
 carte d aptitude calibree; c est un masque binaire d autorisation par classe.
+
+RECONSTRUIRE LES MASQUES ET ENTREES RASTER V3 EN CHAINE
+python reconstruire_masques_v3.py --root CHEMIN_Raster_diachronie_GEE --output CHEMIN_NOUVEAU_DOSSIER
+Le masque commun utilise les classifications alignees 2000, 2020 et 2026
+historique. Le masque V5 est calcule depuis ce masque reconstruit, puis le
+binaire urbain et le potentiel sont calcules depuis le masque V5 reconstruit.
+Les references sont uniquement lues pour les grilles et les comparaisons.
+Quatre sorties verifiees: memes grilles et NoData, zero difference de pixels.
+Cela ne constitue pas une regeneration des classifications depuis Landsat.

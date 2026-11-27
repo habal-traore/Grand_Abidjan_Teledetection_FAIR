@@ -20,6 +20,10 @@ def verify(root):
         return json.loads((root/path).read_text(encoding='utf-8'))
     if read('v3_execution_02/run_report.json')['status'] != 'passed':
         failures.append('V3 non validee')
+    masks = read('masques_verification_01/rapport.json')
+    if masks['status'] != 'passed' or len(masks['steps']) != 4 or any(
+            not step['passed'] or step['different_valid_pixels'] or step['different_nodata_pixels'] for step in masks['steps']):
+        failures.append('Chaine des masques non reproduite')
     potential = read('potentiel_verification_01/rapport.json')
     if potential['status'] != 'passed' or potential['different_valid_pixels'] != 0 or potential['different_nodata_pixels'] != 0:
         failures.append('Potentiel non reproduit')
