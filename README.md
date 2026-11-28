@@ -36,7 +36,7 @@ Ces commandes contrôlent l’intégrité et les restrictions de la copie couran
 2. **Harmonisation géographique** : grille commune en **EPSG:32630**, résolution **30 m**, nomenclature à six classes et extraction de la classe urbaine.
 3. **Analyse des changements** : surfaces, gains, pertes apparentes, transitions, fragments et statistiques par territoire.
 4. **Validation indépendante** : interprétation Sentinel-2, matrice de confusion, estimation des surfaces ajustées et incertitudes.
-5. **Simulations** : scénarios tendanciels V1–V3 et scénario Markov_CA_B pour 2030, 2040 et 2050.
+5. **Simulations** : scénarios tendanciels V1-V3 et scénario Markov_CA_B pour 2030, 2040 et 2050.
 6. **Restitution** : tableaux, cartes, graphiques et comparaison spatiale des scénarios.
 
 Les étapes, hypothèses et outils ne doivent être qualifiés de **validés** que si leurs sources exactes, paramètres et sorties ont été contrôlés.
@@ -49,11 +49,11 @@ Les étapes, hypothèses et outils ne doivent être qualifiés de **validés** q
 | Surface urbaine cartographiée en 2000 | 144,83 km² |
 | Surface urbaine cartographiée en 2020 | 287,33 km² |
 | Surface urbaine cartographiée en 2026 | 318,80 km² |
-| Gains apparents 2020–2026 | 115,66 km² |
-| Pertes apparentes 2020–2026 | 84,19 km² |
-| Solde net cartographique 2020–2026 | +31,47 km² |
+| Gains apparents 2020-2026 | 115,66 km² |
+| Pertes apparentes 2020-2026 | 84,19 km² |
+| Solde net cartographique 2020-2026 | +31,47 km² |
 
-Ces valeurs sont des **repères de contrôle**, pas des valeurs à imposer aux traitements. Les erreurs de classification limitent l'interprétation de la variation 2020–2026.
+Ces valeurs sont des **repères de contrôle**, pas des valeurs à imposer aux traitements. Les erreurs de classification limitent l'interprétation de la variation 2020-2026.
 
 ## Vérifications du 27 novembre 2026
 
@@ -101,9 +101,9 @@ Le découpage OSM vérifié utilise `Grand_Abidjan.gpkg`. Cette géométrie diff
 ## Variantes prospectives vérifiées et contrainte à vérifier
 
 Les six sorties V1/V2, les trois sorties Markov B, deux alignements de
-calibration et la convergence V3–Markov 2050 retrouvent les références sans
+calibration et la convergence V3-Markov 2050 retrouvent les références sans
 différence de grille, NoData ou pixels. Les cibles Markov découlent bien des
-transitions recalculées 2000–2020. La convergence 2050 retrouve un désaccord
+transitions recalculées 2000-2020. La convergence 2050 retrouve un désaccord
 de 133,8381 km². Les cellules sources correspondent exactement aux notebooks
 originaux ; voir `reproducibility/2026-11-27/variantes/`.
 
@@ -156,3 +156,4 @@ de convergence et des 23 unités plus hors découpage sont contrôlés. Voir
 `reproducibility/2026-11-27/stabilisation/` et le bilan final de livraison.
 Ces deux graines mesurent une sensibilité des localisations ; elles ne
 définissent pas un intervalle de confiance ou une validation prédictive.
+

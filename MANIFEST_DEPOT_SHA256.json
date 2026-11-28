@@ -131,8 +131,8 @@
   },
   {
     "path": "README.md",
-    "sha256": "478a41c5e180b4851252ec64390af08eaa6148fb9de2683fb9193c2f945e3d23",
-    "bytes": 12925
+    "sha256": "d1e8adba1575af129c5f655557027aa4cabc526e9be36732ab173608f7925d30",
+    "bytes": 12912
   },
   {
     "path": "reproducibility/2026-11-27/assembler_v5_candidat.py",
