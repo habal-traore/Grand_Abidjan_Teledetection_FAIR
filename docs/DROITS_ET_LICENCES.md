@@ -16,6 +16,6 @@ Les identifiants d’assets identifient les dépendances ; ils ne garantissent a
 
 Les chemins des rapports sont pseudonymisés : `${SOURCE}` = racine `Raster_diachronie_GEE`, `${WORKSPACE}` = espace de travail des vérifications, `${DOWNLOADS}` = dossier de téléchargement, `${ARTICLE_SOURCE}` = dossier source de l’article. Ce sont des repères documentaires, pas des variables automatiquement interprétées par les logiciels.
 
-La version courante n’efface pas les coordonnées ou chemins déjà présents dans les anciens commits. La résolution de cette restriction historique reste nécessaire avant de déclarer le dépôt entièrement assaini ; voir le bilan de publication.
+Les historiques des branches ont été expurgés le 28 novembre 2026 sur autorisation explicite de l’auteur. Les anciennes références de pull requests et vues en cache peuvent encore exposer les copies antérieures ; leur suppression complète nécessite une intervention GitHub. Voir le bilan de publication et `docs/HISTORIQUE_ET_CLONES.md`.
 
 `${ARCGIS_PRO}` désigne le dossier d’installation ArcGIS Pro dans les traces historiques.

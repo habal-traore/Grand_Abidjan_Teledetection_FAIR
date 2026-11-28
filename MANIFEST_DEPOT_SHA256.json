@@ -51,8 +51,8 @@
   },
   {
     "path": "docs/DROITS_ET_LICENCES.md",
-    "sha256": "48cc71b2867389e130cf1b7ee783e809d6003d0b0de17add998453184096966e",
-    "bytes": 2224
+    "sha256": "db6a440172b75b4cb1a9f0e9239f7f2670e74a1620deaabc54734a3848df7a2f",
+    "bytes": 2318
   },
   {
     "path": "docs/ETAT_DE_REPRODUCTION.md",
@@ -70,9 +70,14 @@
     "bytes": 1215
   },
   {
+    "path": "docs/HISTORIQUE_ET_CLONES.md",
+    "sha256": "aa7ccd475daa5d5b11d73663a5162b44b6f5abe2e501a56ded2b75728849d2cd",
+    "bytes": 2292
+  },
+  {
     "path": "docs/PUBLICATION_2026-11-28.md",
-    "sha256": "0a535db7012a121b6d507ee6dbbe25a089c7284f96495edf01a34be0bf9845ae",
-    "bytes": 3390
+    "sha256": "4d21f85a0d623b6d464b2ea78dffc0cc338c570f2b58a6823cff790d5230b945",
+    "bytes": 3972
   },
   {
     "path": "docs/VALIDATION_ET_INCERTITUDES.md",

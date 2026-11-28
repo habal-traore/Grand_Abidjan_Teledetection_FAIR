@@ -18,8 +18,10 @@ Le champ ancien `surf_ha = 3830893.737` est conservé comme attribut source non 
 
 La validation indépendante des 300 points, ses pondérations et incertitudes n’a pas été entièrement recalculée. La validation interne V5 n’en tient pas lieu. Les résultats Markov historiques et les variantes de protection restent distincts ; aucune nouvelle variante n’est adoptée comme résultat de l’article.
 
-## Restriction historique à résoudre
+## Historique réécrit et références GitHub résiduelles
 
-Le dépôt était déjà public lors du contrôle. Les anciens commits contiennent les imports de coordonnées et les racines locales de la livraison privée. Un commit de nettoyage ne les efface pas. La copie courante est expurgée, mais l’assainissement intégral exige soit une autorisation publique explicite des ayants droit sur ces coordonnées, soit une purge coordonnée de l’historique, des branches et des références de pull requests, avec traitement des caches/copies par GitHub si nécessaire. Une réécriture distante destructive ne fait pas partie du nettoyage courant.
+À la demande explicite de l’auteur, les historiques des trois branches ont été réécrits le 28 novembre 2026. Les anciennes versions privées ont été retirées de l’ascendance des branches. Les versions publiques actuelles du code et des preuves sont conservées, avec des instantanés publics distincts pour les travaux de documentation. L’historique détaillé, ses messages, auteurs et dates restent dans une sauvegarde locale qui ne doit pas être publiée. Cette méthode évite de republier les rapports intermédiaires issus des archives privées. Le manuel de la branche de documentation est conservé séparément, sans fusion automatique.
 
-Les droits sur les données externes restent non acquis : elles ne sont pas redistribuées. L’absence de ces données limite la reproduction autonome mais n’empêche pas de publier honnêtement le code et les preuves accessibles. Aucun DOI, version publiée ou validation complète ne doit être inventé.
+Ce nettoyage des branches ne permet pas de certifier l’effacement complet des copies déjà exposées. Les références internes des pull requests, notamment la pull request fusionnée nº 1, et les vues en cache des anciens commits peuvent conserver les données. Les références `refs/pull/` sont gérées par GitHub. Une demande au support GitHub reste nécessaire pour leur déréférencement et la purge des caches ; son traitement dépend de GitHub. Voir [historique et clones](HISTORIQUE_ET_CLONES.md).
+
+Les droits sur les données externes restent non acquis : elles ne sont pas redistribuées. Leur absence limite la reproduction autonome mais n’empêche pas de publier honnêtement le code et les preuves accessibles. Aucun DOI ou validation scientifique complète n’est revendiqué.
