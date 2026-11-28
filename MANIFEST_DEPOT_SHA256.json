@@ -80,6 +80,11 @@
     "bytes": 2292
   },
   {
+    "path": "docs/MANUEL_PAS_A_PAS.md",
+    "sha256": "8cf7195006457c6b6cc7815583c0b53fbaab101f1ae3fd890da60737f0d29c11",
+    "bytes": 28437
+  },
+  {
     "path": "docs/PUBLICATION_2026-11-28.md",
     "sha256": "4d21f85a0d623b6d464b2ea78dffc0cc338c570f2b58a6823cff790d5230b945",
     "bytes": 3972
@@ -141,8 +146,8 @@
   },
   {
     "path": "README.md",
-    "sha256": "59caeb586bab1d67aa9d8ab99b8a447965e845d8305740f55d5541f372f2de5b",
-    "bytes": 13577
+    "sha256": "25bbb0877f5ccbf84d0a23b25e3aac44eb9903c558d0fcb08d45f35c017bc9cf",
+    "bytes": 13644
   },
   {
     "path": "reproducibility/2026-11-27/assembler_v5_candidat.py",

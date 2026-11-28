@@ -6,7 +6,7 @@
 
 > **Version publique préparée le 28 novembre 2026, fondée sur les contrôles du 27 novembre.** V5 et les simulations contrôlées sont reproduites ; une comparaison des deux règles de protection Markov avec départage stable et deux graines est terminée. Les preuves, commandes et limites sont consolidées dans le [bilan final](docs/DEPOT_FINAL_2026-11-27.md). Cette livraison ne certifie pas une reproduction complète du manuscrit ni une validation prédictive.
 
-Pour commencer : [exécution et environnements](docs/EXECUTION_ET_TRACABILITE.md), [état vérifié](docs/ETAT_DE_REPRODUCTION.md), [droits et accès](docs/DROITS_ET_LICENCES.md).
+Pour commencer : **[manuel pas à pas de reproduction](docs/MANUEL_PAS_A_PAS.md)**, [exécution et environnements](docs/EXECUTION_ET_TRACABILITE.md), [état vérifié](docs/ETAT_DE_REPRODUCTION.md), [droits et accès](docs/DROITS_ET_LICENCES.md).
 
 ```powershell
 python validate_delivery.py
