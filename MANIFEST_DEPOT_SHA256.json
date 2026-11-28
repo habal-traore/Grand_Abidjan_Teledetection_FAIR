@@ -45,14 +45,19 @@
     "bytes": 236
   },
   {
+    "path": "docs/ACCES_AUX_DONNEES.md",
+    "sha256": "de76d1e256343c60b12620762bb80153e77a8a6eb9e4bfd2fba8fd02dc5451a7",
+    "bytes": 3927
+  },
+  {
     "path": "docs/DEPOT_FINAL_2026-11-27.md",
     "sha256": "4588531c72b4bd3111eeeac7137c2817c521acd5de2eae17db61dfe0cad23b91",
     "bytes": 4789
   },
   {
     "path": "docs/DROITS_ET_LICENCES.md",
-    "sha256": "db6a440172b75b4cb1a9f0e9239f7f2670e74a1620deaabc54734a3848df7a2f",
-    "bytes": 2318
+    "sha256": "1b71c5673ac63bdec10ef0ce959548f5019e0d1f994259e83a3aee5411fe7820",
+    "bytes": 2712
   },
   {
     "path": "docs/ETAT_DE_REPRODUCTION.md",
@@ -66,8 +71,8 @@
   },
   {
     "path": "docs/FAIR_CHECKLIST.md",
-    "sha256": "e026269d32b41293a781ec9923cf2ac8e1749d5e8595940b236e63d380459dac",
-    "bytes": 1215
+    "sha256": "892d3ed2f5eb76c2bcb338f11c699470b5af2acf89ea0e682b7ed50da0dd29c4",
+    "bytes": 4357
   },
   {
     "path": "docs/HISTORIQUE_ET_CLONES.md",
@@ -116,8 +121,8 @@
   },
   {
     "path": "metadata/DEPENDANCES_ET_ACCES.json",
-    "sha256": "b989a657f52f7860e640ffc87d47c56f5a218b08e941f65c64fe3a58b23388ae",
-    "bytes": 2164
+    "sha256": "8c49a82f9dcdd3a2546ca177e564b45e8b0e5e832091edef1963615e713f4f0d",
+    "bytes": 3606
   },
   {
     "path": "metadata/ENVIRONNEMENTS_VERIFIES.json",
@@ -125,14 +130,19 @@
     "bytes": 618
   },
   {
+    "path": "metadata/FAIR_STATUS.json",
+    "sha256": "b46282efbecd1185a70a5c8d08308fce9002e8b9ebb08fb782b4df93db2e04de",
+    "bytes": 2487
+  },
+  {
     "path": "metadata/README.md",
-    "sha256": "4451165514ea91ff38ffb7deb2fd605f64d6e5b4df44b9a714a3582bac452244",
-    "bytes": 1087
+    "sha256": "9dd500b1e67337d48db1310a190384184b2bf0130c08bff12bd4dfb959c3f1af",
+    "bytes": 1961
   },
   {
     "path": "README.md",
-    "sha256": "d1e8adba1575af129c5f655557027aa4cabc526e9be36732ab173608f7925d30",
-    "bytes": 12912
+    "sha256": "59caeb586bab1d67aa9d8ab99b8a447965e845d8305740f55d5541f372f2de5b",
+    "bytes": 13577
   },
   {
     "path": "reproducibility/2026-11-27/assembler_v5_candidat.py",

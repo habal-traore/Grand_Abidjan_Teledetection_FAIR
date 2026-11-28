@@ -1,0 +1,85 @@
+{
+  "assessment_date": "2026-11-28",
+  "assessment_type": "internal_documentary_review",
+  "overall_status": "partially_implemented",
+  "fair_certification": false,
+  "scope": {
+    "public_resources": [
+      "original_code",
+      "original_documentation",
+      "configurations",
+      "metadata",
+      "control_reports"
+    ],
+    "external_data_distributed": false
+  },
+  "repository": "https://github.com/habal-traore/Grand_Abidjan_Teledetection_FAIR",
+  "citation_file": "CITATION.cff",
+  "persistent_archive_identifier": null,
+  "licenses": {
+    "original_code": "MIT",
+    "original_documentation": "CC-BY-4.0",
+    "external_data": "resource_specific_or_not_yet_established",
+    "scope_document": "LICENSE.md"
+  },
+  "dimensions": {
+    "findable": {
+      "status": "partial",
+      "evidence": [
+        "CITATION.cff",
+        "README.md",
+        "MANIFEST_DEPOT_SHA256.json"
+      ],
+      "remaining": [
+        "persistent_archival_identifier",
+        "links_between_archived_version_data_and_article"
+      ]
+    },
+    "accessible": {
+      "status": "partial",
+      "evidence": [
+        "docs/ACCES_AUX_DONNEES.md",
+        "metadata/DEPENDANCES_ET_ACCES.json"
+      ],
+      "remaining": [
+        "durable_authorized_access_to_exact_external_data",
+        "provider_and_access_conditions_for_each_dataset"
+      ]
+    },
+    "interoperable": {
+      "status": "partial",
+      "evidence": [
+        "config/project.yaml",
+        "config/scenarios.yaml",
+        "metadata/ENVIRONNEMENTS_VERIFIES.json"
+      ],
+      "remaining": [
+        "complete_format_and_dataset_relationship_metadata",
+        "community_standard_alignment_review"
+      ]
+    },
+    "reusable": {
+      "status": "partial",
+      "evidence": [
+        "LICENSE.md",
+        "docs/DROITS_ET_LICENCES.md",
+        "docs/EXECUTION_ET_TRACABILITE.md",
+        "reproducibility/2026-11-27/README.txt"
+      ],
+      "remaining": [
+        "territorial_data_source_and_license",
+        "training_and_validation_data_rights_and_access",
+        "durable_exact_source_editions"
+      ]
+    }
+  },
+  "limitations": {
+    "full_manuscript_reproduction_claimed": false,
+    "predictive_validation_claimed": false,
+    "independent_validation_fully_recomputed": false
+  },
+  "scientific_results_modified_by_this_update": false,
+  "reference": "https://doi.org/10.1038/sdata.2016.18",
+  "human_readable_assessment": "docs/FAIR_CHECKLIST.md",
+  "access_procedure": "docs/ACCES_AUX_DONNEES.md"
+}

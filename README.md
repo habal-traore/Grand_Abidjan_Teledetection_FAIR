@@ -78,11 +78,15 @@ Sur le masque de l'article, le second essai V5 retrouve exactement 318,8007 km²
 
 ## Statut FAIR et restrictions
 
-Ce dépôt est public. Le code original est proposé sous MIT et les textes originaux sous CC BY 4.0, avec les exclusions précisées dans [LICENSE.md](LICENSE.md). Les géométries d’apprentissage sont externalisées ; leur redistribution publique n’est pas autorisée par cette version. Aucun document à diffusion limitée, identifiant secret, raster propriétaire ou export non autorisé ne doit y être ajouté. Les données sources externes pourront être référencées par leurs identifiants et licences; un entrepôt pérenne pourra héberger les données partageables et les archives de version.
+**Démarche FAIR partiellement mise en œuvre — bilan documentaire actualisé le 28 novembre 2026.** Le code, les configurations, les textes et les preuves de contrôle sont publics. Le code original relève de MIT et les textes originaux de CC BY 4.0, dans le périmètre de [LICENSE.md](LICENSE.md). Ces licences n’autorisent pas la redistribution des données externes.
 
-Les principes FAIR visent la possibilité de retrouver, accéder, faire interopérer et réutiliser les ressources. Ils n'impliquent ni une mise en accès libre de données sous restriction ni une reproductibilité déjà acquise.
+Le [bilan FAIR](docs/FAIR_CHECKLIST.md) et son [état structuré](metadata/FAIR_STATUS.json) distinguent les acquis et les limites. Les priorités restantes sont l’archivage pérenne d’une version avec identifiant persistant, l’accès durable aux données historiques exactes et la clarification des droits des limites, territoires et échantillons. Aucun DOI ni certification FAIR n’est revendiqué.
 
-**Référence :** Wilkinson, M. D., et al. (2016). *The FAIR Guiding Principles for scientific data management and stewardship*. *Scientific Data*, 3, 160018. https://doi.org/10.1038/sdata.2016.18
+Les géométries d’apprentissage sont externalisées. Les rasters et autres sources nécessaires à une reproduction complète ne sont pas fournis. La [procédure d’accès aux données](docs/ACCES_AUX_DONNEES.md) précise comment demander une copie autorisée, sans garantie de disponibilité ou de transmission. Ne pas joindre de données privées à une issue publique.
+
+FAIR n’impose pas l’ouverture sans restriction de toutes les données. Les conditions d’accès et de réutilisation doivent néanmoins être explicites. Les contrôles logiciels et l’identité de certaines sorties historiques ne prouvent ni une conformité FAIR intégrale ni une validation prédictive.
+
+**Référence :** Wilkinson, M. D., et al. (2016). *The FAIR Guiding Principles for scientific data management and stewardship*. *Scientific Data*, 3, 160018. [doi:10.1038/sdata.2016.18](https://doi.org/10.1038/sdata.2016.18).
 
 ## À faire pour atteindre une reproduction de bout en bout
 
