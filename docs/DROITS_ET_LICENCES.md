@@ -19,3 +19,7 @@ Les chemins des rapports sont pseudonymisés : `${SOURCE}` = racine `Raster_diac
 Les historiques des branches ont été expurgés le 28 novembre 2026 sur autorisation explicite de l’auteur. Les anciennes références de pull requests et vues en cache peuvent encore exposer les copies antérieures ; leur suppression complète nécessite une intervention GitHub. Voir le bilan de publication et `docs/HISTORIQUE_ET_CLONES.md`.
 
 `${ARCGIS_PRO}` désigne le dossier d’installation ArcGIS Pro dans les traces historiques.
+
+## Procédure d’accès et état FAIR
+
+La [procédure d’accès aux données](ACCES_AUX_DONNEES.md) précise les informations à fournir et les conditions d’examen. Une demande d’accès ne vaut pas autorisation de redistribution. Le [bilan FAIR actuel](FAIR_CHECKLIST.md) distingue les licences acquises pour le code et les textes des droits encore incomplets sur les données externes.

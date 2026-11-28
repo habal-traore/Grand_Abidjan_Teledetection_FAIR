@@ -1,15 +1,86 @@
 {
   "scope": "Sources externes requises; pas de donnees SIG redistribuees dans le depot",
   "local_source_root_parameter": "SOURCE/Raster_diachronie_GEE",
-  "required_layout": ["Rasters", "Projet_restructure_2026-11-23"],
-  "dependencies": [
-    {"resource": "GEE V5", "access": "Compte GEE autorise aux assets et collections; voir protocole des 51 produits", "protocol": "reproducibility/2026-11-27/GEE_V5_essai_02_protocole.json", "historical_revision_proven": false},
-    {"resource": "Raster V5 historique", "access": "Copie locale autorisee ou fichier prive Drive GEE_Exports", "proof": "reproducibility/2026-11-27/GEE_V5_reference_Drive_provenance.json", "reference_sha256": "f68abd5cc0bff401f2b69479ecc8aaff4fc3be7d211046866625ac872f2dbd32"},
-    {"resource": "Rasters et geodatabase structures", "access": "Copie autorisee du dossier scientifique; chemins et empreintes des entrees dans les rapports", "urban_sha256": "6dd0c5ee95b656e1b39d8e5ad7a65d193236ab5cafad67350b4d89a46d511547", "potential_sha256": "94a402d212c13bfe8c000ef800ae6a0e0ced634a2532972d4babe6d938d05e29"},
-    {"resource": "OSM Geofabrik Ivory Coast", "date_utc": "2026-11-05T21:23:02Z", "license_in_notice": "ODbL-1.0", "gpkg_sha256": "4252be4f3e1a6aba8937209149698c14e7faec6dea5a7a9fc723f04356725296", "url_in_notice": "https://download.geofabrik.de/africa/ivory-coast-latest-free.gpkg.zip", "url_is_immutable": false, "access": "Conserver la copie autorisee correspondant au SHA; latest ne garantit pas la meme edition"},
-    {"resource": "Limite Grand Abidjan et 23 territoires", "access": "Couches historiques locales autorisees; pas de geometrie brute ajoutee", "institutional_source": null, "license": null, "proof": "reproducibility/2026-11-27/PROVENANCE_LIMITES.json"},
-    {"resource": "ArcGIS Pro et Spatial Analyst", "access": "Installation et licences utilisateur requises; non fournis par requirements-verification.txt"},
-    {"resource": "Validation independante Sentinel-2", "access": "Donnees d interpretation et droits a documenter pour une nouvelle verification complete", "fully_recomputed": false}
+  "required_layout": [
+    "Rasters",
+    "Projet_restructure_2026-11-23"
   ],
-  "public_redistribution_authorized_by_this_delivery": false
+  "dependencies": [
+    {
+      "resource": "GEE V5",
+      "access": "Compte GEE autorise aux assets et collections; voir protocole des 51 produits",
+      "protocol": "reproducibility/2026-11-27/GEE_V5_essai_02_protocole.json",
+      "historical_revision_proven": false
+    },
+    {
+      "resource": "Raster V5 historique",
+      "access": "Copie locale autorisee ou fichier prive Drive GEE_Exports",
+      "proof": "reproducibility/2026-11-27/GEE_V5_reference_Drive_provenance.json",
+      "reference_sha256": "f68abd5cc0bff401f2b69479ecc8aaff4fc3be7d211046866625ac872f2dbd32"
+    },
+    {
+      "resource": "Rasters et geodatabase structures",
+      "access": "Copie autorisee du dossier scientifique; chemins et empreintes des entrees dans les rapports",
+      "urban_sha256": "6dd0c5ee95b656e1b39d8e5ad7a65d193236ab5cafad67350b4d89a46d511547",
+      "potential_sha256": "94a402d212c13bfe8c000ef800ae6a0e0ced634a2532972d4babe6d938d05e29"
+    },
+    {
+      "resource": "OSM Geofabrik Ivory Coast",
+      "date_utc": "2026-11-05T21:23:02Z",
+      "license_in_notice": "ODbL-1.0",
+      "gpkg_sha256": "4252be4f3e1a6aba8937209149698c14e7faec6dea5a7a9fc723f04356725296",
+      "url_in_notice": "https://download.geofabrik.de/africa/ivory-coast-latest-free.gpkg.zip",
+      "url_is_immutable": false,
+      "access": "Conserver la copie autorisee correspondant au SHA; latest ne garantit pas la meme edition"
+    },
+    {
+      "resource": "Limite Grand Abidjan et 23 territoires",
+      "access": "Couches historiques locales autorisees; pas de geometrie brute ajoutee",
+      "institutional_source": null,
+      "license": null,
+      "proof": "reproducibility/2026-11-27/PROVENANCE_LIMITES.json"
+    },
+    {
+      "resource": "ArcGIS Pro et Spatial Analyst",
+      "access": "Installation et licences utilisateur requises; non fournis par requirements-verification.txt"
+    },
+    {
+      "resource": "Validation independante Sentinel-2",
+      "access": "Donnees d interpretation et droits a documenter pour une nouvelle verification complete",
+      "fully_recomputed": false
+    }
+  ],
+  "public_redistribution_authorized_by_this_delivery": false,
+  "updated": "2026-11-28",
+  "repository_visibility": "public",
+  "public_code_and_documentation_licenses": {
+    "original_code": "MIT",
+    "original_documentation": "CC-BY-4.0",
+    "scope_document": "LICENSE.md",
+    "external_data_covered": false
+  },
+  "public_redistribution_authorized_by_this_delivery_scope": "external_data_only; does not restrict the original public code or documentation licenses",
+  "access_request": {
+    "procedure": "docs/ACCES_AUX_DONNEES.md",
+    "channel": "github_issue_without_private_attachments",
+    "url": "https://github.com/habal-traore/Grand_Abidjan_Teledetection_FAIR/issues/new",
+    "responsible_role": "Responsable scientifique du depot",
+    "required_information": [
+      "resource_name_and_role",
+      "year_or_variant",
+      "protocol_reference",
+      "expected_sha256_if_known",
+      "scientific_purpose"
+    ],
+    "availability_guaranteed": false,
+    "response_deadline_guaranteed": false,
+    "data_transfer_requires_rights_check": true,
+    "private_transfer_channel": "to_be_agreed_only_if_authorized",
+    "do_not_post_publicly": [
+      "training_coordinates",
+      "restricted_data",
+      "credentials",
+      "service_account_keys"
+    ]
+  }
 }
