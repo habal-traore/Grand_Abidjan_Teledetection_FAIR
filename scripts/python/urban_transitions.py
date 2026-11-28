@@ -13,6 +13,10 @@ import rasterio
 
 
 def calculate(before, after, out, mask=None, summary=None):
+    inputs = {Path(x).resolve() for x in (before, after, mask) if x is not None}
+    outputs = [Path(x).resolve() for x in (out, summary) if x is not None]
+    if len(set(outputs)) != len(outputs) or any(x in inputs or x.exists() for x in outputs):
+        raise FileExistsError("Sorties nouvelles et distinctes des entrees requises.")
     with rasterio.open(before) as b, rasterio.open(after) as a:
         if (a.crs != b.crs or a.transform != b.transform
                 or a.width != b.width or a.height != b.height):
@@ -92,3 +96,4 @@ if __name__ == "__main__":
     args = parser.parse_args()
     print(json.dumps(calculate(args.before, args.after, args.out, args.mask, args.summary),
                      ensure_ascii=False, indent=2))
+

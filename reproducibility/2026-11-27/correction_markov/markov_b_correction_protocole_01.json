@@ -1,0 +1,27 @@
+{
+  "variant": "Markov_B_protections_completes",
+  "scientific_change": "protection == 1 remplace par protection != NoData; meme masque, aucune substitution de geometrie",
+  "unchanged": [
+    "sources",
+    "matrice et annualisation",
+    "cibles arrondies",
+    "poids .65/.35",
+    "distance 1500m",
+    "voisinage 5x5",
+    "ordre des horizons",
+    "argpartition et versions bibliotheques",
+    "grille et domaine"
+  ],
+  "files": {
+    "reproduire_markov_b.py": "538a438bb12c72aa5bae711f2040c23874fd05bce49dc0469188cc88cd086bc2",
+    "reproduire_markov_b_protections_completes.py": "c7b54d2ea5c47d5f2e52bae23c6fda22603dce435c5f61c4f3e69468d9a5f55a",
+    "mesurer_impact_correction_markov.py": "94d321a827431c526d86549697ab54c7bdd8517e0357df9855bba0b298d6c848"
+  },
+  "historical_references_replaced": false,
+  "status": "corrected_variant_verified",
+  "projection_parameters_inputs_equal_to_historical": true,
+  "corrected_report": "correction_rapport.json",
+  "impact_report": "impact_rapport.json",
+  "first_horizon_ties_verified": true,
+  "historical_adoption_approved": false
+}

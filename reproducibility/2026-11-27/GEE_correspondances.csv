@@ -1,0 +1,8 @@
+﻿version,prefixe_export_GEE,candidat_local_relatif,niveau_preuve
+2000,classification_2000_BNETD_manual_6_classes-v3,Rasters/OCS_Grand_Abidjan_2000_manual_v3.tif,Correspondance de version présumée ; nom différent ; pixels non comparés
+2020,classification_2020_BNETD_manual_6_classes_v2,Rasters/OCS_Grand_Abidjan_2020_manual_v2.tif,Correspondance de version présumée ; nom différent ; pixels non comparés
+visualisation_finale,classification_2026_corrigee_persistance_urbaine_v3,Rasters/OCS_Grand_Abidjan_2026_corrigee_v3.tif,"Code retrouvé : class2026.where(urbain2020,3) ; lien au fichier local à vérifier par pixels"
+2026_V5,OCS_GA_2026_Landsat_RF_V5_30m,Rasters/OCS_GA_2026_Landsat_RF_V5_30m.tif,Nom exact concordant ; révision productrice et pixels non vérifiés
+2026_V5,OCS_GA_2026_Landsat_RF_V5_30m,Rasters/OCS_GA_2026_V5_alignee_30m.tif,ProjectRaster NEAREST 30 m EPSG:32630 documenté et reproduit sur grille de référence ; voir rapport harmonisation
+2026_V6,OCS_GA_2026_RF_V6_OSM_30m,,Aucun GeoTIFF portant ce nom recensé dans le répertoire audité
+2026_V6,OCS_GA_2026_RF_V6_OSM_EQUILIBRE_30m,,Aucun GeoTIFF portant ce nom recensé dans le répertoire audité

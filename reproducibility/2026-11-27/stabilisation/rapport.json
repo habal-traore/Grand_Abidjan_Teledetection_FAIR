@@ -1,0 +1,303 @@
+{
+  "status": "verified",
+  "policy": "score float32 decroissant; SplitMix64(indice raster XOR graine) croissant; indice raster croissant",
+  "numpy": "2.3.5",
+  "scipy": "1.16.3",
+  "arcgis": "3.7.3",
+  "seeds": [
+    42,
+    2026
+  ],
+  "historical_report_sha256": "8d0759e5653f22119833adef7335d9c62d6281df5571dba0a876f6b7f1fa1ea9",
+  "runs": [
+    {
+      "seed": 42,
+      "rule": "historical",
+      "year": 2030,
+      "urban_pixels": 380722,
+      "urban_km2": 342.64979999999997,
+      "new_urban_in_all_protections_pixels": 0,
+      "lost_initial_urban_pixels": 0,
+      "candidate_order_invariant": true,
+      "persisted_grid_nodata_values_verified": true,
+      "verified": true,
+      "output": "${WORKSPACE}\\markov_stable_01\\seed_42_historical\\Simulation_Urbain_GA_2030_Markov_CA_B.tif",
+      "sha256": "89297871ee034cee65aa8a7344fa39d4e94d4f6ea3ec20100c7870dcdaa6fabe"
+    },
+    {
+      "seed": 42,
+      "rule": "historical",
+      "year": 2040,
+      "urban_pixels": 442356,
+      "urban_km2": 398.12039999999996,
+      "new_urban_in_all_protections_pixels": 46,
+      "lost_initial_urban_pixels": 0,
+      "candidate_order_invariant": true,
+      "persisted_grid_nodata_values_verified": true,
+      "verified": true,
+      "output": "${WORKSPACE}\\markov_stable_01\\seed_42_historical\\Simulation_Urbain_GA_2040_Markov_CA_B.tif",
+      "sha256": "3d555ef22981e80eba294a34466a5662243b2fede609ba231f0233ac5d41b4dc"
+    },
+    {
+      "seed": 42,
+      "rule": "historical",
+      "year": 2050,
+      "urban_pixels": 497922,
+      "urban_km2": 448.1298,
+      "new_urban_in_all_protections_pixels": 147,
+      "lost_initial_urban_pixels": 0,
+      "candidate_order_invariant": true,
+      "persisted_grid_nodata_values_verified": true,
+      "verified": true,
+      "output": "${WORKSPACE}\\markov_stable_01\\seed_42_historical\\Simulation_Urbain_GA_2050_Markov_CA_B.tif",
+      "sha256": "58e71287aa3f52ffcac126722e9b3261678328fdaffd8e5215ecd79a2a04bd46"
+    },
+    {
+      "seed": 42,
+      "rule": "complete",
+      "year": 2030,
+      "urban_pixels": 380722,
+      "urban_km2": 342.64979999999997,
+      "new_urban_in_all_protections_pixels": 0,
+      "lost_initial_urban_pixels": 0,
+      "candidate_order_invariant": true,
+      "persisted_grid_nodata_values_verified": true,
+      "verified": true,
+      "output": "${WORKSPACE}\\markov_stable_01\\seed_42_complete\\Simulation_Urbain_GA_2030_Markov_CA_B.tif",
+      "sha256": "89297871ee034cee65aa8a7344fa39d4e94d4f6ea3ec20100c7870dcdaa6fabe"
+    },
+    {
+      "seed": 42,
+      "rule": "complete",
+      "year": 2040,
+      "urban_pixels": 442356,
+      "urban_km2": 398.12039999999996,
+      "new_urban_in_all_protections_pixels": 0,
+      "lost_initial_urban_pixels": 0,
+      "candidate_order_invariant": true,
+      "persisted_grid_nodata_values_verified": true,
+      "verified": true,
+      "output": "${WORKSPACE}\\markov_stable_01\\seed_42_complete\\Simulation_Urbain_GA_2040_Markov_CA_B.tif",
+      "sha256": "d6fb6808114a8f2e839d41d133ba0f79f4544bf668474d6d4d5feeeb998395b0"
+    },
+    {
+      "seed": 42,
+      "rule": "complete",
+      "year": 2050,
+      "urban_pixels": 497922,
+      "urban_km2": 448.1298,
+      "new_urban_in_all_protections_pixels": 0,
+      "lost_initial_urban_pixels": 0,
+      "candidate_order_invariant": true,
+      "persisted_grid_nodata_values_verified": true,
+      "verified": true,
+      "output": "${WORKSPACE}\\markov_stable_01\\seed_42_complete\\Simulation_Urbain_GA_2050_Markov_CA_B.tif",
+      "sha256": "0e63f2e019caedb3c675a7a800fda507e9fb2bbfea916cf66168e85cd3dc7e21"
+    },
+    {
+      "seed": 2026,
+      "rule": "historical",
+      "year": 2030,
+      "urban_pixels": 380722,
+      "urban_km2": 342.64979999999997,
+      "new_urban_in_all_protections_pixels": 0,
+      "lost_initial_urban_pixels": 0,
+      "candidate_order_invariant": true,
+      "persisted_grid_nodata_values_verified": true,
+      "verified": true,
+      "output": "${WORKSPACE}\\markov_stable_01\\seed_2026_historical\\Simulation_Urbain_GA_2030_Markov_CA_B.tif",
+      "sha256": "657c08de5ef67cb20a9157b755de7db880fc7a4582df663776a1f8de9a20d115"
+    },
+    {
+      "seed": 2026,
+      "rule": "historical",
+      "year": 2040,
+      "urban_pixels": 442356,
+      "urban_km2": 398.12039999999996,
+      "new_urban_in_all_protections_pixels": 45,
+      "lost_initial_urban_pixels": 0,
+      "candidate_order_invariant": true,
+      "persisted_grid_nodata_values_verified": true,
+      "verified": true,
+      "output": "${WORKSPACE}\\markov_stable_01\\seed_2026_historical\\Simulation_Urbain_GA_2040_Markov_CA_B.tif",
+      "sha256": "1d61a0a55fadd787123b1f54f3604ef52b75cbdd6e6f4de978d80fd44d3e3fc2"
+    },
+    {
+      "seed": 2026,
+      "rule": "historical",
+      "year": 2050,
+      "urban_pixels": 497922,
+      "urban_km2": 448.1298,
+      "new_urban_in_all_protections_pixels": 145,
+      "lost_initial_urban_pixels": 0,
+      "candidate_order_invariant": true,
+      "persisted_grid_nodata_values_verified": true,
+      "verified": true,
+      "output": "${WORKSPACE}\\markov_stable_01\\seed_2026_historical\\Simulation_Urbain_GA_2050_Markov_CA_B.tif",
+      "sha256": "b99655007c823118d12328e1aa4a63a1d22154268b0b11a493dbf2757cd10feb"
+    },
+    {
+      "seed": 2026,
+      "rule": "complete",
+      "year": 2030,
+      "urban_pixels": 380722,
+      "urban_km2": 342.64979999999997,
+      "new_urban_in_all_protections_pixels": 0,
+      "lost_initial_urban_pixels": 0,
+      "candidate_order_invariant": true,
+      "persisted_grid_nodata_values_verified": true,
+      "verified": true,
+      "output": "${WORKSPACE}\\markov_stable_01\\seed_2026_complete\\Simulation_Urbain_GA_2030_Markov_CA_B.tif",
+      "sha256": "657c08de5ef67cb20a9157b755de7db880fc7a4582df663776a1f8de9a20d115"
+    },
+    {
+      "seed": 2026,
+      "rule": "complete",
+      "year": 2040,
+      "urban_pixels": 442356,
+      "urban_km2": 398.12039999999996,
+      "new_urban_in_all_protections_pixels": 0,
+      "lost_initial_urban_pixels": 0,
+      "candidate_order_invariant": true,
+      "persisted_grid_nodata_values_verified": true,
+      "verified": true,
+      "output": "${WORKSPACE}\\markov_stable_01\\seed_2026_complete\\Simulation_Urbain_GA_2040_Markov_CA_B.tif",
+      "sha256": "3ec1b35741d21db7b19f4d39d7a7df7d56dafdda91a7f4e8512d4417ee46982c"
+    },
+    {
+      "seed": 2026,
+      "rule": "complete",
+      "year": 2050,
+      "urban_pixels": 497922,
+      "urban_km2": 448.1298,
+      "new_urban_in_all_protections_pixels": 0,
+      "lost_initial_urban_pixels": 0,
+      "candidate_order_invariant": true,
+      "persisted_grid_nodata_values_verified": true,
+      "verified": true,
+      "output": "${WORKSPACE}\\markov_stable_01\\seed_2026_complete\\Simulation_Urbain_GA_2050_Markov_CA_B.tif",
+      "sha256": "4a7d07b7b172bff5089bda67ae69eb7e46950741ed280b75fc407c3673f923c2"
+    }
+  ],
+  "paired_comparisons": [
+    {
+      "seed": 42,
+      "year": 2030,
+      "removed_pixels": 0,
+      "added_pixels": 0,
+      "changed_status_pixels": 0,
+      "historical_new_in_protections_pixels": 0,
+      "complete_new_in_protections_pixels": 0
+    },
+    {
+      "seed": 42,
+      "year": 2040,
+      "removed_pixels": 46,
+      "added_pixels": 46,
+      "changed_status_pixels": 92,
+      "historical_new_in_protections_pixels": 46,
+      "complete_new_in_protections_pixels": 0
+    },
+    {
+      "seed": 42,
+      "year": 2050,
+      "removed_pixels": 147,
+      "added_pixels": 147,
+      "changed_status_pixels": 294,
+      "historical_new_in_protections_pixels": 147,
+      "complete_new_in_protections_pixels": 0
+    },
+    {
+      "seed": 2026,
+      "year": 2030,
+      "removed_pixels": 0,
+      "added_pixels": 0,
+      "changed_status_pixels": 0,
+      "historical_new_in_protections_pixels": 0,
+      "complete_new_in_protections_pixels": 0
+    },
+    {
+      "seed": 2026,
+      "year": 2040,
+      "removed_pixels": 45,
+      "added_pixels": 45,
+      "changed_status_pixels": 90,
+      "historical_new_in_protections_pixels": 45,
+      "complete_new_in_protections_pixels": 0
+    },
+    {
+      "seed": 2026,
+      "year": 2050,
+      "removed_pixels": 145,
+      "added_pixels": 145,
+      "changed_status_pixels": 290,
+      "historical_new_in_protections_pixels": 145,
+      "complete_new_in_protections_pixels": 0
+    }
+  ],
+  "seed_sensitivity": [
+    {
+      "reference_seed": 42,
+      "seed": 2026,
+      "rule": "historical",
+      "year": 2030,
+      "different_urban_status_pixels": 1850
+    },
+    {
+      "reference_seed": 42,
+      "seed": 2026,
+      "rule": "historical",
+      "year": 2040,
+      "different_urban_status_pixels": 1406
+    },
+    {
+      "reference_seed": 42,
+      "seed": 2026,
+      "rule": "historical",
+      "year": 2050,
+      "different_urban_status_pixels": 1240
+    },
+    {
+      "reference_seed": 42,
+      "seed": 2026,
+      "rule": "complete",
+      "year": 2030,
+      "different_urban_status_pixels": 1850
+    },
+    {
+      "reference_seed": 42,
+      "seed": 2026,
+      "rule": "complete",
+      "year": 2040,
+      "different_urban_status_pixels": 1442
+    },
+    {
+      "reference_seed": 42,
+      "seed": 2026,
+      "rule": "complete",
+      "year": 2050,
+      "different_urban_status_pixels": 1112
+    }
+  ],
+  "historical_references_replaced": false,
+  "scope": "Comparaison methodologique controlee, non validation predictive; deux graines ne constituent pas une incertitude statistique",
+  "protection_codes": [
+    1,
+    2
+  ],
+  "inputs": {
+    "urban": {
+      "path": "${SOURCE}\\Projet_restructure_2026-11-23\\02_donnees_preparees\\Rasters\\Urbain_GA_2026_V5_commun_30m.tif",
+      "sha256": "6dd0c5ee95b656e1b39d8e5ad7a65d193236ab5cafad67350b4d89a46d511547"
+    },
+    "potential": {
+      "path": "${SOURCE}\\Projet_restructure_2026-11-23\\02_donnees_preparees\\Rasters\\Espaces_potentiels_urbanisation_GA_2026_30m.tif",
+      "sha256": "94a402d212c13bfe8c000ef800ae6a0e0ced634a2532972d4babe6d938d05e29"
+    },
+    "protection": {
+      "path": "${SOURCE}\\Projet_restructure_2026-11-23\\02_donnees_preparees\\Geodatabases\\Carte_diachronie.gdb\\Masque_EspacesProteges_GA_V3",
+      "sha256": null
+    }
+  },
+  "protection_logical_sha256": "8415f1a834c6b1b970199522f98346f3337394327e4584548c6deb32d43bc05e"
+}

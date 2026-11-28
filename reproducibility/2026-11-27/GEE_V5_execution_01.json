@@ -1,0 +1,40 @@
+{
+  "date": "2026-11-27",
+  "source": "GEE_V5_complet_candidat.js",
+  "source_sha256": "563870f2062c8bfc9800e8f1d0d5799e77a97ad7fc7d8293909a136680f530ce",
+  "execution": "Opera Earth Engine Code Editor, nouvel onglet, New Script non sauvegarde",
+  "export_results": false,
+  "original_scripts_modified": false,
+  "scene_counts": {
+    "janvier_avril": 36,
+    "mai_octobre": 17,
+    "total": 53
+  },
+  "training_pixels_by_class": {
+    "1": 500,
+    "2": 20,
+    "3": 28,
+    "4": 127,
+    "5": 500,
+    "6": 500
+  },
+  "validation_pixels_by_class": {
+    "1": 150,
+    "2": 9,
+    "3": 14,
+    "4": 26,
+    "5": 150,
+    "6": 150
+  },
+  "overall_accuracy": 0.7294589178356713,
+  "kappa": 0.6243957379663341,
+  "urban_area_gee_km2": 328.5423299096599,
+  "evidence": "Valeurs lues dans la console GEE par interface native; dictionnaires developpes. Pas un export machine des sorties.",
+  "raster_identity_verified": false,
+  "limitations": [
+    "Identite raster non verifiee; aucun GeoTIFF de cet essai exporte",
+    "Disponibilite historique des scenes non etablie; deux produits dates du 20261110"
+  ],
+  "next_milestone": "Figer les scenes et sorties de validation, puis comparer un nouvel export prive au raster brut local, avant alignement.",
+  "diagnostic_archive": "GEE_V5_diagnostic_01.json"
+}

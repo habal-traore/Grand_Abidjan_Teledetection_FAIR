@@ -1,0 +1,12 @@
+{
+  "readme_original_path": "${ARTICLE_SOURCE}\\Données\\OSM\\ivory-coast-261105-free.gpkg\\README",
+  "readme_sha256": "9d68d676bebcf4d7b93cb8522edb3ba9f2eb1d4d9038383e1be8773f422a1385",
+  "data_as_of_utc": "2026-11-05T21:23:02Z",
+  "publisher": "Geofabrik",
+  "documented_download_url": "https://download.geofabrik.de/africa/ivory-coast-latest-free.gpkg.zip",
+  "historical_download_url_verified": false,
+  "source_gpkg_sha256": "4252be4f3e1a6aba8937209149698c14e7faec6dea5a7a9fc723f04356725296",
+  "source_matches_copied_gpkg": true,
+  "source_readme_license": "Open Database 1.0 License",
+  "evidence": "Notice jointe au GeoPackage original et empreinte identique a la copie structuree; pas une date deduite du nom de dossier"
+}

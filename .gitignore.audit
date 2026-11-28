@@ -1,0 +1,9 @@
+# Regles proposees a fusionner avec .gitignore existant
+__pycache__/
+*.pyc
+*.tif
+*.tiff
+*.gdb/
+*.aprx
+config.local.json
+results/

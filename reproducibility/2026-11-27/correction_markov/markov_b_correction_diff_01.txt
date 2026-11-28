@@ -1,0 +1,38 @@
+--- reproduire_markov_b.py
++++ reproduire_markov_b_protections_completes.py
+@@ -1,4 +1,4 @@
+-"""Reproduit la projection Markov et l allocation B dans un nouveau dossier."""
++"""Variante distincte Markov B: tous les polygones proteges sont exclus."""
+ import argparse
+ import csv
+ import hashlib
+@@ -35,7 +35,7 @@
+            'potential':prepared/'Rasters/Espaces_potentiels_urbanisation_GA_2026_30m.tif',
+            'protection':gdb/'Masque_EspacesProteges_GA_V3'}
+     out.mkdir(parents=True)
+-    report={'status':'running','python':sys.version,'numpy':np.__version__,'scipy':scipy.__version__,
++    report={'status':'running','variant':'Markov_B_protections_completes','historical_references_replaced':False,'python':sys.version,'numpy':np.__version__,'scipy':scipy.__version__,
+             'arcgis':arcpy.GetInstallInfo()['Version'],'inputs':{},'alignments':[],'results':[],
+             'scope':'Projection et allocation reproduites; ne prouve pas une validation predictive independante',
+             'parameters':{'distance_weight':0.65,'neighbourhood_weight':0.35,'distance_decay_m':1500,
+@@ -113,7 +113,7 @@
+         checks.append({'file':source.name,'sha256':sha(source),'numeric_equal_at_2_decimals':all(targets[int(x['Annee'])]==float(x['Urbain_km2']) for x in rows)})
+         report['table_checks']=checks
+         urban=(c==1)&np.isin(c,[0,1]);domain=np.isin(c,[0,1]);potential,_=read(paths['potential']);protection,_=read(paths['protection'])
+-        protected=protection==1
++        protected=protection!=-9999
+         candidates=domain&(potential==1)&~protected&~urban
+         report['candidate_pixels']=int(candidates.sum());report['protected_domain_pixels']=int((protected&domain).sum())
+         for year,target in targets.items():
+@@ -134,8 +134,10 @@
+             arcpy.management.DefineProjection(str(dest),ref.spatialReference)
+             comp=compare(dest,refs/dest.name)
+             comp.update(year=year,target_km2=target,urban_pixels=int(urban.sum()),urban_km2=float(urban.sum()*.0009),added_pixels=add,output=str(dest),sha256=sha(dest),new_urban_in_protection=int((urban&~(c==1)&protected).sum()))
++            comp['lost_initial_urban_pixels']=int(((c==1)&~urban).sum())
++            comp['corrected_constraints_passed']=comp['same_grid'] and comp['different_nodata_pixels']==0 and comp['urban_pixels']==count and comp['new_urban_in_protection']==0 and comp['lost_initial_urban_pixels']==0
+             report['results'].append(comp)
+-        report['status']='passed' if all(x['passed'] for x in report['alignments']+report['results']) and all(next(v for k,v in x.items() if k.startswith('numeric_equal')) for x in checks) and report['projection']['matches_targets_in_original_allocation_cell'] else 'differences_found'
++        report['status']='corrected_variant_verified' if all(x['passed'] for x in report['alignments']) and all(x['corrected_constraints_passed'] for x in report['results']) and all(next(v for k,v in x.items() if k.startswith('numeric_equal')) for x in checks) and report['projection']['matches_targets_in_original_allocation_cell'] else 'verification_failed'
+     finally:
+         arcpy.CheckInExtension('Spatial')
+         (out/'rapport.json').write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')

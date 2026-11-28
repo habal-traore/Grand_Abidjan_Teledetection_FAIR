@@ -1,0 +1,229 @@
+{
+  "status": "passed",
+  "scope": "Reconstruction sur les grilles observées",
+  "source_root": "${SOURCE}",
+  "reprojections": [
+    {
+      "version": "2000",
+      "source": "${SOURCE}\\Rasters\\OCS_Grand_Abidjan_2000_manual_v3.tif",
+      "reference": "${SOURCE}\\Rasters\\OCS_GA_2000_30m_UTM.tif",
+      "source_sha256": "42f0ac0d7d6526b3a315edea889b58452025049831a3523ba174a44c17b02d30",
+      "reference_sha256": "fb42a528168a147ef1c8ca9fa1145af35a5b672f2be1e1433be3b70e25d9eb67",
+      "metadata_sha256": "52bb62ef5b937d7b0c6e0892efcf54680f249e9311be019b09b3f0f11257aa71",
+      "recorded_processes": [
+        {
+          "attributes": {
+            "ToolSource": "${ARCGIS_PRO}\\Resources\\ArcToolbox\\toolboxes\\Data Management Tools.tbx\\ProjectRaster",
+            "Date": "20261104",
+            "Time": "105118"
+          },
+          "text": "ProjectRaster OCS_Grand_Abidjan_2000_manual_v3.tif ${SOURCE}\\Rasters\\OCS_GA_2000_30m_UTM.tif PROJCRS[\"WGS_1984_UTM_Zone_30N\",BASEGEOGCRS[\"GCS_WGS_1984\",DYNAMIC[FRAMEEPOCH[1990.5],MODEL[\"AM0-2\"]],DATUM[\"D_WGS_1984\",ELLIPSOID[\"WGS_1984\",6378137.0,298.257223563]],PRIMEM[\"Greenwich\",0.0],CS[ellipsoidal,2],AXIS[\"Latitude (lat)\",north,ORDER[1]],AXIS[\"Longitude (lon)\",east,ORDER[2]],ANGLEUNIT[\"Degree\",0.0174532925199433]],CONVERSION[\"Transverse_Mercator\",METHOD[\"Transverse_Mercator\"],PARAMETER[\"False_Easting\",500000.0],PARAMETER[\"False_Northing\",0.0],PARAMETER[\"Central_Meridian\",-3.0],PARAMETER[\"Scale_Factor\",0.9996],PARAMETER[\"Latitude_Of_Origin\",0.0]],CS[Cartesian,2],AXIS[\"Easting (X)\",east,ORDER[1]],AXIS[\"Northing (Y)\",north,ORDER[2]],LENGTHUNIT[\"Meter\",1.0],ID[\"EPSG\",\"32630\"]] NEAREST \"30 30\" # # GEOGCRS[\"GCS_WGS_1984\",DYNAMIC[FRAMEEPOCH[1990.5],MODEL[\"AM0-2\"]],DATUM[\"D_WGS_1984\",ELLIPSOID[\"WGS_1984\",6378137.0,298.257223563]],PRIMEM[\"Greenwich\",0.0],CS[ellipsoidal,2],AXIS[\"Latitude (lat)\",north,ORDER[1]],AXIS[\"Longitude (lon)\",east,ORDER[2]],ANGLEUNIT[\"Degree\",0.0174532925199433],ID[\"EPSG\",\"4326\"]] NO_VERTICAL"
+        }
+      ],
+      "source_grid": {
+        "width": 7444,
+        "height": 3901,
+        "epsg": 4326,
+        "cell_width": 0.00013474729261792824,
+        "cell_height": 0.00013474729261792813,
+        "xmin": -4.479134753912552,
+        "ymin": 5.165537462508279,
+        "xmax": -3.4760759076646943,
+        "ymax": 5.691186651010817
+      },
+      "reference_grid": {
+        "width": 3708,
+        "height": 1944,
+        "epsg": 32630,
+        "cell_width": 30.0,
+        "cell_height": 30.0,
+        "xmin": 336055.29714596097,
+        "ymin": 570957.5652370125,
+        "xmax": 447295.29714596097,
+        "ymax": 629277.5652370125
+      },
+      "output": "${WORKSPACE}\\harmonisation_verification_01\\OCS_GA_2000_30m_UTM.tif",
+      "output_sha256": "fb42a528168a147ef1c8ca9fa1145af35a5b672f2be1e1433be3b70e25d9eb67",
+      "output_grid": {
+        "width": 3708,
+        "height": 1944,
+        "epsg": 32630,
+        "cell_width": 30.0,
+        "cell_height": 30.0,
+        "xmin": 336055.29714596097,
+        "ymin": 570957.5652370125,
+        "xmax": 447295.29714596097,
+        "ymax": 629277.5652370125
+      },
+      "same_grid": true,
+      "same_shape": true,
+      "nodata_equal": true,
+      "different_valid_pixels": 0,
+      "compared_valid_pixels": 7177931,
+      "urban_reference_pixels": 162506,
+      "passed": true
+    },
+    {
+      "version": "2020",
+      "source": "${SOURCE}\\Rasters\\OCS_Grand_Abidjan_2020_manual_v2.tif",
+      "reference": "${SOURCE}\\Rasters\\OCS_GA_2020_30m_UTM.tif",
+      "source_sha256": "840471fa7b8a7a7da6b344488bde106c4dd3cac2143b96e5b05497dc280288b1",
+      "reference_sha256": "bbd084c3ad392adf9bd439f87a38a222a0529e49d41403c58d5403e574dfd0ae",
+      "metadata_sha256": "87888ec3615197f3da9fdba3cbd2021edaef15192bce45361f49a4335bbc3396",
+      "recorded_processes": [
+        {
+          "attributes": {
+            "ToolSource": "${ARCGIS_PRO}\\Resources\\ArcToolbox\\toolboxes\\Data Management Tools.tbx\\ProjectRaster",
+            "Date": "20261104",
+            "Time": "103950"
+          },
+          "text": "ProjectRaster OCS_Grand_Abidjan_2020_manual_v2.tif ${SOURCE}\\Rasters\\OCS_GA_2020_30m_UTM.tif PROJCRS[\"WGS_1984_UTM_Zone_30N\",BASEGEOGCRS[\"GCS_WGS_1984\",DYNAMIC[FRAMEEPOCH[1990.5],MODEL[\"AM0-2\"]],DATUM[\"D_WGS_1984\",ELLIPSOID[\"WGS_1984\",6378137.0,298.257223563]],PRIMEM[\"Greenwich\",0.0],CS[ellipsoidal,2],AXIS[\"Latitude (lat)\",north,ORDER[1]],AXIS[\"Longitude (lon)\",east,ORDER[2]],ANGLEUNIT[\"Degree\",0.0174532925199433]],CONVERSION[\"Transverse_Mercator\",METHOD[\"Transverse_Mercator\"],PARAMETER[\"False_Easting\",500000.0],PARAMETER[\"False_Northing\",0.0],PARAMETER[\"Central_Meridian\",-3.0],PARAMETER[\"Scale_Factor\",0.9996],PARAMETER[\"Latitude_Of_Origin\",0.0]],CS[Cartesian,2],AXIS[\"Easting (X)\",east,ORDER[1]],AXIS[\"Northing (Y)\",north,ORDER[2]],LENGTHUNIT[\"Meter\",1.0],ID[\"EPSG\",\"32630\"]] NEAREST \"30 30\" # # GEOGCRS[\"GCS_WGS_1984\",DYNAMIC[FRAMEEPOCH[1990.5],MODEL[\"AM0-2\"]],DATUM[\"D_WGS_1984\",ELLIPSOID[\"WGS_1984\",6378137.0,298.257223563]],PRIMEM[\"Greenwich\",0.0],CS[ellipsoidal,2],AXIS[\"Latitude (lat)\",north,ORDER[1]],AXIS[\"Longitude (lon)\",east,ORDER[2]],ANGLEUNIT[\"Degree\",0.0174532925199433],ID[\"EPSG\",\"4326\"]] NO_VERTICAL"
+        }
+      ],
+      "source_grid": {
+        "width": 7444,
+        "height": 3901,
+        "epsg": 4326,
+        "cell_width": 0.00013474729261792824,
+        "cell_height": 0.00013474729261792813,
+        "xmin": -4.479134753912552,
+        "ymin": 5.165537462508279,
+        "xmax": -3.4760759076646943,
+        "ymax": 5.691186651010817
+      },
+      "reference_grid": {
+        "width": 3708,
+        "height": 1944,
+        "epsg": 32630,
+        "cell_width": 30.0,
+        "cell_height": 30.0,
+        "xmin": 336055.29714596097,
+        "ymin": 570957.5652370125,
+        "xmax": 447295.29714596097,
+        "ymax": 629277.5652370125
+      },
+      "output": "${WORKSPACE}\\harmonisation_verification_01\\OCS_GA_2020_30m_UTM.tif",
+      "output_sha256": "bbd084c3ad392adf9bd439f87a38a222a0529e49d41403c58d5403e574dfd0ae",
+      "output_grid": {
+        "width": 3708,
+        "height": 1944,
+        "epsg": 32630,
+        "cell_width": 30.0,
+        "cell_height": 30.0,
+        "xmin": 336055.29714596097,
+        "ymin": 570957.5652370125,
+        "xmax": 447295.29714596097,
+        "ymax": 629277.5652370125
+      },
+      "same_grid": true,
+      "same_shape": true,
+      "nodata_equal": true,
+      "different_valid_pixels": 0,
+      "compared_valid_pixels": 7177931,
+      "urban_reference_pixels": 321641,
+      "passed": true
+    },
+    {
+      "version": "2026_V5",
+      "source": "${SOURCE}\\Rasters\\OCS_GA_2026_Landsat_RF_V5_30m.tif",
+      "reference": "${SOURCE}\\Rasters\\OCS_GA_2026_V5_alignee_30m.tif",
+      "source_sha256": "f68abd5cc0bff401f2b69479ecc8aaff4fc3be7d211046866625ac872f2dbd32",
+      "reference_sha256": "783ca4c9d78b7b4ea35b71d09fa30a1a8e68c99a691da266b00580fd89c52cc0",
+      "metadata_sha256": "905900c9ca5b5cc0a7254869dcaa80d6a3788ddd1fac95a6ad027abf974cfa8e",
+      "recorded_processes": [
+        {
+          "attributes": {
+            "ToolSource": "${ARCGIS_PRO}\\Resources\\ArcToolbox\\toolboxes\\Data Management Tools.tbx\\ProjectRaster",
+            "Date": "20261106",
+            "Time": "101235"
+          },
+          "text": "ProjectRaster OCS_GA_2026_Landsat_RF_V5_30m.tif ${SOURCE}\\Rasters\\OCS_GA_2026_V5_alignee_30m.tif PROJCRS[\"WGS_1984_UTM_Zone_30N\",BASEGEOGCRS[\"GCS_WGS_1984\",DYNAMIC[FRAMEEPOCH[1990.5],MODEL[\"AM0-2\"]],DATUM[\"D_WGS_1984\",ELLIPSOID[\"WGS_1984\",6378137.0,298.257223563]],PRIMEM[\"Greenwich\",0.0],CS[ellipsoidal,2],AXIS[\"Latitude (lat)\",north,ORDER[1]],AXIS[\"Longitude (lon)\",east,ORDER[2]],ANGLEUNIT[\"Degree\",0.0174532925199433]],CONVERSION[\"Transverse_Mercator\",METHOD[\"Transverse_Mercator\"],PARAMETER[\"False_Easting\",500000.0],PARAMETER[\"False_Northing\",0.0],PARAMETER[\"Central_Meridian\",-3.0],PARAMETER[\"Scale_Factor\",0.9996],PARAMETER[\"Latitude_Of_Origin\",0.0]],CS[Cartesian,2],AXIS[\"Easting (X)\",east,ORDER[1]],AXIS[\"Northing (Y)\",north,ORDER[2]],LENGTHUNIT[\"Meter\",1.0],ID[\"EPSG\",\"32630\"]] NEAREST \"30 30\" # # PROJCRS[\"WGS_1984_UTM_Zone_30N\",BASEGEOGCRS[\"GCS_WGS_1984\",DYNAMIC[FRAMEEPOCH[1990.5],MODEL[\"AM0-2\"]],DATUM[\"D_WGS_1984\",ELLIPSOID[\"WGS_1984\",6378137.0,298.257223563]],PRIMEM[\"Greenwich\",0.0],CS[ellipsoidal,2],AXIS[\"Latitude (lat)\",north,ORDER[1]],AXIS[\"Longitude (lon)\",east,ORDER[2]],ANGLEUNIT[\"Degree\",0.0174532925199433]],CONVERSION[\"Transverse_Mercator\",METHOD[\"Transverse_Mercator\"],PARAMETER[\"False_Easting\",500000.0],PARAMETER[\"False_Northing\",0.0],PARAMETER[\"Central_Meridian\",-3.0],PARAMETER[\"Scale_Factor\",0.9996],PARAMETER[\"Latitude_Of_Origin\",0.0]],CS[Cartesian,2],AXIS[\"Easting (X)\",east,ORDER[1]],AXIS[\"Northing (Y)\",north,ORDER[2]],LENGTHUNIT[\"Meter\",1.0],ID[\"EPSG\",\"32630\"]] NO_VERTICAL"
+        }
+      ],
+      "source_grid": {
+        "width": 3706,
+        "height": 1940,
+        "epsg": 32630,
+        "cell_width": 30.0,
+        "cell_height": 30.0,
+        "xmin": 336060.0,
+        "ymin": 570990.0,
+        "xmax": 447240.0,
+        "ymax": 629190.0
+      },
+      "reference_grid": {
+        "width": 3707,
+        "height": 1941,
+        "epsg": 32630,
+        "cell_width": 30.0,
+        "cell_height": 30.0,
+        "xmin": 336055.29714596097,
+        "ymin": 570987.5652370125,
+        "xmax": 447265.29714596097,
+        "ymax": 629217.5652370125
+      },
+      "output": "${WORKSPACE}\\harmonisation_verification_01\\OCS_GA_2026_V5_alignee_30m.tif",
+      "output_sha256": "783ca4c9d78b7b4ea35b71d09fa30a1a8e68c99a691da266b00580fd89c52cc0",
+      "output_grid": {
+        "width": 3707,
+        "height": 1941,
+        "epsg": 32630,
+        "cell_width": 30.0,
+        "cell_height": 30.0,
+        "xmin": 336055.29714596097,
+        "ymin": 570987.5652370125,
+        "xmax": 447265.29714596097,
+        "ymax": 629217.5652370125
+      },
+      "same_grid": true,
+      "same_shape": true,
+      "nodata_equal": true,
+      "different_valid_pixels": 0,
+      "compared_valid_pixels": 7189606,
+      "urban_reference_pixels": 356107,
+      "passed": true
+    }
+  ],
+  "historical_messages": [
+    {
+      "path": "${SOURCE}\\Projet_restructure_2026-11-23\\90_archives\\historique_ArcGIS\\GpMessages\\952330382326700",
+      "sha256": "a560785cc48e02f0a80e6198a70a7d3a5880adb9f49560cd683182d16e5f435e",
+      "content": "﻿<?xml version=\"1.0\" encoding=\"utf-8\"?><messages><msg code=\"0\" type=\"2\">Heure de début : vendredi 6 novembre 2026 10:14:51</msg><msg code=\"0\" type=\"0\">Con(    (Raster(\"Masque_commun_GA_2000_2020_2026_30m.tif\") == 1) &amp;    (Raster(\"OCS_GA_2026_V5_alignee_30m.tif\") &gt;= 1) &amp;    (Raster(\"OCS_GA_2026_V5_alignee_30m.tif\") &lt;= 6),    1)</msg><msg code=\"0\" type=\"3\">réussie à vendredi 6 novembre 2026 10:14:54 (temps écoulé : 2,54 secondes)</msg></messages>"
+    },
+    {
+      "path": "${SOURCE}\\Projet_restructure_2026-11-23\\90_archives\\historique_ArcGIS\\GpMessages\\952877738524900",
+      "sha256": "6ec36502c447d905dc2e72d739ca5f614c3f3e0cc35b42fa853a32e9a3f39fa6",
+      "content": "﻿<?xml version=\"1.0\" encoding=\"utf-8\"?><messages><msg code=\"0\" type=\"2\">Heure de début : vendredi 6 novembre 2026 10:23:59</msg><msg code=\"0\" type=\"0\">Con(    Raster(\"Masque_commun_GA_V5_30m.tif\") == 1,    Con(        Raster(\"OCS_GA_2026_V5_alignee_30m.tif\") == 3,        1,        0    ))</msg><msg code=\"0\" type=\"3\">réussie à vendredi 6 novembre 2026 10:24:01 (temps écoulé : 2,24 secondes)</msg></messages>"
+    },
+    {
+      "path": "${SOURCE}\\Projet_restructure_2026-11-23\\90_archives\\historique_ArcGIS\\GpMessages\\965580038188200",
+      "sha256": "bf73081e3b45afd3829316310d496738770303a5633bbed74a28e7c8a63b5064",
+      "content": "﻿<?xml version=\"1.0\" encoding=\"utf-8\"?><messages><msg code=\"0\" type=\"2\">Heure de début : vendredi 6 novembre 2026 13:55:41</msg><msg code=\"0\" type=\"0\">Con(    (Raster(\"Masque_commun_GA_V5_30m.tif\") == 1) &amp;    (Raster(\"OCS_GA_2026_V5_alignee_30m.tif\") &gt;= 4) &amp;    (Raster(\"OCS_GA_2026_V5_alignee_30m.tif\") &lt;= 6),    1,    0)</msg><msg code=\"0\" type=\"3\">réussie à vendredi 6 novembre 2026 13:55:44 (temps écoulé : 2,92 secondes)</msg></messages>"
+    },
+    {
+      "path": "${SOURCE}\\Projet_restructure_2026-11-23\\90_archives\\historique_ArcGIS\\GpMessages\\965728368240300",
+      "sha256": "6edab5984a747870c9dc94a1e07b6d948efa09627f1b82fbf654cd80ae1accf6",
+      "content": "﻿<?xml version=\"1.0\" encoding=\"utf-8\"?><messages><msg code=\"0\" type=\"2\">Heure de début : vendredi 6 novembre 2026 13:58:09</msg><msg code=\"0\" type=\"0\">Con(    (Raster(\"Masque_commun_GA_V5_30m.tif\") == 1) &amp;    (Raster(\"OCS_GA_2026_V5_alignee_30m.tif\") &gt;= 4) &amp;    (Raster(\"OCS_GA_2026_V5_alignee_30m.tif\") &lt;= 6),    1,    0)</msg><msg code=\"0\" type=\"3\">réussie à vendredi 6 novembre 2026 13:58:14 (temps écoulé : 4,77 secondes)</msg></messages>"
+    },
+    {
+      "path": "${SOURCE}\\Projet_restructure_2026-11-23\\90_archives\\historique_ArcGIS\\GpMessages\\965788923899200",
+      "sha256": "ad0b407db6773a2a951176f0eef8bf2e05b890150df37123e3a987e69cdcc8bc",
+      "content": "﻿<?xml version=\"1.0\" encoding=\"utf-8\"?><messages><msg code=\"0\" type=\"2\">Heure de début : vendredi 6 novembre 2026 13:59:10</msg><msg code=\"0\" type=\"0\">Con(    (Raster(\"Masque_commun_GA_V5_30m.tif\") == 1) &amp;    (Raster(\"OCS_GA_2026_V5_alignee_30m.tif\") &gt;= 4) &amp;    (Raster(\"OCS_GA_2026_V5_alignee_30m.tif\") &lt;= 6),    1,    0)</msg><msg code=\"0\" type=\"3\">réussie à vendredi 6 novembre 2026 13:59:15 (temps écoulé : 4,58 secondes)</msg></messages>"
+    }
+  ],
+  "arcgis": {
+    "LicenseLevel": "Advanced",
+    "InstallDir": "${ARCGIS_PRO}\\",
+    "Installer": "N/A",
+    "ProductName": "ArcGISPro",
+    "Version": "3.7.3",
+    "SourceDir": "N/A",
+    "InstallType": "N/A",
+    "BuildNumber": "1901",
+    "InstallDate": "29/10/2026",
+    "InstallTime": "16:39:05",
+    "SPNumber": "N/A",
+    "SPBuild": "N/A",
+    "LicenseType": "Named User"
+  }
+}

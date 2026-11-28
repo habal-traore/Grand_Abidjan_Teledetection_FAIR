@@ -1,17 +1,16 @@
-# Liste de contrôle FAIR
+# Bilan FAIR de la livraison privée
 
-| Dimension | Contrôle vérifiable | État |
+| Dimension | Acquis vérifiés | Limite déclarée |
 |---|---|---|
-| Findable | Identifiants des données, version du code, DOI d'archive | En cours |
-| Accessible | Liens de téléchargement ou modalités d'accès si restreint | À documenter |
-| Interoperable | CRS, résolution, unités, nomenclatures, formats et NoData | Partiel |
-| Reusable | Licences, provenance, environnement, paramètres et journaux | Partiel |
+| Findable | Dépôt versionné, chemins, protocoles, manifestes et empreintes | Pas de DOI ni d’archive publique citable |
+| Accessible | Code et rapports accessibles aux personnes autorisées au dépôt privé | Données externes non distribuées ; accès pérenne à documenter |
+| Interoperable | CRS, résolution, nomenclatures, unités, grilles et NoData documentés | Dépendance ArcGIS sous licence et variantes historiques de grilles |
+| Reusable | Paramètres retrouvés, environnements testés, sources reliées et contrôles reproductibles | Licences et origine territoriale non complètes ; validation scientifique partielle |
 
-## Vérifications préalables à l'ouverture du dépôt
-- Licence du code et des contenus rédigés par les auteurs.
-- Droits de diffusion des images, rasters dérivés, polygones et points de référence.
-- Documentation des actifs GEE sous autorisation.
-- Métadonnées suffisantes pour chaque source inaccessible au public.
-- Exécution sur les données du Grand Abidjan avec comparaison aux tableaux de l'article.
+Le dépôt est livré et vérifié dans son périmètre privé. Il ne doit pas être
+présenté comme intégralement FAIR ou comme une reproduction complète du
+manuscrit. Les restrictions d’accès sont compatibles avec la description
+de provenance ; elles ne remplacent pas une licence ou une procédure d’accès.
 
-**Un dépôt GitHub n'est pas à lui seul une garantie de conformité FAIR ni de reproductibilité.**
+Voir [le bilan de livraison](DEPOT_FINAL_2026-11-27.md),
+[les droits](DROITS_ET_LICENCES.md) et [les validations](VALIDATION_ET_INCERTITUDES.md).

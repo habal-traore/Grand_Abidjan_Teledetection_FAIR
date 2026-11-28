@@ -1,0 +1,26 @@
+{
+  "asset": "users/traore74/Limite_Grand_Abidjan",
+  "observed_feature_count": 1,
+  "geometry_read_date": "2026-11-27",
+  "source_sha256": "a15f89262c72c4a6a52e8b89239a0201b8718fa891eb528d1ac8ee2cc665a4b3",
+  "gee_point_count": 1392,
+  "gee_part_count": 1,
+  "comparison_epsg": 32630,
+  "comparisons": [
+    {
+      "role": "shapefile",
+      "path": "${SOURCE}\\Limites_GA\\drive-download-20261012T152236Z-1-001\\Limite_Grand_Abidjan.shp",
+      "local_point_count": 1392,
+      "topological_equals_after_projection": true,
+      "symmetric_difference_geodesic_m2": 0.0
+    },
+    {
+      "role": "geopackage",
+      "path": "${SOURCE}\\Projet_restructure_2026-11-23\\01_sources\\Dependances_externes\\Grand_Abidjan.gpkg\\main.Grand_Abidjan",
+      "local_point_count": 1389,
+      "topological_equals_after_projection": false,
+      "symmetric_difference_geodesic_m2": 403609.1955954631
+    }
+  ],
+  "limitations": "Lecture actuelle de la geometrie; ne prouve pas son etat au jour de l export historique ni ses droits"
+}

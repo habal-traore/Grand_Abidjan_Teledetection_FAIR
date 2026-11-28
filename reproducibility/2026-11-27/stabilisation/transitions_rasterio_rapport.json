@@ -1,0 +1,73 @@
+{
+  "status": "verified",
+  "rasterio": "1.4.3",
+  "numpy": "2.3.5",
+  "input_sha256": {
+    "masques_verification_01\\Urbain_GA_2026_V5_commun_30m.tif": "6dd0c5ee95b656e1b39d8e5ad7a65d193236ab5cafad67350b4d89a46d511547",
+    "markov_b_verification_01\\OCS_GA_2000_CA_Markov_30m.tif": "b47cf6a4474a5ee91882f16a457f80271750ee60c3cc01129afcc4cc5baaf8b2",
+    "markov_b_verification_01\\OCS_GA_2020_CA_Markov_30m.tif": "739eda51e1e7832d761d5aa787713cfd25057a55c42bd7a02e964690ca847f58"
+  },
+  "urban_pixels": {
+    "2026": 354223,
+    "2000": 160917,
+    "2020": 319255
+  },
+  "domain_pixels": 4262454,
+  "results": [
+    {
+      "before": "${WORKSPACE}\\transitions_rasterio_verification_01\\urban_2000.tif",
+      "after": "${WORKSPACE}\\transitions_rasterio_verification_01\\urban_2020.tif",
+      "mask": null,
+      "pixel_area_m2": 900.0,
+      "counts": {
+        "0": 3920199,
+        "1": 137917,
+        "2": 181338,
+        "3": 23000,
+        "255": 2932833
+      },
+      "km2": {
+        "nonurbain_stable": 3528.1791,
+        "urbain_stable": 124.1253,
+        "gain": 163.2042,
+        "perte": 20.7,
+        "solde_net": 142.5042,
+        "domain_valid": 3836.2086
+      },
+      "years": [
+        2000,
+        2020
+      ],
+      "net_count_identity_verified": true,
+      "domain_verified": true
+    },
+    {
+      "before": "${WORKSPACE}\\transitions_rasterio_verification_01\\urban_2020.tif",
+      "after": "masques_verification_01\\Urbain_GA_2026_V5_commun_30m.tif",
+      "mask": null,
+      "pixel_area_m2": 900.0,
+      "counts": {
+        "0": 3814685,
+        "1": 225709,
+        "2": 128514,
+        "3": 93546,
+        "255": 2932833
+      },
+      "km2": {
+        "nonurbain_stable": 3433.2165,
+        "urbain_stable": 203.1381,
+        "gain": 115.6626,
+        "perte": 84.1914,
+        "solde_net": 31.4712,
+        "domain_valid": 3836.2086
+      },
+      "years": [
+        2020,
+        2026
+      ],
+      "net_count_identity_verified": true,
+      "domain_verified": true
+    }
+  ],
+  "scope": "Transitions sur classifications alignees verifiees, sans imposer de persistance historique"
+}

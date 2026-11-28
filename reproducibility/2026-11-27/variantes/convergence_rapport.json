@@ -1,0 +1,85 @@
+{
+  "status": "passed",
+  "comparisons": [
+    {
+      "Annee": 2030,
+      "Extension_V3_km2": 26.28,
+      "Extension_Markov_km2": 23.85,
+      "Extension_commune_km2": 7.54,
+      "Uniquement_V3_km2": 18.74,
+      "Uniquement_Markov_km2": 16.31,
+      "Jaccard_pct": 17.7,
+      "Markov_repris_par_V3_pct": 31.6,
+      "V3_repris_par_Markov_pct": 28.68,
+      "disagreement_pixels": 38948,
+      "disagreement_km2": 35.0532
+    },
+    {
+      "Annee": 2040,
+      "Extension_V3_km2": 101.85,
+      "Extension_Markov_km2": 79.32,
+      "Extension_commune_km2": 48.56,
+      "Uniquement_V3_km2": 53.29,
+      "Uniquement_Markov_km2": 30.76,
+      "Jaccard_pct": 36.62,
+      "Markov_repris_par_V3_pct": 61.22,
+      "V3_repris_par_Markov_pct": 47.68,
+      "disagreement_pixels": 93393,
+      "disagreement_km2": 84.05369999999999
+    },
+    {
+      "Annee": 2050,
+      "Extension_V3_km2": 193.97,
+      "Extension_Markov_km2": 129.33,
+      "Extension_commune_km2": 94.73,
+      "Uniquement_V3_km2": 99.24,
+      "Uniquement_Markov_km2": 34.6,
+      "Jaccard_pct": 41.45,
+      "Markov_repris_par_V3_pct": 73.25,
+      "V3_repris_par_Markov_pct": 48.84,
+      "disagreement_pixels": 148709,
+      "disagreement_km2": 133.8381
+    }
+  ],
+  "inputs": {
+    "${WORKSPACE}\\v3_depuis_masques_01\\Simulation_Urbain_GA_2030_V3.tif": {
+      "sha256": "3b4e37a71a58e561e3f083fe4582147db73b4ae2a27519df866ce986c7dd7980"
+    },
+    "${WORKSPACE}\\markov_b_verification_01\\Simulation_Urbain_GA_2030_Markov_CA_B.tif": {
+      "sha256": "d918dc54f8bf8502406ee218ecd6b52229aa94d74db8642529ed3f5f724a3f76"
+    },
+    "${WORKSPACE}\\v3_depuis_masques_01\\Simulation_Urbain_GA_2040_V3.tif": {
+      "sha256": "3fc92d8b389bef28a786f729c4ded574b00f055c661c0d58b11c5b5c48fe0b2d"
+    },
+    "${WORKSPACE}\\markov_b_verification_01\\Simulation_Urbain_GA_2040_Markov_CA_B.tif": {
+      "sha256": "29b8c33920341975b8eb7e928608ef1910f88b503cccf5bdd29558a49c24473b"
+    },
+    "${WORKSPACE}\\v3_depuis_masques_01\\Simulation_Urbain_GA_2050_V3.tif": {
+      "sha256": "dfb4c5d127e4cecf65992ce120f8ebd32a3ee046e2a3e54ea88523a36f4a4153"
+    },
+    "${WORKSPACE}\\markov_b_verification_01\\Simulation_Urbain_GA_2050_Markov_CA_B.tif": {
+      "sha256": "0c619d9612588c754def973c5ee5b37e55a5f3180c8ca6efd1d041f42c2328f2"
+    }
+  },
+  "convergence_raster": {
+    "passed": true,
+    "same_grid": true,
+    "different_nodata_pixels": 0,
+    "different_valid_pixels": 0,
+    "category_pixels": {
+      "0": 3654266,
+      "1": 354223,
+      "2": 105256,
+      "3": 110266,
+      "4": 38443
+    },
+    "sha256": "8223cdb7b211399d3ef3b30eb76d450e2ce74fbe84d2b8c25e1ed0af8efe93ae",
+    "output": "${WORKSPACE}\\convergence_verification_01\\Convergence_V3_Markov_2050.tif"
+  },
+  "csv_comparison": {
+    "source": "${SOURCE}\\Projet_restructure_2026-11-23\\04_modelisation\\Calibration_CA_Markov\\Comparaison_V3_Markov_2030_2050.csv",
+    "sha256": "e34704ac5dd64165b89768a1e0a7431eefd3098f50616698538366c72418c29d",
+    "differences": [],
+    "passed": true
+  }
+}

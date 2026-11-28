@@ -1,0 +1,43 @@
+{
+  "source_root": "REMPLACER_PAR_CHEMIN_ABSOLU_VERS_Projet_restructure_2026-11-23",
+  "inputs": {
+    "urban": "02_donnees_preparees/Rasters/Urbain_GA_2026_V5_commun_30m.tif",
+    "potential": "02_donnees_preparees/Rasters/Espaces_potentiels_urbanisation_GA_2026_30m.tif",
+    "routes": "02_donnees_preparees/Geodatabases/Carte_diachronie.gdb/OSM_GA_Routes",
+    "protections": "02_donnees_preparees/Geodatabases/Carte_diachronie.gdb/OSM_GA_EspacesProteges"
+  },
+  "input_sha256": {
+    "urban": "6dd0c5ee95b656e1b39d8e5ad7a65d193236ab5cafad67350b4d89a46d511547",
+    "potential": "94a402d212c13bfe8c000ef800ae6a0e0ced634a2532972d4babe6d938d05e29"
+  },
+  "reference_directory": "05_resultats_reference",
+  "parameters": {
+    "epsg": 32630,
+    "resolution_m": 30,
+    "initial_year": 2026,
+    "years": [
+      2030,
+      2040,
+      2050
+    ],
+    "annual_rate": 0.02,
+    "urban_weight": 0.6,
+    "road_weight": 0.4,
+    "urban_distance_m": 1500,
+    "road_distance_m": 1000,
+    "road_classes": [
+      "motorway",
+      "motorway_link",
+      "trunk",
+      "trunk_link",
+      "primary",
+      "primary_link",
+      "secondary",
+      "secondary_link",
+      "tertiary",
+      "tertiary_link",
+      "residential",
+      "unclassified"
+    ]
+  }
+}
