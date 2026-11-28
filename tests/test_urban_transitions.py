@@ -55,6 +55,20 @@ class TestUrbanTransitions(unittest.TestCase):
         self.assertEqual(result["counts"]["2"], 1)
         self.assertEqual(result["counts"]["255"], 1)
 
+    def test_input_and_existing_output_are_preserved(self):
+        before = self.tif("before.tif", np.zeros((2, 2), dtype=np.uint8))
+        after = self.tif("after.tif", np.ones((2, 2), dtype=np.uint8))
+        original = before.read_bytes()
+        with self.assertRaises(FileExistsError):
+            calculate(before, after, before)
+        self.assertEqual(before.read_bytes(), original)
+        out = self.directory / "existing.txt"
+        out.write_text("preserve", encoding="utf-8")
+        with self.assertRaises(FileExistsError):
+            calculate(before, after, out)
+        self.assertEqual(out.read_text(encoding="utf-8"), "preserve")
+
 
 if __name__ == "__main__":
     unittest.main()
+

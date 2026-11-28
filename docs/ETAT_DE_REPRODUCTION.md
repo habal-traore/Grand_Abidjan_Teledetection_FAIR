@@ -1,26 +1,23 @@
-# État de reproductibilité : audit initial
+# État vérifié au 27 novembre 2026
 
-**Ce document repose sur les éléments de travail disponibles dans le projet ; il ne constitue pas un inventaire exhaustif du disque local de l'auteur.**
+L’inventaire local et les traitements en lecture seule ont été réalisés.
+Le tableau initial de préparation est remplacé par l’état fondé sur les
+rapports de `reproducibility/2026-11-27/`.
 
-| Étape | Disponibilité | Reproductible de bout en bout ? |
-|---|---|---|
-| GEE : prétraitement et composites Landsat | Procédure décrite, scripts originaux complets à fournir | Non |
-| GEE : classes et Random Forest | Échantillons et paramètres précis à retrouver | Non |
-| Exports OCS / grille commune | Noms et conventions partiellement connus | Non |
-| Binarisation urbaine | Conventions disponibles ; scripts générateurs à vérifier | Partiel |
-| Transitions 2020–2026 | Outil Python indépendant avec tests synthétiques | Partiel |
-| Validation Sentinel-2 | Statistiques documentées ; données et code à réunir | Partiel |
-| Simulations V1, V2, V3 | Paramètres distinctifs non entièrement documentés | Non |
-| Simulation Markov_CA_B | Formule d'allocation connue partiellement | Non |
-| Cartes et graphiques | Nombreuses variantes historiques, non consolidées | Partiel |
-| DOI/archivage/licences | À prévoir après validation | Non |
+| Étape | État et portée |
+|---|---|
+| GEE V5 | Essai 51 produits identique à la référence ; provenance historique exacte encore partielle |
+| GEE 2000, 2020, variantes 2026 | Corps/imports archivés ; toutes les réexécutions non réalisées |
+| Harmonisations et masques | Cas documentés reproduits à l’identique |
+| Transitions historiques | Calcul Rasterio indépendant, identités des bilans vérifiées |
+| OSM | Découpage retrouvé, provenance de l’extrait confirmée |
+| V1/V2/V3/Markov B | Sorties historiques contrôlées reproduites |
+| Convergence 2050 | Référence historique retrouvée |
+| Correction de protection | Variante distincte et comparaison stable des deux règles sur deux graines |
+| Territoires | Bilans de réallocation contrôlés sur le découpage historique disponible |
+| Validation Sentinel-2 et incertitudes | Valeurs du manuscrit non toutes recalculées indépendamment |
+| Figures et statistiques du manuscrit | Couverture partielle ; tableaux prospectifs sélectionnés contrôlés |
+| Droits et archivage public | Incomplets ; dépôt privé, pas de DOI attribué |
 
-## Ordre de travail
-
-1. Réaliser un inventaire **en lecture seule** du dossier du projet et de la géodatabase.
-2. Relier chaque fichier à une étape : entrée, intermédiaire, calcul, sortie.
-3. Reconstituer les exports GEE effectivement exécutés (scripts, paramètres, assets, dates).
-4. Identifier les scripts créateurs des quatre variantes de simulation.
-5. Sélectionner une version canonique de chaque traitement, en conservant la traçabilité des versions précédentes.
-6. Recalculer les figures et les statistiques à partir des entrées approuvées.
-7. Documenter les écarts et l'incertitude avant tout dépôt public ou DOI.
+Voir [le bilan de livraison](DEPOT_FINAL_2026-11-27.md) et
+[les commandes d’exécution](EXECUTION_ET_TRACABILITE.md).

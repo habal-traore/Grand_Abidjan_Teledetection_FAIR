@@ -1,4 +1,3 @@
-* text=auto
-*.csv text eol=lf
-*.py text eol=lf
-*.js text eol=lf
+# Conserver les octets dont les empreintes sont verifiees dans la livraison.
+# Ne pas normaliser automatiquement CRLF, LF ou BOM au checkout.
+* -text

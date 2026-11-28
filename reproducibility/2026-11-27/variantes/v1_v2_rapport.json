@@ -1,0 +1,130 @@
+{
+  "status": "passed",
+  "numpy": "2.3.5",
+  "scipy": "1.16.3",
+  "arcgis": "3.7.3",
+  "parameters": {
+    "annual_growth": 0.02,
+    "years": [
+      2030,
+      2040,
+      2050
+    ],
+    "initial_year": 2026,
+    "v1": "proximite urbaine; distances en pixels; actualisation par horizon",
+    "v2": {
+      "urban_weight": 0.6,
+      "road_weight": 0.4,
+      "urban_decay_m": 1500,
+      "road_decay_m": 1000,
+      "update": "distance urbaine par horizon; routes fixes; distances initiales comme filtre"
+    },
+    "protected_areas_constraint": false,
+    "ties": "numpy.argpartition sans regle explicite"
+  },
+  "inputs": {
+    "urban": "${SOURCE}\\Projet_restructure_2026-11-23\\02_donnees_preparees\\Rasters\\Urbain_GA_2026_V5_commun_30m.tif",
+    "potential": "${SOURCE}\\Projet_restructure_2026-11-23\\02_donnees_preparees\\Rasters\\Espaces_potentiels_urbanisation_GA_2026_30m.tif",
+    "initial_distances": [
+      "${SOURCE}\\Projet_restructure_2026-11-23\\02_donnees_preparees\\Geodatabases\\Carte_diachronie.gdb\\Distance_Urbain_2026_V2",
+      "${SOURCE}\\Projet_restructure_2026-11-23\\02_donnees_preparees\\Geodatabases\\Carte_diachronie.gdb\\Distance_Routes_V2"
+    ]
+  },
+  "results": [
+    {
+      "version": "V1",
+      "year": 2030,
+      "urban_pixels": 383422,
+      "urban_km2": 345.0798,
+      "added_pixels": 29199,
+      "same_grid": true,
+      "different_valid_pixels": 0,
+      "different_nodata_pixels": 0,
+      "passed": true,
+      "reference": "${SOURCE}\\Projet_restructure_2026-11-23\\02_donnees_preparees\\Geodatabases\\Carte_diachronie.gdb\\Simulation_Urbain_GA_2030_V1",
+      "output": "${WORKSPACE}\\v1_v2_verification_01\\Simulation_Urbain_GA_2030_V1.tif",
+      "sha256": "9d8f9702cca09f7cbb335ab429037409b5f25152f56e1dda368c1aeae23f25dd",
+      "lost_initial_urban_pixels": 0
+    },
+    {
+      "version": "V1",
+      "year": 2040,
+      "urban_pixels": 467389,
+      "urban_km2": 420.6501,
+      "added_pixels": 83967,
+      "same_grid": true,
+      "different_valid_pixels": 0,
+      "different_nodata_pixels": 0,
+      "passed": true,
+      "reference": "${SOURCE}\\Projet_restructure_2026-11-23\\02_donnees_preparees\\Geodatabases\\Carte_diachronie.gdb\\Simulation_Urbain_GA_2040_V1",
+      "output": "${WORKSPACE}\\v1_v2_verification_01\\Simulation_Urbain_GA_2040_V1.tif",
+      "sha256": "6d4abee952fc0d51c3e8bd1b96276e9854d1d2f10b7acdcc1dc9b9ad3f289274",
+      "lost_initial_urban_pixels": 0
+    },
+    {
+      "version": "V1",
+      "year": 2050,
+      "urban_pixels": 569745,
+      "urban_km2": 512.7705,
+      "added_pixels": 102356,
+      "same_grid": true,
+      "different_valid_pixels": 0,
+      "different_nodata_pixels": 0,
+      "passed": true,
+      "reference": "${SOURCE}\\Projet_restructure_2026-11-23\\02_donnees_preparees\\Geodatabases\\Carte_diachronie.gdb\\Simulation_Urbain_GA_2050_V1",
+      "output": "${WORKSPACE}\\v1_v2_verification_01\\Simulation_Urbain_GA_2050_V1.tif",
+      "sha256": "8469c8556c82c3f135b2fa249c9f7ecb15e76cdabafe3dfeea5d55ccb4f8da90",
+      "lost_initial_urban_pixels": 0
+    },
+    {
+      "version": "V2",
+      "year": 2030,
+      "urban_pixels": 383422,
+      "urban_km2": 345.0798,
+      "added_pixels": 29199,
+      "same_grid": true,
+      "different_valid_pixels": 0,
+      "different_nodata_pixels": 0,
+      "passed": true,
+      "reference": "${SOURCE}\\Projet_restructure_2026-11-23\\02_donnees_preparees\\Geodatabases\\Carte_diachronie.gdb\\Simulation_Urbain_GA_2030_V2",
+      "output": "${WORKSPACE}\\v1_v2_verification_01\\Simulation_Urbain_GA_2030_V2.tif",
+      "sha256": "fb5ada83335efb39c3e376ed32039f584fe0b0fc52c01630831358b6d7b0d5a1",
+      "lost_initial_urban_pixels": 0
+    },
+    {
+      "version": "V2",
+      "year": 2040,
+      "urban_pixels": 467389,
+      "urban_km2": 420.6501,
+      "added_pixels": 83967,
+      "same_grid": true,
+      "different_valid_pixels": 0,
+      "different_nodata_pixels": 0,
+      "passed": true,
+      "reference": "${SOURCE}\\Projet_restructure_2026-11-23\\02_donnees_preparees\\Geodatabases\\Carte_diachronie.gdb\\Simulation_Urbain_GA_2040_V2",
+      "output": "${WORKSPACE}\\v1_v2_verification_01\\Simulation_Urbain_GA_2040_V2.tif",
+      "sha256": "01e5991cedd027c0fd8c4fffdbde23516a94994702f7cce3cffc3272202a1d80",
+      "lost_initial_urban_pixels": 0
+    },
+    {
+      "version": "V2",
+      "year": 2050,
+      "urban_pixels": 569745,
+      "urban_km2": 512.7705,
+      "added_pixels": 102356,
+      "same_grid": true,
+      "different_valid_pixels": 0,
+      "different_nodata_pixels": 0,
+      "passed": true,
+      "reference": "${SOURCE}\\Projet_restructure_2026-11-23\\02_donnees_preparees\\Geodatabases\\Carte_diachronie.gdb\\Simulation_Urbain_GA_2050_V2",
+      "output": "${WORKSPACE}\\v1_v2_verification_01\\Simulation_Urbain_GA_2050_V2.tif",
+      "sha256": "1aa602aa9e57c8efa86020e3e767669a5f8740d2c6de543a2b1d46e07d5142da",
+      "lost_initial_urban_pixels": 0
+    }
+  ],
+  "initial_urban_pixels": 354223,
+  "input_sha256": {
+    "${SOURCE}\\Projet_restructure_2026-11-23\\02_donnees_preparees\\Rasters\\Urbain_GA_2026_V5_commun_30m.tif": "6dd0c5ee95b656e1b39d8e5ad7a65d193236ab5cafad67350b4d89a46d511547",
+    "${SOURCE}\\Projet_restructure_2026-11-23\\02_donnees_preparees\\Rasters\\Espaces_potentiels_urbanisation_GA_2026_30m.tif": "94a402d212c13bfe8c000ef800ae6a0e0ced634a2532972d4babe6d938d05e29"
+  }
+}

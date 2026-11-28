@@ -1,0 +1,24 @@
+{
+  "arcgis": {
+    "product": "ArcGIS Pro",
+    "version": "3.7.3",
+    "python": "3.13.13",
+    "numpy": "2.3.5",
+    "scipy": "1.16.3",
+    "extension": "Spatial Analyst",
+    "os": "Windows"
+  },
+  "independent_tests": {
+    "python": "3.13.3",
+    "numpy": "2.3.5",
+    "rasterio": "1.4.3",
+    "installation": "venv distinct, PyPI"
+  },
+  "archive_verification": "Python standard library; no ArcGIS or GEE access",
+  "conda_environment_resolution_tested": false,
+  "dependencies_not_bundled": [
+    "ArcGIS license",
+    "GEE authorization",
+    "external rasters and geodatabases"
+  ]
+}

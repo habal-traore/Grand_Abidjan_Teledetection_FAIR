@@ -1,0 +1,51 @@
+Jalon: reproduction des variantes prospectives
+
+V1 et V2: les six sorties 2030, 2040, 2050 retrouvent les grilles, NoData
+et valeurs des references de la geodatabase, sans pixel different.
+Chaque version donne 345.0798 / 420.6501 / 512.7705 km2 urbains.
+Ces quantites identiques ne signifient pas une identite spatiale entre V1,
+V2 et V3. Leur croissance de 2 %/an reste une hypothese exploratoire.
+
+Markov B: deux alignements 2000/2020 reconstruits a l identique; matrice
+de transition, probabilites et quantites projetees retrouvent les tableaux.
+Les cibles arrondies 342.65 / 398.12 / 448.13 km2 inscrites dans le script
+d allocation decoulent bien de la projection recalculee. Les trois rasters
+Markov B retrouvent les references sans difference de pixels ou de NoData.
+Les surfaces effectivement allouees sont 342.6498 / 398.1204 / 448.1298 km2.
+L allocation est successive par horizon, avec 65 % proximite urbaine et
+35 % voisinage 5x5. Elle ne simule pas de pertes urbaines, alors que la
+projection des quantites provient d une matrice binaire avec gains/pertes.
+
+Convergence: la synthese 2050 reconstruite depuis V3 et Markov recalcules
+est identique au raster historique. Desaccord 148709 pixels, 133.8381 km2.
+Tableau comparatif des trois horizons identique aux valeurs archivees.
+G05, G06 et bilan spatial Markov concordent. G11 concorde pour les surfaces;
+ses parts de l union utilisent les surfaces arrondies au centieme. Les parts
+calculees sur les pixels exacts different de 0.0005 point de pourcentage
+pour deux categories. Les deux bases sont conservees dans le rapport.
+
+ANOMALIE SCIENTIFIQUE A EXAMINER
+Le masque de protection contient les identifiants 1 et 2 (36721 et 1645
+pixels du domaine). V3 exclut tout pixel non NoData. Le script Markov B
+teste seulement valeur == 1 et laisse donc le second polygone admissible.
+Nouveaux pixels Markov dans le polygone 2: 0 en 2030, 46 en 2040 (0.0414
+km2), 146 en 2050 (0.1314 km2). V3: zero dans les deux polygones.
+V1/V2 n imposent pas de contrainte de protection: 693 / 459 nouveaux pixels
+dans ces polygones en 2050, respectivement. Ne pas decrire tous les scenarios
+comme excluant integralement les deux espaces proteges.
+La reunion des protections rasterisees est identique au masque regenere
+dans la reproduction V3. L anomalie n est pas une simple difference de limite.
+
+PORTEE ET SUITE
+Ne pas confondre reproduction des references et validation predictive.
+Les essais de calibration retrospective et la validation independante ne
+sont pas integralement reexecutes ici. Les distances V2 et le masque de
+protection historiques restent des entrees explicites, non tous reconstruits
+par ces nouveaux outils. Les neuf cellules utilisees correspondent exactement
+aux notebooks originaux; empreintes et indices sont archives.
+Aucune reference ni aucun notebook original modifie. Aucun raster publie.
+Prochain jalon propose: variante Markov B excluant les deux polygones,
+distincte de l historique, avec mesure des reallocations et consequences
+sur la convergence et les statistiques territoriales avant toute revision
+des conclusions. Completer aussi droits, provenance territoriale et acces
+aux dependances avant diffusion publique.

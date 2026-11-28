@@ -1,0 +1,19 @@
+DIAGNOSTIC DES POLYGONES V5 — 27 novembre 2026
+
+ArcPy GEODESIC WGS84; sommes des composantes sans union; ne mesure pas les centres de pixels ni le masque spectral
+
+Classe | composantes | surface m2 | mediane m2 | composantes < 900 m2
+Eau | 34 | 2551116.9 | 32732.1 | 1
+Zones_humides | 13 | 29002.9 | 868.5 | 8
+Habitat_humain | 46 | 34859.0 | 551.7 | 30
+Sol_nu | 32 | 137747.1 | 2782.8 | 3
+Vegetation_arboree | 36 | 1238276.3 | 25799.6 | 0
+Cultures | 47 | 1182664.3 | 20896.2 | 1
+
+Les polygones urbains couvrent environ 34859 m2, soit 38.73 surfaces de pixel de 900 m2.
+Ce quotient ne predit pas le nombre exact de centres de pixels eligibles.
+Le raster de labels, la repartition apprentissage/validation, les recouvrements
+et le masque des 16 predicteurs peuvent modifier les effectifs disponibles.
+La petite taille est une explication plausible des 28+14 pixels urbains observes,
+sans preuve que toutes les pertes eventuelles proviennent uniquement de la taille.
+Aucune geometrie ni aucun echantillon modifie.

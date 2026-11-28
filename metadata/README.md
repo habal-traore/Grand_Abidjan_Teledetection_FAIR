@@ -1,7 +1,16 @@
-# Métadonnées et provenance
+NOTE DU 28 NOVEMBRE 2026 : ce texte décrit la livraison privée historique. Les droits et accès actuels sont précisés dans docs/DROITS_ET_LICENCES.md et docs/PUBLICATION_2026-11-28.md, depuis la racine du dépôt. Les copies publiques sont adaptées ; les originaux privés ne sont pas redistribués.
 
-Pour chaque entrée : identifiant stable, producteur, période, source, accès, licence, CRS, résolution, nomenclature, empreinte éventuelle, date de consultation, étape d'utilisation, restrictions.
+# Métadonnées de la livraison privée
 
-Pour chaque sortie : script et commit créateur, entrées référencées, paramètres, dimensions, valeurs NoData, nombre de pixels valides, somme surfacique, contrôle qualité.
+Les paramètres testés sont dans `../config/`, les environnements dans
+`ENVIRONNEMENTS_VERIFIES.json`, et les entrées externes dans
+`DEPENDANCES_ET_ACCES.json`. Les manifestes portent les empreintes des
+preuves livrées ; les protocoles décrivent les empreintes des données externes.
 
-Ne pas ajouter automatiquement les rasters bruts, la géodatabase, ni les points ou documents à droits restreints. Une liste d'inventaire public peut mentionner les noms de fichiers après vérification ; les chemins personnels restent dans les journaux locaux.
+Les rasters, bases SIG et documents à diffusion limitée ne sont pas inclus.
+Une empreinte identifie une édition sans garantir son accès futur. Les
+sources institutionnelles et licences inconnues sont laissées nulles et
+déclarées dans le bilan ; aucune licence ou provenance n’est inventée.
+
+Les géométries GEE et SIG ne sont pas toutes interchangeables. Voir
+`PROVENANCE_LIMITES.json` dans l’archive et le bilan des droits dans `docs/`.

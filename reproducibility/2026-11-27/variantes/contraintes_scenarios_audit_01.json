@@ -1,0 +1,125 @@
+{
+  "historical_mask_codes": [
+    1,
+    2
+  ],
+  "protection_pixels_by_code": {
+    "1": 36721,
+    "2": 1645
+  },
+  "v3_rule": "tout pixel non NoData du masque est protege",
+  "markov_source_rule": "seuls les pixels de valeur 1 sont proteges",
+  "protection_union_matches_regenerated_v3": true,
+  "unprotected_by_markov_rule_pixels": 1645,
+  "results": [
+    {
+      "version": "V1",
+      "year": 2030,
+      "new_urban_in_any_protected_polygon_pixels": 45,
+      "new_urban_by_protection_code": {
+        "1": 29,
+        "2": 16
+      }
+    },
+    {
+      "version": "V1",
+      "year": 2040,
+      "new_urban_in_any_protected_polygon_pixels": 272,
+      "new_urban_by_protection_code": {
+        "1": 212,
+        "2": 60
+      }
+    },
+    {
+      "version": "V1",
+      "year": 2050,
+      "new_urban_in_any_protected_polygon_pixels": 693,
+      "new_urban_by_protection_code": {
+        "1": 529,
+        "2": 164
+      }
+    },
+    {
+      "version": "V2",
+      "year": 2030,
+      "new_urban_in_any_protected_polygon_pixels": 19,
+      "new_urban_by_protection_code": {
+        "1": 13,
+        "2": 6
+      }
+    },
+    {
+      "version": "V2",
+      "year": 2040,
+      "new_urban_in_any_protected_polygon_pixels": 133,
+      "new_urban_by_protection_code": {
+        "1": 60,
+        "2": 73
+      }
+    },
+    {
+      "version": "V2",
+      "year": 2050,
+      "new_urban_in_any_protected_polygon_pixels": 459,
+      "new_urban_by_protection_code": {
+        "1": 293,
+        "2": 166
+      }
+    },
+    {
+      "version": "V3",
+      "year": 2030,
+      "new_urban_in_any_protected_polygon_pixels": 0,
+      "new_urban_by_protection_code": {
+        "1": 0,
+        "2": 0
+      }
+    },
+    {
+      "version": "V3",
+      "year": 2040,
+      "new_urban_in_any_protected_polygon_pixels": 0,
+      "new_urban_by_protection_code": {
+        "1": 0,
+        "2": 0
+      }
+    },
+    {
+      "version": "V3",
+      "year": 2050,
+      "new_urban_in_any_protected_polygon_pixels": 0,
+      "new_urban_by_protection_code": {
+        "1": 0,
+        "2": 0
+      }
+    },
+    {
+      "version": "Markov_CA_B",
+      "year": 2030,
+      "new_urban_in_any_protected_polygon_pixels": 0,
+      "new_urban_by_protection_code": {
+        "1": 0,
+        "2": 0
+      }
+    },
+    {
+      "version": "Markov_CA_B",
+      "year": 2040,
+      "new_urban_in_any_protected_polygon_pixels": 46,
+      "new_urban_by_protection_code": {
+        "1": 0,
+        "2": 46
+      }
+    },
+    {
+      "version": "Markov_CA_B",
+      "year": 2050,
+      "new_urban_in_any_protected_polygon_pixels": 146,
+      "new_urban_by_protection_code": {
+        "1": 0,
+        "2": 146
+      }
+    }
+  ],
+  "scope": "Mesure des sorties reproduites; aucune correction ni substitution des references"
+}

@@ -1,27 +1,51 @@
-# Paramètres extraits du manuscrit ; contrôler avec le code créateur original.
-trend:
-  start_year: 2026
-  urban_area_start_km2_reference: 318.80
-  annual_area_growth_rate: 0.02
-  target_years: [2030, 2040, 2050]
-  persistence_future_only: true
-  allocation_documentee:
-    urban_proximity_weight: 0.60
-    urban_distance_decay_m: 1500
-    road_access_weight: 0.40
-    road_distance_decay_m: 1000
-  V1_specific_settings: INCONNUS
-  V2_specific_settings: INCONNUS
-  V3_specific_settings: INCONNUS
-markov_ca_b:
-  neighbor_window_cells: [5, 5]
-  urban_distance_weight: 0.65
-  urban_distance_decay_m: 1500
-  neighbor_urban_fraction_weight: 0.35
-  historical_transition_period: [2000, 2020]
-  transition_matrix_full_precision: A_EXTRAIRE
-  protected_areas_mask_source: A_IDENTIFIER
-  admissible_conversion_mask_source: A_IDENTIFIER
-  random_seed: A_RENSEIGNER
-  persistence_future_only: true
-  source_simulation_code: A_RECUPERER
+status: verified_reference_reproduction_and_comparison_variants
+evidence_directory: reproducibility/2026-11-27
+initial_year: 2026
+years: [2030, 2040, 2050]
+resolution_m: 30
+initial_urban_pixels: 354223
+initial_urban_km2: 318.8007
+historical:
+  V1:
+    annual_growth: 0.02
+    allocation: nearest_urban_distance
+    update: successive_by_horizon
+    protected_polygons_excluded: false
+  V2:
+    annual_growth: 0.02
+    weights: {urban: 0.60, roads: 0.40}
+    decay_m: {urban: 1500, roads: 1000}
+    update: urban_distance_by_horizon_fixed_roads
+    protected_polygons_excluded: false
+    historical_distances_required: true
+  V3:
+    annual_growth: 0.02
+    weights: {urban: 0.60, roads: 0.40}
+    decay_m: {urban: 1500, roads: 1000}
+    protected_polygons_excluded: all_non_nodata
+    detailed_config: reproducibility/2026-11-27/v3_reproductible/config.example.json
+  Markov_CA_B:
+    calibration_period: [2000, 2020]
+    projection_report: reproducibility/2026-11-27/variantes/markov_b_rapport.json
+    weights: {urban_distance: 0.65, neighbourhood: 0.35}
+    distance_decay_m: 1500
+    neighbourhood_window_cells: 5
+    update: successive_by_horizon
+    allocated_urban_losses: false
+    rounded_demand_km2: {2030: 342.65, 2040: 398.12, 2050: 448.13}
+    original_protection_rule: value_equals_1_only
+    original_tie_break: numpy_argpartition_unspecified
+comparison_variants:
+  complete_protection_initial:
+    rule: all_non_nodata
+    tie_break: historical_unspecified
+    note: includes_candidate_order_effects
+  stable_pair:
+    rules: [value_equals_1_only, all_non_nodata]
+    primary: float32_score_descending
+    secondary: SplitMix64_global_pixel_index_XOR_seed_ascending
+    tertiary: global_pixel_index_ascending
+    seeds: [42, 2026]
+    source: reproducibility/2026-11-27/stabilisation/markov_departage_stable.py
+historical_references_replaced: false
+predictive_validation_completed: false

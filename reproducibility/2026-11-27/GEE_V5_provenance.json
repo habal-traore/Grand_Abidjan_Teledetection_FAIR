@@ -1,0 +1,98 @@
+{
+  "date_of_collection": "2026-11-27",
+  "repository": "users/traore74/Image_Landsat_00_20_26_pansharpen_6_classes",
+  "script": "03_classifcation_2026_BNETD_adapted (6 classes) (New)",
+  "history_observed_in_ui": [
+    {
+      "displayed_time": "Nov 5, 15:03",
+      "description_time": "2026-11-05 14:03:16",
+      "description_timezone": "not specified in accessible tooltip",
+      "author": "traore74",
+      "message": "Updated 03_classifcation_2026_BNETD_adapted (6 classes) (New) (added 935 lines, deleted 464 lines)."
+    },
+    {
+      "displayed_time": "Nov 5, 15:01",
+      "description_time": "2026-11-05 14:01:21",
+      "description_timezone": "not specified in accessible tooltip",
+      "author": "traore74",
+      "message": "Renamed /03_classifcation_2026_BNETD_adapted (6 classes) (copy) to 03_classifcation_2026_BNETD_adapted (6 classes) (New)."
+    }
+  ],
+  "remote_commit_id": null,
+  "source_files": [
+    {
+      "file": "GEE_V5_New_corps_original.js",
+      "sha256": "c11931a1d6333738c6020c1253265bc3d2a0d9d989df4e44a8d290afe8ea2dc9"
+    },
+    {
+      "file": "GEE_V5_New_imports_original.js",
+      "sha256": "89df202c7b48bfc95b29e9743d63158ab3c48b21cdfdfa7f57165efaee34b39c"
+    },
+    {
+      "file": "GEE_V5_original.js",
+      "sha256": "bf9c72ecc146b0c5f9232817a8bdd9c049f2e3bcce0c211eefac4867ce1ebf91"
+    }
+  ],
+  "body_equals_named_V5_ignoring_trailing_whitespace": true,
+  "imports_equal_V6_byte_for_byte": true,
+  "geometries": [
+    {
+      "name": "Eau",
+      "geometry": "MultiPolygon",
+      "polygon_components": 34,
+      "coordinate_pairs": 136
+    },
+    {
+      "name": "Zones_humides",
+      "geometry": "MultiPolygon",
+      "polygon_components": 13,
+      "coordinate_pairs": 52
+    },
+    {
+      "name": "Habitat_humain",
+      "geometry": "MultiPolygon",
+      "polygon_components": 46,
+      "coordinate_pairs": 184
+    },
+    {
+      "name": "Sol_nu",
+      "geometry": "MultiPolygon",
+      "polygon_components": 32,
+      "coordinate_pairs": 128
+    },
+    {
+      "name": "Vegetation_arboree",
+      "geometry": "MultiPolygon",
+      "polygon_components": 36,
+      "coordinate_pairs": 144
+    },
+    {
+      "name": "Cultures",
+      "geometry": "MultiPolygon",
+      "polygon_components": 47,
+      "coordinate_pairs": 188
+    }
+  ],
+  "assembled_file": {
+    "file": "GEE_V5_complet_candidat.js",
+    "sha256": "563870f2062c8bfc9800e8f1d0d5799e77a97ad7fc7d8293909a136680f530ce"
+  },
+  "export_results": false,
+  "gee_executed": true,
+  "raster_identity_verified": false,
+  "next_verification": "Examiner la provenance historique des scenes et confirmer la revision productrice sans modifier les references",
+  "execution_report": "GEE_V5_execution_01.json",
+  "diagnostic_report": "GEE_V5_diagnostic_01.json",
+  "frozen_scenes_export_preparation": "GEE_V5_export_01_preparation.json",
+  "polygon_areas_report": "GEE_V5_polygones_surfaces_01.json",
+  "raster_identity_tested": true,
+  "raster_comparison_report": "comparaison_v5_export_01.json",
+  "article_domain_comparison_report": "comparaison_v5_article_01/rapport.json",
+  "reproduction_summary": "BILAN_reproduction_V5_2026-11-27.txt",
+  "controlled_replication_02": {
+    "status": "pixel_identity_verified",
+    "report": "GEE_V5_essai_02_protocole.json",
+    "baseline_01_fields_preserved": true,
+    "historical_scene_list_proven": false
+  }
+}

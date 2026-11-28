@@ -1,0 +1,65 @@
+VALIDATION LOCALE — HARMONISATION ET VERSIONS 2026
+27 novembre 2026
+
+QUATRE REPROJECTIONS REPRODUITES
+2000 manual_v3 -> OCS_GA_2000_30m_UTM
+2020 manual_v2 -> OCS_GA_2020_30m_UTM
+2026 Landsat_RF_V5_30m -> OCS_GA_2026_V5_alignee_30m
+2026 corrigee_v3 -> OCS_GA_2026_30m_UTM
+
+Résultats des quatre opérations : grilles et NoData concordants, zéro pixel
+différent sur les zones valides comparables. ArcGIS Pro 3.7.3.
+Méthode : ProjectRaster, NEAREST, 30 m, EPSG:32630 ; snapRaster et extent
+fixés explicitement à la grille du résultat de référence conservé.
+Cette reconstruction ne restitue pas tous les paramètres de la session
+historique : elle prouve une régénération sur la grille observée.
+Les processus historiques sont conservés dans les rapports, avec les hashes
+des sources TIFF, références TIFF et métadonnées XML.
+
+PREUVES HISTORIQUES
+Métadonnées ProjectRaster du 4 novembre 2026 pour 2000, 2020 et 2026 corrigé.
+Métadonnées ProjectRaster du 6 novembre 2026 pour l’alignement V5.
+Messages GP du 6 novembre décrivant la construction du masque V5 et du
+binaire urbain : masque V5==1, classe urbaine==3, sinon non-urbain==0.
+
+COMPARAISON DES VERSIONS SUR LE DOMAINE FINAL
+Domaine : 4262454 pixels ; 3836,2086 km2.
+V5 multiclasse aligné vs binaire 2026 de l’article : zéro désaccord urbain ;
+aucun pixel du domaine sans classification V5 comparable.
+Effectif urbain V5 sur ce domaine : 354223 pixels, soit 318,8007 km2.
+Pertes apparentes 2020->2026 du binaire V5 : 93546 pixels, soit 84,1914 km2.
+Version historique 2026 sur le même domaine : 586794 pixels urbains,
+soit 528,1146 km2 ; zéro perte depuis l’urbain 2020.
+Entre historique et V5 : 1681861 pixels multiclasse différents,
+dont 313915 désaccords du statut urbain.
+La comparaison utilise seulement des translations entières de lignes et
+colonnes pour placer les grilles sur la référence 2020 ; aucune interpolation.
+
+REGLE DE CORRECTION GEE RETROUVEE
+GEE_visualisation_finale_original.js :
+class2026_corrigee = class2026.where(urbain2020, 3)
+Cette règle impose la conservation de l’urbain 2020 dans la version historique.
+Le script référence les assets manuels 2000 v3, 2020 v2 et 2026 v2.
+L’export corrigé est nommé classification_2026_corrigee_persistance_urbaine_v3.
+La cohérence avec les données locales est documentée ; l’identité entre un
+nouvel export GEE et le fichier local corrigé n’a pas été démontrée.
+
+DECISION DE DOCUMENTATION
+La branche locale concordant avec les données binaires de l’article est V5
+aligné, pas le raster historique corrigé par persistance. Conserver ces
+branches distinctes et expliciter l’hypothèse de persistance dans l’archive.
+Le code de visualisation ne doit pas être décrit comme une simple mise en
+forme : il contient une modification effective de la classification 2026.
+
+RAPPORTS ET SCRIPTS
+harmonisation_verification_01/rapport_harmonisation.json
+harmonisation_legacy_01/rapport_harmonisation.json
+comparaison_versions_2026.json
+verifier_harmonisation.py
+verifier_versions_2026.py
+
+LIMITES RESTANTES
+Révisions et scènes exactes GEE ; preuve que V5 New complet a produit le
+raster brut conservé (ses imports ont depuis été retrouvés) ; contenu et
+droits des assets distants ; reproduction initiale de la classification.
+Aucun traitement GEE lancé. Aucun original D: modifié. Aucune publication.

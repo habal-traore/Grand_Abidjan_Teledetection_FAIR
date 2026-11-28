@@ -1,0 +1,55 @@
+{
+  "scope": "Comparaisons sur domaine final valide ; translation entière de grille, sans interpolation",
+  "source_root": "${SOURCE}",
+  "grids": {
+    "Masque_commun_GA_2000_2020_2026_30m.tif": {
+      "width": 3708,
+      "height": 1944,
+      "column_offset": 0,
+      "row_offset": 0
+    },
+    "Urbain_GA_2020_commun_30m.tif": {
+      "width": 3708,
+      "height": 1944,
+      "column_offset": 0,
+      "row_offset": 0
+    },
+    "Urbain_GA_2026_V5_commun_30m.tif": {
+      "width": 3707,
+      "height": 1941,
+      "column_offset": 0,
+      "row_offset": 2
+    },
+    "OCS_GA_2026_V5_alignee_30m.tif": {
+      "width": 3707,
+      "height": 1941,
+      "column_offset": 0,
+      "row_offset": 2
+    },
+    "OCS_GA_2026_30m_UTM.tif": {
+      "width": 3708,
+      "height": 1944,
+      "column_offset": 0,
+      "row_offset": 0
+    },
+    "OCS_GA_2000_30m_UTM.tif": {
+      "width": 3708,
+      "height": 1944,
+      "column_offset": 0,
+      "row_offset": 0
+    }
+  },
+  "domain_pixels": 4262454,
+  "domain_km2": 3836.2086,
+  "v5_comparable_pixels": 4262454,
+  "v5_missing_on_domain": 0,
+  "v5_vs_article_binary_differences": 0,
+  "article_urban_pixels": 354223,
+  "article_apparent_loss_pixels_2020_2026": 93546,
+  "historical_comparable_pixels": 4262454,
+  "historical_urban_pixels": 586794,
+  "historical_apparent_loss_pixels_2020_2026": 0,
+  "historical_vs_v5_common_pixels": 4262454,
+  "historical_vs_v5_multiclass_differences": 1681861,
+  "historical_vs_v5_urban_differences": 313915
+}

@@ -1,0 +1,10 @@
+{
+  "audit_output_new_directory": true,
+  "existing_output_refused": true,
+  "archived_manifest_not_modified": true,
+  "v5_observed_state_preserved": true,
+  "v5_correspondence_reports_117061_differences": true,
+  "python_syntax": "passed",
+  "ci_workflow_runs_observed": 0,
+  "scope": "Controles locaux; aucune nouvelle execution scientifique GEE ou V3"
+}

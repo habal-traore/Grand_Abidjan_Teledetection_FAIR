@@ -1,15 +1,12 @@
-name: grand-abidjan-fair
+name: grand-abidjan-verification
 channels:
   - conda-forge
 dependencies:
-  - python=3.11
-  - numpy
-  - rasterio
-  - pyproj
-  - pyyaml
-  - pandas
-  - matplotlib
-  - jupyterlab
-  - pytest
-# ArcPy est fourni séparément avec ArcGIS Pro (environnement Esri).
-# Les versions exactes des environnements historiques restent à identifier.
+  - python=3.13
+  - numpy=2.3.5
+  - rasterio=1.4.3
+# Environnement general pour les tests et transitions independantes.
+# La resolution conda de ce fichier n a pas ete testee: les tests observes
+# utilisent Python 3.13.3 et les roues PyPI versionnees dans le fichier
+# requirements-verification.txt. Les traitements ArcPy utilisent separement
+# l environnement fourni par ArcGIS Pro 3.7.3 avec Spatial Analyst.

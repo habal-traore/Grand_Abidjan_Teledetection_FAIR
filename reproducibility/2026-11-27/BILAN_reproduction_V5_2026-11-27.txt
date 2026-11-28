@@ -1,0 +1,58 @@
+BILAN DE REPRODUCTION V5 — 27 novembre 2026
+
+CONCLUSION
+Le candidat V5 avec les 53 produits observes le 27 novembre s execute et son export est termine.
+Il ne reproduit pas exactement le raster brut historique ni le binaire utilise dans l article.
+La comparaison brute porte sur des grilles identiques, sans reechantillonnage.
+Cette non-identite ne prouve pas une erreur du raster historique; la revision productrice
+et la composition historique des collections ne sont pas encore etablies.
+
+COMPARAISON BRUTE
+Grille: EPSG:32630, 30 m, 3706 x 1940, origine 336060 / 629190.
+Domaines classes 1..6 identiques: 4 291 554 pixels. NoData identiques.
+117 061 changements de classe (2.72770656 % du domaine classe).
+15 152 changements du statut urbain: 12 339 deviennent urbains, 2 813 cessent de l etre.
+Urbain reference: 356 107 pixels, 320.4963 km2.
+Urbain essai: 365 633 pixels, 329.0697 km2.
+Variation nette: +9 526 pixels, +8.5734 km2.
+
+DOMAINE DE L ARTICLE APRES ALIGNEMENT NEAREST
+Domaine commun complet: 4 262 454 pixels. Aucun pixel manquant dans l essai.
+La V5 historique alignee correspond exactement au binaire de reference de l article.
+116 279 changements de classe entre V5 historique alignee et essai aligne.
+15 089 changements de statut urbain: 12 289 gains, 2 800 pertes.
+Article: 354 223 pixels urbains, 318.8007 km2.
+Essai: 363 712 pixels urbains, 327.3408 km2.
+Variation nette: +9 489 pixels, +8.5401 km2.
+Les surfaces ci-dessus utilisent le nombre de cellules de 900 m2 sur les grilles indiquees.
+La reduction GEE affichait 328.5423299096599 km2: son mode de reduction est distinct
+du comptage du GeoTIFF et ce chiffre ne remplace pas une comparaison pixel.
+
+PROVENANCE A RESOUDRE
+Deux produits actuels acquis le 31 octobre portent une date de traitement au 10 novembre,
+posterieure au raster local aligne le 6 novembre. Leur disponibilite historique est inconnue.
+Cette observation est une piste, pas une attribution causale des ecarts.
+Autres points a verifier: revision effectivement executee, imports, identite/ordre des
+polygones, tirages et historique des collections. Les references restent conservees.
+
+PROCHAIN JALON GITHUB
+Preparer une contribution locale avec deux statuts explicites:
+1. Reproduction locale de V3 et des alignements: verifiee dans les rapports existants.
+2. Reexecution GEE V5 actuelle: tracee, scenes imposees, non identique a la reference.
+Joindre scripts, liste de scenes, parametres, validation et rapports de differences.
+Documenter les assets prives requis et les droits des donnees avant toute publication.
+Conserver une piste historique a resoudre; ne pas remplacer le raster de l article
+par le nouvel essai et ne pas modifier les echantillons pour forcer une concordance.
+
+ARTEFACTS
+comparaison_v5_export_01.json
+comparaison_v5_article_01/rapport.json
+GEE_V5_scenes_01.csv
+GEE_V5_diagnostic_01.json
+GEE_V5_scenes_figees_export_01.js
+comparer_v5_export.py
+comparer_v5_article.py
+
+Aucun fichier source sur D: modifie; aucun script GEE original sauvegarde ou remplace.
+Un export de verification distinct a ete cree dans Drive puis telecharge. Aucun partage
+ou publication demande. Les permissions du dossier Drive n ont pas ete inspectees.

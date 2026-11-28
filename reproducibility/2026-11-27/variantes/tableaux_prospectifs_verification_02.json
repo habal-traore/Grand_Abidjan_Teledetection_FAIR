@@ -1,0 +1,53 @@
+{
+  "status": "passed_with_rounding_difference",
+  "scope": "Concordance numerique de quatre CSV; pas une validation complete du manuscrit ni de la mise en page des figures",
+  "checks": [
+    {
+      "file": "Figures_article\\Graphiques_article\\Donnees\\G05_Scenarios_urbains_2026_2050.csv",
+      "sha256": "8a10c8eb210502a0cbd9cd9a4537184772177f99970f630798cf0bca2058b2fd",
+      "differences": [],
+      "passed": true
+    },
+    {
+      "file": "Figures_article\\Graphiques_article\\Donnees\\G06_Desaccord_spatial_V3_Markov.csv",
+      "sha256": "7cdb0db5df3b441ad84f5befd61806023d34bae7bf1481ec22696dc30da3b9d3",
+      "differences": [],
+      "passed": true
+    },
+    {
+      "file": "Figures_article\\Graphiques_article\\Donnees\\G11_Figure_10_Union_extensions_V3_Markov_2050.csv",
+      "sha256": "77f8b50cb5fcbaed5eefae5246245905c3707b68c99cad7d4ea19593a8b42c55",
+      "differences": [
+        {
+          "row": {
+            "Categorie_exclusive": "Commune aux deux modèles",
+            "Surface_km2": "94.73",
+            "Part_union_pct": "41.4446"
+          },
+          "field": "Part_union_pct",
+          "reference": 41.4446,
+          "recalculated": 41.4451
+        },
+        {
+          "row": {
+            "Categorie_exclusive": "Propre à Markov–AC",
+            "Surface_km2": "34.6",
+            "Part_union_pct": "15.1376"
+          },
+          "field": "Part_union_pct",
+          "reference": 15.1376,
+          "recalculated": 15.1371
+        }
+      ],
+      "percentages_match_displayed_rounded_surfaces": true,
+      "rounding_explanation": "Les pourcentages du CSV utilisent les surfaces au centieme; les pourcentages issus des pixels non arrondis sont aussi controles et leurs ecarts restent listes.",
+      "passed": false
+    },
+    {
+      "file": "Projet_restructure_2026-11-23\\04_modelisation\\Calibration_CA_Markov\\Bilan_Spatial_Markov_CA_B_2030_2050.csv",
+      "sha256": "64d2540dab61abe8ebb3c20572d18fb24d23a6cfe11d89926b55e17e695e35ec",
+      "differences": [],
+      "passed": true
+    }
+  ]
+}

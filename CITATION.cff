@@ -1,8 +1,12 @@
 cff-version: 1.2.0
-message: "Citer la version de ce dépôt et l'article associé, après validation des notices."
+message: "Citer la version de ce dépôt et l'article associé, en précisant le commit utilisé. Aucun DOI attribué à cette préparation."
 title: "Grand Abidjan : workflows de télédétection et modélisation urbaine (2000-2050)"
 type: software
 authors:
   - family-names: "Traoré"
     given-names: "Habal Kassoum"
-version: 0.1.0
+repository-code: "https://github.com/habal-traore/Grand_Abidjan_Teledetection_FAIR"
+
+
+license: MIT
+# Licence du logiciel ; les textes relevent de CC BY 4.0. Voir LICENSE.md.

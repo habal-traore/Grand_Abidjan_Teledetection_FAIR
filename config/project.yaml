@@ -4,8 +4,11 @@ study_area:
   resolution_m: 30
   common_domain_km2_reference: 3836.21
   common_valid_pixels_reference: 4262454
-  # Emprise initiale indicative : NE PAS remplacer l'AOI finale par ce rectangle.
-  gee_initial_bbox_epsg4326: [-4.80, 5.10, -3.40, 5.72]
+  gee_asset: users/traore74/Limite_Grand_Abidjan
+  gee_current_geometry_matches_local_shapefile: true
+  osm_geopackage_boundary_is_distinct: true
+  boundary_institutional_source: null
+  boundary_license: null
 land_cover:
   years: [2000, 2020, 2026]
   scheme:
@@ -19,14 +22,16 @@ land_cover:
   binary_urban_code: 1
   binary_other_code: 0
   binary_nodata_code: 255
-  gee_training_assets: A_RENSEIGNER
-  random_forest_hyperparameters: A_RENSEIGNER
+  v5_imports_and_training_provenance: reproducibility/2026-11-27/GEE_V5_provenance.json
+  v5_verified_scene_protocol: reproducibility/2026-11-27/GEE_V5_essai_02_protocole.json
+  v5_random_forest: {trees: 300, min_leaf_population: 2, bag_fraction: 0.65, seed: 42}
 validation:
   reference_years: [2020, 2026]
   total_points_reference: 300
-  stratification_exacte: A_RENSEIGNER
-  interpretation_sentinel2: A_DOCUMENTER
+  independent_weighted_validation_recomputed: false
+  interpretation_sentinel2_status: documented_in_manuscript_not_fully_reverified
 scenarios:
   years: [2030, 2040, 2050]
   variants: [V1, V2, V3, Markov_CA_B]
   statistically_calibrated: false
+

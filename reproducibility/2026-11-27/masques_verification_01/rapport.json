@@ -1,0 +1,255 @@
+{
+  "status": "passed",
+  "scope": "Chaine reconstruite depuis les classifications alignees historiques; grilles observees imposees",
+  "software": {
+    "LicenseLevel": "Advanced",
+    "InstallDir": "${ARCGIS_PRO}\\",
+    "Installer": "N/A",
+    "ProductName": "ArcGISPro",
+    "Version": "3.7.3",
+    "SourceDir": "N/A",
+    "InstallType": "N/A",
+    "BuildNumber": "1901",
+    "InstallDate": "29/10/2026",
+    "InstallTime": "16:39:05",
+    "SPNumber": "N/A",
+    "SPBuild": "N/A",
+    "LicenseType": "Named User"
+  },
+  "inputs": [
+    {
+      "path": "${SOURCE}\\Rasters\\OCS_GA_2000_30m_UTM.tif",
+      "sha256": "fb42a528168a147ef1c8ca9fa1145af35a5b672f2be1e1433be3b70e25d9eb67"
+    },
+    {
+      "path": "${SOURCE}\\Rasters\\OCS_GA_2020_30m_UTM.tif",
+      "sha256": "bbd084c3ad392adf9bd439f87a38a222a0529e49d41403c58d5403e574dfd0ae"
+    },
+    {
+      "path": "${SOURCE}\\Rasters\\OCS_GA_2026_30m_UTM.tif",
+      "sha256": "b1eed94eb2328599083d44bd5267593524a9d7e349faafd679c9908cd72eba31"
+    },
+    {
+      "path": "${SOURCE}\\Rasters\\OCS_GA_2026_V5_alignee_30m.tif",
+      "sha256": "783ca4c9d78b7b4ea35b71d09fa30a1a8e68c99a691da266b00580fd89c52cc0"
+    }
+  ],
+  "steps": [
+    {
+      "name": "Masque_commun_GA_2000_2020_2026_30m.tif",
+      "formula": "Con((OCS2000>=1)&(OCS2000<=6)&(OCS2020>=1)&(OCS2020<=6)&(OCS2026historique>=1)&(OCS2026historique<=6),1,0)",
+      "dependencies": [
+        "OCS_GA_2000_30m_UTM.tif",
+        "OCS_GA_2020_30m_UTM.tif",
+        "OCS_GA_2026_30m_UTM.tif"
+      ],
+      "reference": "${SOURCE}\\Rasters\\Masque_commun_GA_2000_2020_2026_30m.tif",
+      "reference_sha256": "42ccb5dfc4f2d2cc0f3fcf1e6e52c52f7843f01fbca3e6e6d893fea757116d35",
+      "metadata_sha256": "407ee97b112d158d5d5dde7445a796526e65b95b5dd848483979509febdcc29b",
+      "historical_processes": [
+        {
+          "attributes": {
+            "ToolSource": "${ARCGIS_PRO}\\Resources\\ArcToolbox\\toolboxes\\Image Analyst Tools.tbx\\RasterCalculator",
+            "Date": "20261104",
+            "Time": "113140"
+          },
+          "text": "RasterCalculator Con(    (Raster(\"OCS_GA_2000_30m_UTM.tif\") >= 1) &    (Raster(\"OCS_GA_2000_30m_UTM.tif\") <= 6) &    (Raster(\"OCS_GA_2020_30m_UTM.tif\") >= 1) &    (Raster(\"OCS_GA_2020_30m_UTM.tif\") <= 6) &    (Raster(\"OCS_GA_2026_30m_UTM.tif\") >= 1) &    (Raster(\"OCS_GA_2026_30m_UTM.tif\") <= 6),    1,    0) ${SOURCE}\\Rasters\\Masque_commun_GA_2000_2020_2026_30m.tif"
+        }
+      ],
+      "reference_grid": {
+        "width": 3708,
+        "height": 1944,
+        "epsg": 32630,
+        "xmin": 336055.29714596097,
+        "ymin": 570957.5652370125,
+        "xmax": 447295.29714596097,
+        "ymax": 629277.5652370125,
+        "dx": 30.0,
+        "dy": 30.0
+      },
+      "output_grid": {
+        "width": 3708,
+        "height": 1944,
+        "epsg": 32630,
+        "xmin": 336055.29714596097,
+        "ymin": 570957.5652370125,
+        "xmax": 447295.29714596097,
+        "ymax": 629277.5652370125,
+        "dx": 30.0,
+        "dy": 30.0
+      },
+      "output": "${WORKSPACE}\\masques_verification_01\\Masque_commun_GA_2000_2020_2026_30m.tif",
+      "output_sha256": "42ccb5dfc4f2d2cc0f3fcf1e6e52c52f7843f01fbca3e6e6d893fea757116d35",
+      "same_grid": true,
+      "different_nodata_pixels": 0,
+      "different_valid_pixels": 0,
+      "common_valid_pixels": 7177931,
+      "output_class_counts": {
+        "0": 2913453,
+        "1": 4264478
+      },
+      "passed": true
+    },
+    {
+      "name": "Masque_commun_GA_V5_30m.tif",
+      "formula": "Con((masque_commun==1)&(OCS_V5>=1)&(OCS_V5<=6),1); false=NoData",
+      "dependencies": [
+        "RECONSTRUIT:Masque_commun_GA_2000_2020_2026_30m.tif",
+        "OCS_GA_2026_V5_alignee_30m.tif"
+      ],
+      "reference": "${SOURCE}\\Rasters\\Masque_commun_GA_V5_30m.tif",
+      "reference_sha256": "8da02a7ef2b81108f241c52518a196cf7b21a03bcffc28da2fdb870b3f5d31a7",
+      "metadata_sha256": "54372ebd8247ad181bcf3f40d47ca136e66dfead44b7a1404f1d85db1ac9fb85",
+      "historical_processes": [
+        {
+          "attributes": {
+            "ToolSource": "${ARCGIS_PRO}\\Resources\\ArcToolbox\\toolboxes\\Image Analyst Tools.tbx\\RasterCalculator",
+            "Date": "20261106",
+            "Time": "101453"
+          },
+          "text": "RasterCalculator Con(    (Raster(\"Masque_commun_GA_2000_2020_2026_30m.tif\") == 1) &    (Raster(\"OCS_GA_2026_V5_alignee_30m.tif\") >= 1) &    (Raster(\"OCS_GA_2026_V5_alignee_30m.tif\") <= 6),    1) ${SOURCE}\\Rasters\\Masque_commun_GA_V5_30m.tif"
+        }
+      ],
+      "reference_grid": {
+        "width": 3707,
+        "height": 1941,
+        "epsg": 32630,
+        "xmin": 336055.29714596097,
+        "ymin": 570987.5652370125,
+        "xmax": 447265.29714596097,
+        "ymax": 629217.5652370125,
+        "dx": 30.0,
+        "dy": 30.0
+      },
+      "output_grid": {
+        "width": 3707,
+        "height": 1941,
+        "epsg": 32630,
+        "xmin": 336055.29714596097,
+        "ymin": 570987.5652370125,
+        "xmax": 447265.29714596097,
+        "ymax": 629217.5652370125,
+        "dx": 30.0,
+        "dy": 30.0
+      },
+      "output": "${WORKSPACE}\\masques_verification_01\\Masque_commun_GA_V5_30m.tif",
+      "output_sha256": "8da02a7ef2b81108f241c52518a196cf7b21a03bcffc28da2fdb870b3f5d31a7",
+      "same_grid": true,
+      "different_nodata_pixels": 0,
+      "different_valid_pixels": 0,
+      "common_valid_pixels": 4262454,
+      "output_class_counts": {
+        "1": 4262454
+      },
+      "passed": true
+    },
+    {
+      "name": "Urbain_GA_2026_V5_commun_30m.tif",
+      "formula": "Con(masque_V5==1,Con(OCS_V5==3,1,0)); false=NoData",
+      "dependencies": [
+        "RECONSTRUIT:Masque_commun_GA_V5_30m.tif",
+        "OCS_GA_2026_V5_alignee_30m.tif"
+      ],
+      "reference": "${SOURCE}\\Rasters\\Urbain_GA_2026_V5_commun_30m.tif",
+      "reference_sha256": "6dd0c5ee95b656e1b39d8e5ad7a65d193236ab5cafad67350b4d89a46d511547",
+      "metadata_sha256": "dc3d8c48b2bafe4dc8dd10e34567673befad8092d3a7c1e07b9af27ec59b1574",
+      "historical_processes": [
+        {
+          "attributes": {
+            "ToolSource": "${ARCGIS_PRO}\\Resources\\ArcToolbox\\toolboxes\\Image Analyst Tools.tbx\\RasterCalculator",
+            "Date": "20261106",
+            "Time": "102400"
+          },
+          "text": "RasterCalculator Con(    Raster(\"Masque_commun_GA_V5_30m.tif\") == 1,    Con(        Raster(\"OCS_GA_2026_V5_alignee_30m.tif\") == 3,        1,        0    )) ${SOURCE}\\Rasters\\Urbain_GA_2026_V5_commun_30m.tif"
+        }
+      ],
+      "reference_grid": {
+        "width": 3707,
+        "height": 1941,
+        "epsg": 32630,
+        "xmin": 336055.29714596097,
+        "ymin": 570987.5652370125,
+        "xmax": 447265.29714596097,
+        "ymax": 629217.5652370125,
+        "dx": 30.0,
+        "dy": 30.0
+      },
+      "output_grid": {
+        "width": 3707,
+        "height": 1941,
+        "epsg": 32630,
+        "xmin": 336055.29714596097,
+        "ymin": 570987.5652370125,
+        "xmax": 447265.29714596097,
+        "ymax": 629217.5652370125,
+        "dx": 30.0,
+        "dy": 30.0
+      },
+      "output": "${WORKSPACE}\\masques_verification_01\\Urbain_GA_2026_V5_commun_30m.tif",
+      "output_sha256": "6dd0c5ee95b656e1b39d8e5ad7a65d193236ab5cafad67350b4d89a46d511547",
+      "same_grid": true,
+      "different_nodata_pixels": 0,
+      "different_valid_pixels": 0,
+      "common_valid_pixels": 4262454,
+      "output_class_counts": {
+        "0": 3908231,
+        "1": 354223
+      },
+      "passed": true
+    },
+    {
+      "name": "Espaces_potentiels_urbanisation_GA_2026_30m.tif",
+      "formula": "Con((masque_V5==1)&(OCS_V5>=4)&(OCS_V5<=6),1,0)",
+      "dependencies": [
+        "RECONSTRUIT:Masque_commun_GA_V5_30m.tif",
+        "OCS_GA_2026_V5_alignee_30m.tif"
+      ],
+      "reference": "${SOURCE}\\Rasters\\Espaces_potentiels_urbanisation_GA_2026_30m.tif",
+      "reference_sha256": "94a402d212c13bfe8c000ef800ae6a0e0ced634a2532972d4babe6d938d05e29",
+      "metadata_sha256": "f50a8cceedafd6ad4333210c3d8654e355e93de0bdeaf7434ba9b49fd9718264",
+      "historical_processes": [
+        {
+          "attributes": {
+            "ToolSource": "${ARCGIS_PRO}\\Resources\\ArcToolbox\\toolboxes\\Image Analyst Tools.tbx\\RasterCalculator",
+            "Date": "20261106",
+            "Time": "135913"
+          },
+          "text": "RasterCalculator Con(    (Raster(\"Masque_commun_GA_V5_30m.tif\") == 1) &    (Raster(\"OCS_GA_2026_V5_alignee_30m.tif\") >= 4) &    (Raster(\"OCS_GA_2026_V5_alignee_30m.tif\") <= 6),    1,    0) ${SOURCE}\\Rasters\\Espaces_potentiels_urbanisation_GA_2026_30m.tif"
+        }
+      ],
+      "reference_grid": {
+        "width": 3707,
+        "height": 1941,
+        "epsg": 32630,
+        "xmin": 336055.29714596097,
+        "ymin": 570987.5652370125,
+        "xmax": 447265.29714596097,
+        "ymax": 629217.5652370125,
+        "dx": 30.0,
+        "dy": 30.0
+      },
+      "output_grid": {
+        "width": 3707,
+        "height": 1941,
+        "epsg": 32630,
+        "xmin": 336055.29714596097,
+        "ymin": 570987.5652370125,
+        "xmax": 447265.29714596097,
+        "ymax": 629217.5652370125,
+        "dx": 30.0,
+        "dy": 30.0
+      },
+      "output": "${WORKSPACE}\\masques_verification_01\\Espaces_potentiels_urbanisation_GA_2026_30m.tif",
+      "output_sha256": "94a402d212c13bfe8c000ef800ae6a0e0ced634a2532972d4babe6d938d05e29",
+      "same_grid": true,
+      "different_nodata_pixels": 0,
+      "different_valid_pixels": 0,
+      "common_valid_pixels": 4262454,
+      "output_class_counts": {
+        "0": 952787,
+        "1": 3309667
+      },
+      "passed": true
+    }
+  ]
+}

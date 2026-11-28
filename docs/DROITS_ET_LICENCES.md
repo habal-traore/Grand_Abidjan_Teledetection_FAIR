@@ -1,13 +1,21 @@
-# Droits et licences
+# Droits et accès de la version publique
 
-**Ne pas ouvrir le dépôt au public tant que les droits ne sont pas revus.**
+Version préparée le 28 novembre 2026 à la demande de l’auteur. Code original : MIT ; textes originaux : CC BY 4.0. Voir [LICENSE.md](../LICENSE.md) pour le périmètre et les exclusions.
 
-- **Code original** : choisir avec les ayants droit une licence explicite (MIT, BSD-3-Clause ou autre).
-- **Documentation** : déterminer une licence adaptée à la réutilisation et aux crédits.
-- **Landsat / Sentinel-2** : citer les producteurs et respecter les conditions d'accès et de redistribution.
-- **Polygones, routes, zonages, points de référence** : renseigner la source, la date, le producteur et l'autorisation de partage.
-- **Rapport COPERNICUS4GEOGLAM de validation** : comporte des restrictions de diffusion ; ne pas déposer le PDF dans le dépôt.
-- **Note méthodologique OCS 2020** : documenter la référence et vérifier la possibilité d'héberger une copie.
-- **Identifiants Google Earth Engine** : ne jamais publier de clés, jetons, fichiers de service ni assets restreints.
+| Ressource | Accès et droits |
+|---|---|
+| Code et textes originaux | Licences indiquées ci-dessus, uniquement pour les contributions de l’auteur |
+| Coordonnées d’apprentissage GEE | Retirées des copies publiques ; fournir localement des géométries autorisées. L’autorisation privée passée ne vaut pas autorisation publique |
+| OSM / Geofabrik | Attribution aux contributeurs OpenStreetMap ; notice archivée indiquant ODbL 1.0 ; extrait daté du 5 novembre 2026 à 21:23:02 UTC |
+| Limite et 23 territoires | Origine institutionnelle et licence non établies ; pas de géométrie brute redistribuée |
+| Landsat / Sentinel-2 | Données externes ; collections et méthodes décrites, droits du fournisseur à respecter |
+| Validation indépendante | Données d’interprétation non redistribuées ; accès à demander au responsable scientifique |
+| Rapports à diffusion limitée, clés et comptes | Exclus |
 
-Même si une source ne peut être rendue publique, sa provenance et sa procédure d'accès autorisée doivent être décrites.
+Les identifiants d’assets identifient les dépendances ; ils ne garantissent aucun droit d’accès. Ouvrir une issue pour demander une copie autorisée en citant l’empreinte de la ressource, sans exposer les données dans l’issue. Une empreinte ne rend pas une donnée accessible et l’URL Geofabrik `latest` ne garantit pas l’édition historique.
+
+Les chemins des rapports sont pseudonymisés : `${SOURCE}` = racine `Raster_diachronie_GEE`, `${WORKSPACE}` = espace de travail des vérifications, `${DOWNLOADS}` = dossier de téléchargement, `${ARTICLE_SOURCE}` = dossier source de l’article. Ce sont des repères documentaires, pas des variables automatiquement interprétées par les logiciels.
+
+La version courante n’efface pas les coordonnées ou chemins déjà présents dans les anciens commits. La résolution de cette restriction historique reste nécessaire avant de déclarer le dépôt entièrement assaini ; voir le bilan de publication.
+
+`${ARCGIS_PRO}` désigne le dossier d’installation ArcGIS Pro dans les traces historiques.
